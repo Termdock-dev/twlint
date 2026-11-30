@@ -5,6 +5,12 @@ All notable changes to TWLint will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.2] - 2026-11-30
+
+### Fixed
+- 「質量」在物理以外一律報成大陸用語並建議「品質」，`--fix` 會自動修正。原本要前後文同時有品質管理關鍵字才報，一般句子（例如「這個軟體的質量很好」）都漏掉。前後 20 字內有物理關鍵字（物理、密度、公斤、守恆、公式、單位等）或屬於「髮質量尺」「身體質量指數」這類跨詞時不報（#26）
+- README 範例的行號與 `--fix` 結果改成實際執行的輸出（#27）
+
 ## [1.5.1] - 2026-11-24
 
 ### Fixed
