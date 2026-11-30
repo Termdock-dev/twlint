@@ -2,7 +2,7 @@
   "metadata": {
     "name": "core",
     "version": "1.5.1",
-    "entries": 139
+    "entries": 138
   },
   "lookup": {
     "访问": {
@@ -210,96 +210,16 @@
           "加速度",
           "慣性",
           "牛頓",
+          "公式",
+          "單位",
+          "千克",
+          "m/s",
+          "速度",
+          "能量",
+          "質心",
+          "質量數",
           "質量尺",
           "質量測"
-        ]
-      }
-    },
-    "质量_quality_physics": {
-      "taiwan": "質量",
-      "confidence": 0.95,
-      "category": "mainland-term",
-      "reason": "物理學質量單位",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "密度",
-          "重量",
-          "公斤",
-          "kg",
-          "物理",
-          "物体",
-          "物體",
-          "物質",
-          "質點"
-        ],
-        "after": [
-          "守恆",
-          "轉換",
-          "定律",
-          "公式",
-          "m/s",
-          "單位"
-        ]
-      }
-    },
-    "質量": {
-      "taiwan": "品質",
-      "confidence": 0.9,
-      "category": "mainland-term",
-      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
-      "match_type": "exact",
-      "autofix_safe": true,
-      "context": {
-        "exclude": [
-          "物理",
-          "物體",
-          "物体",
-          "物質",
-          "質點",
-          "密度",
-          "體積",
-          "重量",
-          "重力",
-          "公斤",
-          "kg",
-          "守恆",
-          "定律",
-          "加速度",
-          "慣性",
-          "牛頓",
-          "質量尺",
-          "質量測"
-        ]
-      }
-    },
-    "質量_quality_physics": {
-      "taiwan": "質量",
-      "confidence": 0.95,
-      "category": "mainland-term",
-      "reason": "物理學質量單位",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "密度",
-          "重量",
-          "公斤",
-          "kg",
-          "物理",
-          "物体",
-          "物體",
-          "物質",
-          "質點"
-        ],
-        "after": [
-          "守恆",
-          "轉換",
-          "定律",
-          "公式",
-          "m/s",
-          "單位"
         ]
       }
     },
@@ -328,6 +248,52 @@
           "加速度",
           "慣性",
           "牛頓",
+          "公式",
+          "單位",
+          "千克",
+          "m/s",
+          "速度",
+          "能量",
+          "質心",
+          "質量數",
+          "質量尺",
+          "質量測"
+        ]
+      }
+    },
+    "質量": {
+      "taiwan": "品質",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
+      "match_type": "exact",
+      "autofix_safe": true,
+      "context": {
+        "exclude": [
+          "物理",
+          "物體",
+          "物体",
+          "物質",
+          "質點",
+          "密度",
+          "體積",
+          "重量",
+          "重力",
+          "公斤",
+          "kg",
+          "守恆",
+          "定律",
+          "加速度",
+          "慣性",
+          "牛頓",
+          "公式",
+          "單位",
+          "千克",
+          "m/s",
+          "速度",
+          "能量",
+          "質心",
+          "質量數",
           "質量尺",
           "質量測"
         ]
@@ -358,6 +324,14 @@
           "加速度",
           "慣性",
           "牛頓",
+          "公式",
+          "單位",
+          "千克",
+          "m/s",
+          "速度",
+          "能量",
+          "質心",
+          "質量數",
           "質量尺",
           "質量測"
         ]
