@@ -83,3 +83,37 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await replacementsIn(text)).toContain(replacement)
   })
 })
+
+// 台灣的「質量」只指物理的 mass；指 quality 的「質量」一律是大陸用法，不需要品質管理的語境才報
+describe('質量 outside physics is the mainland word for 品質 (core dictionary)', () => {
+  let dictManager: DictionaryManager
+  let rule: MainlandTermsRule
+
+  beforeAll(async () => {
+    dictManager = new DictionaryManager()
+    await dictManager.loadDictionary('core')
+    rule = new MainlandTermsRule(dictManager)
+  })
+
+  it.each([
+    // README 範例經過簡體字修正後的句子
+    '這個軟體的質量很好，我們使用了先進的演算法。',
+    '產品的質量很好',
+    '提高代碼質量'
+  ])('flags and fixes 質量 → 品質: %s', async text => {
+    const issues = await rule.check(text)
+    expect(issues.flatMap(issue => issue.suggestions ?? [])).toContain('品質')
+    expect(await rule.fix(text)).toBe(text.replace('質量', '品質'))
+  })
+
+  it.each([
+    '物體的質量守恆',
+    '質量為 5 公斤的物體',
+    '密度等於質量除以體積',
+    '物理學裡的質量與重量不同'
+  ])('leaves physics 質量 alone: %s', async text => {
+    const issues = await rule.check(text)
+    expect(issues.flatMap(issue => issue.suggestions ?? [])).not.toContain('品質')
+    expect(await rule.fix(text)).toBe(text)
+  })
+})
