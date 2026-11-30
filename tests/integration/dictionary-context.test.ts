@@ -99,7 +99,8 @@ describe('質量 outside physics is the mainland word for 品質 (core dictionar
     // README 範例經過簡體字修正後的句子
     '這個軟體的質量很好，我們使用了先進的演算法。',
     '產品的質量很好',
-    '提高代碼質量'
+    '提高代碼質量',
+    '軟體質量測試結果'
   ])('flags and fixes 質量 → 品質: %s', async text => {
     const issues = await rule.check(text)
     expect(issues.flatMap(issue => issue.suggestions ?? [])).toContain('品質')
@@ -115,7 +116,8 @@ describe('質量 outside physics is the mainland word for 品質 (core dictionar
     '質量的國際單位是千克',
     // 「髮質」接「量尺」、「水質」接「量測」，不是一個詞
     '髮質量尺、圖例、雷達共用',
-    '河川水質量測結果'
+    '河川水質量測結果',
+    '身體質量指數超過 24'
   ])('leaves 質量 alone in physics or across words: %s', async text => {
     const issues = await rule.check(text)
     expect(issues.flatMap(issue => issue.suggestions ?? [])).not.toContain('品質')
