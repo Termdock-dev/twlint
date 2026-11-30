@@ -68,27 +68,30 @@ twlint init
 $ twlint check example.md
 
 example.md
-    1:3   ✖ error  簡體字 '软' 建議使用繁體字 '軟'  simplified-chars
-    1:5   ✖ error  簡體字 '开' 建議使用繁體字 '開'  simplified-chars
-    1:6   ✖ error  簡體字 '发' 建議使用繁體字 '發'  simplified-chars
-    1:7   ✖ error  簡體字 '项' 建議使用繁體字 '項'  simplified-chars
-    2:1   ✖ error  簡體字 '这' 建議使用繁體字 '這'  simplified-chars
-    2:2   ✖ error  簡體字 '个' 建議使用繁體字 '個'  simplified-chars
     2:3   ✖ error  簡體字 '软' 建議使用繁體字 '軟'  simplified-chars
-    2:6   ✖ error  簡體字 '质' 建議使用繁體字 '質'  simplified-chars
-    2:12  ✖ error  簡體字 '们' 建議使用繁體字 '們'  simplified-chars
-    2:17  ✖ error  簡體字 '进' 建議使用繁體字 '進'  simplified-chars
-    1:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
+    2:5   ✖ error  簡體字 '开' 建議使用繁體字 '開'  simplified-chars
+    2:6   ✖ error  簡體字 '发' 建議使用繁體字 '發'  simplified-chars
+    2:7   ✖ error  簡體字 '项' 建議使用繁體字 '項'  simplified-chars
+    3:1   ✖ error  簡體字 '这' 建議使用繁體字 '這'  simplified-chars
+    3:2   ✖ error  簡體字 '个' 建議使用繁體字 '個'  simplified-chars
+    3:3   ✖ error  簡體字 '软' 建議使用繁體字 '軟'  simplified-chars
+    3:6   ✖ error  簡體字 '质' 建議使用繁體字 '質'  simplified-chars
+    3:12  ✖ error  簡體字 '们' 建議使用繁體字 '們'  simplified-chars
+    3:17  ✖ error  簡體字 '进' 建議使用繁體字 '進'  simplified-chars
     2:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
-    2:6   ⚠ warning  大陸用語 '質量' 建議使用臺灣用語 '品質'  mainland-terms
-    2:19  ⚠ warning  大陸用語 '算法' 建議使用臺灣用語 '演算法'  mainland-terms
+    3:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
+    3:6   ⚠ warning  大陸用語 '質量' 建議使用臺灣用語 '品質'  mainland-terms
+    3:19  ⚠ warning  大陸用語 '算法' 建議使用臺灣用語 '演算法'  mainland-terms
 
 ✖ 14 problems (10 errors, 4 warnings)
+
+  14 problems potentially fixable with the `--fix` option.
 ```
 
 `twlint check example.md --fix` 之後：
 
 ```markdown
+<!-- 以下為示範用簡體字內容 -->
 # 軟體開發項目
 這個軟體的品質很好，我們使用了先進的演算法。
 ```
