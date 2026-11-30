@@ -186,31 +186,32 @@
       }
     },
     "质量": {
-      "taiwan": "質量",
-      "confidence": 0.95,
+      "taiwan": "品質",
+      "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "物理學質量單位",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
+        "exclude": [
+          "物理",
+          "物體",
+          "物体",
+          "物質",
+          "質點",
           "密度",
+          "體積",
           "重量",
+          "重力",
           "公斤",
           "kg",
-          "物理",
-          "物体",
-          "物體",
-          "物質",
-          "質點"
-        ],
-        "after": [
           "守恆",
-          "轉換",
           "定律",
-          "公式",
-          "m/s",
-          "單位"
+          "加速度",
+          "慣性",
+          "牛頓",
+          "質量尺",
+          "質量測"
         ]
       }
     },
@@ -244,31 +245,32 @@
       }
     },
     "質量": {
-      "taiwan": "質量",
-      "confidence": 0.95,
+      "taiwan": "品質",
+      "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "物理學質量單位",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
+        "exclude": [
+          "物理",
+          "物體",
+          "物体",
+          "物質",
+          "質點",
           "密度",
+          "體積",
           "重量",
+          "重力",
           "公斤",
           "kg",
-          "物理",
-          "物体",
-          "物體",
-          "物質",
-          "質點"
-        ],
-        "after": [
           "守恆",
-          "轉換",
           "定律",
-          "公式",
-          "m/s",
-          "單位"
+          "加速度",
+          "慣性",
+          "牛頓",
+          "質量尺",
+          "質量測"
         ]
       }
     },
@@ -305,25 +307,29 @@
       "taiwan": "品質",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "商業品質管理",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "產品",
-          "服務",
-          "商品",
-          "客戶"
-        ],
-        "after": [
-          "控制",
-          "管理",
-          "標準",
-          "檢驗",
-          "提升"
-        ],
         "exclude": [
-          "物理"
+          "物理",
+          "物體",
+          "物体",
+          "物質",
+          "質點",
+          "密度",
+          "體積",
+          "重量",
+          "重力",
+          "公斤",
+          "kg",
+          "守恆",
+          "定律",
+          "加速度",
+          "慣性",
+          "牛頓",
+          "質量尺",
+          "質量測"
         ]
       }
     },
@@ -331,25 +337,29 @@
       "taiwan": "品質",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "商業品質管理",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "產品",
-          "服務",
-          "商品",
-          "客戶"
-        ],
-        "after": [
-          "控制",
-          "管理",
-          "標準",
-          "檢驗",
-          "提升"
-        ],
         "exclude": [
-          "物理"
+          "物理",
+          "物體",
+          "物体",
+          "物質",
+          "質點",
+          "密度",
+          "體積",
+          "重量",
+          "重力",
+          "公斤",
+          "kg",
+          "守恆",
+          "定律",
+          "加速度",
+          "慣性",
+          "牛頓",
+          "質量尺",
+          "質量測"
         ]
       }
     },
