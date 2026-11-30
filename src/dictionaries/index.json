@@ -26,7 +26,7 @@
       "description": "核心詞庫",
       "type": "core",
       "required": true,
-      "entries": 139
+      "entries": 138
     },
     {
       "name": "hardware-3c",
