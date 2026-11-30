@@ -110,8 +110,11 @@ describe('質量 outside physics is the mainland word for 品質 (core dictionar
     '物體的質量守恆',
     '質量為 5 公斤的物體',
     '密度等於質量除以體積',
-    '物理學裡的質量與重量不同'
-  ])('leaves physics 質量 alone: %s', async text => {
+    '物理學裡的質量與重量不同',
+    // 「髮質」接「量尺」、「水質」接「量測」，不是一個詞
+    '髮質量尺、圖例、雷達共用',
+    '河川水質量測結果'
+  ])('leaves 質量 alone in physics or across words: %s', async text => {
     const issues = await rule.check(text)
     expect(issues.flatMap(issue => issue.suggestions ?? [])).not.toContain('品質')
     expect(await rule.fix(text)).toBe(text)

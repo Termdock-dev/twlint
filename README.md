@@ -80,19 +80,20 @@ example.md
     2:17  ✖ error  簡體字 '进' 建議使用繁體字 '進'  simplified-chars
     1:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
     2:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
+    2:6   ⚠ warning  大陸用語 '質量' 建議使用臺灣用語 '品質'  mainland-terms
     2:19  ⚠ warning  大陸用語 '算法' 建議使用臺灣用語 '演算法'  mainland-terms
 
-✖ 13 problems (10 errors, 3 warnings)
+✖ 14 problems (10 errors, 4 warnings)
 ```
 
 `twlint check example.md --fix` 之後：
 
 ```markdown
 # 軟體開發項目
-這個軟體的質量很好，我們使用了先進的演算法。
+這個軟體的品質很好，我們使用了先進的演算法。
 ```
 
-「項目」「質量」在台灣也有正當用法，預設詞庫不會自動改；需要時用語境規則或領域詞庫處理。
+「項目」在台灣也有正當用法，預設詞庫不會自動改；需要時用語境規則或領域詞庫處理。「質量」在台灣只指物理的質量，不在物理語境時會改成「品質」。
 
 ### 程式碼檢查
 
