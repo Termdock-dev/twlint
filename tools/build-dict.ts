@@ -27,7 +27,8 @@ class DictBuilder {
   async buildAll(): Promise<void> {
     console.log('🔨 開始建構 TWLint 詞庫...')
 
-    await this.checkConsistency()
+    const rows = await this.readAllRows()
+    this.checkConsistency(rows)
 
     // 確保輸出目錄存在
     await mkdir(this.outputDir, { recursive: true })
@@ -52,7 +53,7 @@ class DictBuilder {
     console.log('✅ 詞庫建構完成！')
   }
 
-  private async checkConsistency(): Promise<void> {
+  private async readAllRows(): Promise<(CSVRow & { file: string })[]> {
     const files = [
       join(this.csvDir, 'core', 'core.csv'),
       ...await this.findCSVFiles(this.domainsDir),
@@ -63,7 +64,10 @@ class DictBuilder {
       const fileName = basename(file)
       rows.push(...(await readCSVRows(file)).map(row => ({ ...row, file: fileName })))
     }
+    return rows
+  }
 
+  private checkConsistency(rows: (CSVRow & { file: string })[]): void {
     const inconsistent = findInconsistentEntries(rows)
     if (inconsistent.length > 0) {
       throw new Error(`同一詞條在不同 CSV 的比對設定不一致:\n  ${inconsistent.join('\n  ')}`)
