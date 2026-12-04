@@ -26,7 +26,7 @@ emoji,表情符號,表情符号,表情符號,emoji,0.85,mainland-term,台灣數�
 emoticon,表情符號,表情,表情,emoticon,0.85,mainland-term,台灣數位表達術語,tech,context_sensitive,"聊天輸入框,聊天工具列,表情選擇器,emoji 選單",,"照片裡,人物表情,臉部表情,面部表情",false
 sticker,貼圖,贴纸,貼紙,sticker,0.90,mainland-term,台灣數位表達術語,tech,context_sensitive,"聊天室,聊天介面,聊天界面,聊天視窗,LINE 訊息",,"實體,紙本,一包,撕下,包裝",false
 gif,動圖,动图,動圖,animated image,0.85,mainland-term,台灣數位媒體術語,tech,exact,,,,true
-meme,貼圖包,表情包,表情包,sticker pack,0.85,mainland-term,聊天用貼圖組，不是迷因,tech,context_sensitive,"聊天視窗,聊天界面,聊天介面,聊天,貼圖商店,表情商店,表情商城",,"迷因圖,網路迷因,網絡迷因",false
+meme,貼圖包,表情包,表情包,sticker pack,0.85,mainland-term,聊天用貼圖組，不是迷因,tech,exact,,,,false
 viral,病毒式傳播,病毒式传播,病毒式傳播,viral spread,0.85,mainland-term,傳播方式，不表示已爆紅,tech,context_sensitive,"社群,社交媒體,短影音,內容行銷",,"疾病,疫情,傳染",false
 trending,熱門,热门,熱門,trending,0.85,mainland-term,台灣社群趨勢術語,tech,exact,,,,true
 trend,趨勢,趋势,趨勢,trend,0.85,mainland-term,台灣社群分析術語,tech,exact,,,,true
@@ -55,7 +55,7 @@ monetization,營利,变现,變現,monetization,0.90,mainland-term,台灣商業�
 sponsorship,贊助,赞助,贊助,sponsorship,0.85,mainland-term,台灣商業合作術語,tech,exact,,,,true
 brand-partnership,品牌合作,品牌合作,品牌合作,brand partnership,0.85,mainland-term,台灣商業合作術語,tech,exact,,,,true
 affiliate-marketing,聯盟行銷,联盟营销,聯盟營銷,affiliate marketing,0.90,mainland-term,台灣數位行銷術語,tech,exact,,,,true
-sponsored-post,業配文,软文,軟文,sponsored post,0.90,mainland-term,台灣廣告內容術語,tech,context_sensitive,"付費合作,贊助合作,商業合作,品牌贊助",,"沒有收取贊助,無酬,未收費,沒有付費",false
+sponsored-post,業配文,软文,軟文,sponsored post,0.90,mainland-term,台灣廣告內容術語,tech,exact,,,,false
 advertisement,廣告,广告,廣告,advertisement,0.85,mainland-term,台灣商業推廣術語,tech,exact,,,,true
 ad-campaign,廣告活動,广告活动,廣告活動,ad campaign,0.85,mainland-term,台灣廣告行銷術語,tech,exact,,,,true
 target-audience,目標受眾,目标受众,目標受眾,target audience,0.90,mainland-term,台灣行銷策略術語,tech,exact,,,,true

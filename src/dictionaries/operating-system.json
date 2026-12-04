@@ -2290,76 +2290,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Windows",
-          "regedit",
-          "HKEY_"
-        ],
-        "exclude": [
-          ".reg 檔案",
-          "匯出檔案"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "注册表_registry": {
       "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Windows",
-          "regedit",
-          "HKEY_"
-        ],
-        "exclude": [
-          ".reg 檔案",
-          "匯出檔案"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "註冊表": {
       "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Windows",
-          "regedit",
-          "HKEY_"
-        ],
-        "exclude": [
-          ".reg 檔案",
-          "匯出檔案"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "註冊表_registry": {
       "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Windows",
-          "regedit",
-          "HKEY_"
-        ],
-        "exclude": [
-          ".reg 檔案",
-          "匯出檔案"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "注册表项": {
       "taiwan": "登錄機碼",

@@ -80,7 +80,7 @@ autonomous-vehicle,自動駕駛車,自动驾驶车,自動駕駛車,autonomous ve
 self-driving,自動駕駛,自动驾驶,自動駕駛,self-driving,0.90,mainland-term,台灣智慧運輸技術,tech,exact,,,,true
 drone,無人機,无人机,無人機,drone,0.90,mainland-term,台灣無人載具技術,tech,exact,,,,true
 uav,無人飛行載具,无人飞行器,無人飛行器,UAV,0.90,mainland-term,台灣航空科技術語,tech,exact,,,,true
-lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,context_sensitive,"自駕,點雲,測距,光學感測,車用,車載,掃描,搭載",,"或稱,又稱,別名,引文,原文",false
+lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,exact,,,"或稱,又稱,別名,引文,原文",true
 radar-tech,雷達,雷达,雷達,radar,0.80,mainland-term,台灣感測技術標準,tech,exact,,,,true
 sensor-fusion,感測器融合,传感器融合,傳感器融合,sensor fusion,0.90,mainland-term,台灣感測整合技術,tech,exact,,,,true
 renewable-energy,再生能源,可再生能源,可再生能源,renewable energy,0.90,mainland-term,台灣綠能技術標準,tech,exact,,,,true

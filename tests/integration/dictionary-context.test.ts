@@ -111,6 +111,19 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await replacementsIn(text)).toContain(replacement)
   })
 
+  // 建議詞只對其中一義，所以只提示、不自動改
+  it.each([
+    ['實驗室保存克隆羊的樣本', '複製'],
+    ['這個收藏夾裡有三個書籤', '書籤'],
+    ['接收衛星傳回的即時視頻訊號', '影片'],
+    ['請留下一則信息', '資訊'],
+    ['請確認存儲設備的容量', '儲存體'],
+    ['這篇軟文沒有收取贊助', '業配文']
+  ])('flags but does not autofix a mainland-only term whose suggestion fits one sense: %s', async (text, replacement) => {
+    expect(await replacementsIn(text)).toContain(replacement)
+    expect(await rule.fix(text)).toBe(text)
+  })
+
   it('does not report any built-in Taiwan suggestion as a mainland term', async () => {
     const taiwanTerms = new Set(
       [...built.values()].flatMap(dict => Object.values(dict.lookup).map(entry => entry.taiwan))
@@ -177,7 +190,6 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     ['委托同事代為領件', '委派'],
     ['學校公布代理教師的招聘需求', '招募'],
     ['學校網站主頁更新了', '粉絲專頁'],
-    ['實驗室保存克隆羊的樣本', '複製'],
     ['審計部辦理公司審計', '稽核'],
     ['工作可掛起後再恢復', '停止回應'],
     ['工程製圖的視圖', '檢視'],
@@ -233,8 +245,6 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     ['請在報表中記錄日誌記錄的筆數', '日誌紀錄'],
     ['請從 Windows 開啟控制台', '主控台'],
     ['請更換 USB 適配器的接頭', '轉接頭'],
-    ['請留下一則信息', '資訊'],
-    ['請確認存儲設備的容量', '儲存體'],
     ['請計算函數的極限', '函式'],
     ['讓垂直段落兩端對齊', '左右對齊'],
     ['財報附註含租金收入', '營收'],
@@ -243,7 +253,6 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     ['軟體測試項目有三項', '專案'],
     ['這個 CSS 網站提到企業的布局', '版面配置'],
     ['這個 JavaScript 生成器能傳回數值', '產生器'],
-    ['這個收藏夾裡有三個書籤', '書籤'],
     ['這則臉書貼文給我的印象很好', '曝光'],
     ['這套工具透過外掛增加可擴展性', '可擴縮性'],
     ['這套工具透過外掛增加可擴展性', '擴充性'],
@@ -253,10 +262,8 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     ['這張顯卡能再用兩年', '顯示卡'],
     ['這把迴旋鏢飛回來了', '迴力鏢'],
     ['這是基準測試工具而非效能測試工具', '效能測試工具'],
-    ['接收衛星傳回的即時視頻訊號', '影片'],
     ['這次的回歸測試結果正常', '迴歸測試'],
     ['這次紀錄的是操作數而非耗時', '運算元'],
-    ['這篇軟文沒有收取贊助', '業配文'],
     ['這題算術有三種算法', '演算法'],
     ['連假住房需要加價', '加成'],
     ['道路交通調度', '排程'],
@@ -347,8 +354,8 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     ['後台顯示廣告投放的印象次數', '曝光', false],
     ['請透過邀請連結加入線上社區', '社群', false],
     ['在貼文選單按下收藏', '已儲存', false],
-    ['自駕車搭載激光雷達感測器', '光達', false],
-    ['用高功率激光切割金屬', '雷射', false],
+    ['自駕車搭載激光雷達感測器', '光達', true],
+    ['用高功率激光切割金屬', '雷射', true],
     ['在 SQL 交易失敗時回滾這筆更新', '復原', false],
     ['依照工作排程把執行緒掛起', '暫停', false],
     ['在 Kubernetes YAML 建立密鑰物件', 'Secret', false],

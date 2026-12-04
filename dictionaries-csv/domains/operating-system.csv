@@ -46,7 +46,7 @@ unmount,卸載,卸载,卸載,unmount,0.90,mainland-term,台灣系統操作術語
 partition,分割區,分区,分區,partition,0.90,mainland-term,台灣磁碟管理術語,tech,context_sensitive,"磁碟,硬碟,SSD,分割,格式化,掛載,開機,MBR,GPT,fdisk",,,false
 format-disk,格式化,格式化,格式化,format,0.80,mainland-term,台灣磁碟操作術語,tech,exact,,,,true
 defragment,重組,碎片整理,碎片整理,defragment,0.90,mainland-term,台灣磁碟優化術語,tech,exact,,,,true
-registry,登錄,注册表,註冊表,registry,0.90,mainland-term,台灣Windows系統術語,tech,context_sensitive,"Windows,regedit,HKEY_",,".reg 檔案,匯出檔案",false
+registry,登錄,注册表,註冊表,registry,0.90,mainland-term,台灣Windows系統術語,tech,exact,,,,false
 registry-key,登錄機碼,注册表项,註冊表項,registry key,0.90,mainland-term,台灣Windows系統術語,tech,exact,,,,true
 environment-variable,環境變數,环境变量,環境變量,environment variable,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
 path-variable,路徑變數,路径变量,路徑變量,path variable,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true

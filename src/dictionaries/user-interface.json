@@ -888,15 +888,9 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "Ctrl+V",
-          "剪貼簿",
-          "編輯選單",
-          "文字編輯器"
-        ],
         "exclude": [
           "膠水",
           "膠帶",
@@ -911,15 +905,9 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "Ctrl+V",
-          "剪貼簿",
-          "編輯選單",
-          "文字編輯器"
-        ],
         "exclude": [
           "膠水",
           "膠帶",
@@ -934,15 +922,9 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "Ctrl+V",
-          "剪貼簿",
-          "編輯選單",
-          "文字編輯器"
-        ],
         "exclude": [
           "膠水",
           "膠帶",
@@ -957,15 +939,9 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "Ctrl+V",
-          "剪貼簿",
-          "編輯選單",
-          "文字編輯器"
-        ],
         "exclude": [
           "膠水",
           "膠帶",
@@ -1372,88 +1348,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Firefox",
-          "瀏覽器選單",
-          "Chrome 書籤",
-          "瀏覽器工具列"
-        ],
-        "exclude": [
-          "有三個書籤",
-          "收藏夾裡",
-          "我的最愛資料夾",
-          "書籤資料夾"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "收藏夹_bookmark": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Firefox",
-          "瀏覽器選單",
-          "Chrome 書籤",
-          "瀏覽器工具列"
-        ],
-        "exclude": [
-          "有三個書籤",
-          "收藏夾裡",
-          "我的最愛資料夾",
-          "書籤資料夾"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "收藏夾": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Firefox",
-          "瀏覽器選單",
-          "Chrome 書籤",
-          "瀏覽器工具列"
-        ],
-        "exclude": [
-          "有三個書籤",
-          "收藏夾裡",
-          "我的最愛資料夾",
-          "書籤資料夾"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "收藏夾_bookmark": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Firefox",
-          "瀏覽器選單",
-          "Chrome 書籤",
-          "瀏覽器工具列"
-        ],
-        "exclude": [
-          "有三個書籤",
-          "收藏夾裡",
-          "我的最愛資料夾",
-          "書籤資料夾"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "浏览器扩展": {
       "taiwan": "擴充套件",
@@ -3950,80 +3870,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "macOS",
-          "Mac",
-          "Apple",
-          "Finder"
-        ],
-        "exclude": [
-          "Windows",
-          "Linux"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "程序坞_dock": {
       "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "macOS",
-          "Mac",
-          "Apple",
-          "Finder"
-        ],
-        "exclude": [
-          "Windows",
-          "Linux"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "程序塢": {
       "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "macOS",
-          "Mac",
-          "Apple",
-          "Finder"
-        ],
-        "exclude": [
-          "Windows",
-          "Linux"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "程序塢_dock": {
       "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "macOS",
-          "Mac",
-          "Apple",
-          "Finder"
-        ],
-        "exclude": [
-          "Windows",
-          "Linux"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "启动器": {
       "taiwan": "啟動器",

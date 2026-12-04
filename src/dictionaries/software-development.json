@@ -1798,16 +1798,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "API",
-          "SDK",
-          "程式",
-          "回呼",
-          "公開方法"
-        ],
         "exclude": [
           "水管",
           "管線",
@@ -1823,16 +1816,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "API",
-          "SDK",
-          "程式",
-          "回呼",
-          "公開方法"
-        ],
         "exclude": [
           "水管",
           "管線",
@@ -3362,88 +3348,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "SQL",
-          "資料庫交易",
-          "交易失敗",
-          "交易中止",
-          "ROLLBACK"
-        ],
-        "exclude": [
-          "版本發佈",
-          "版本發布",
-          "部署"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "回滚_rollback": {
       "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "SQL",
-          "資料庫交易",
-          "交易失敗",
-          "交易中止",
-          "ROLLBACK"
-        ],
-        "exclude": [
-          "版本發佈",
-          "版本發布",
-          "部署"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "回滾": {
       "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "SQL",
-          "資料庫交易",
-          "交易失敗",
-          "交易中止",
-          "ROLLBACK"
-        ],
-        "exclude": [
-          "版本發佈",
-          "版本發布",
-          "部署"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "回滾_rollback": {
       "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "SQL",
-          "資料庫交易",
-          "交易失敗",
-          "交易中止",
-          "ROLLBACK"
-        ],
-        "exclude": [
-          "版本發佈",
-          "版本發布",
-          "部署"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "单元测试": {
       "taiwan": "單元測試",

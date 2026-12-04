@@ -1810,88 +1810,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存储_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存儲": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存儲_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "磁盘阵列": {
       "taiwan": "磁碟陣列",
@@ -2022,17 +1966,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣光學技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "高功率",
-          "二氧化碳",
-          "光纖",
-          "半導體",
-          "切割機",
-          "測距"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2048,17 +1984,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣光學技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "高功率",
-          "二氧化碳",
-          "光纖",
-          "半導體",
-          "切割機",
-          "測距"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2234,19 +2162,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2261,19 +2179,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2288,19 +2196,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2315,19 +2213,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",

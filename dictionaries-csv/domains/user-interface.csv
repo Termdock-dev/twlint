@@ -19,7 +19,7 @@ image,影像,图像,圖像,image,0.85,mainland-term,台灣多媒體標準,tech,c
 cursor,游標,光标,光標,cursor,0.90,mainland-term,台灣介面操作標準,tech,exact,,,,true
 pointer,指標,指针,指針,pointer,0.90,mainland-term,台灣介面元素標準,tech,context_sensitive,"記憶體,內存,位址,地址,C++,解參照,解引用",,"鐘錶,時鐘,儀表,十二點,空速",false
 clipboard,剪貼簿,剪贴板,剪貼板,clipboard,0.90,mainland-term,台灣系統功能標準,tech,context_sensitive,"Windows,Win+V",,"Apple,Mac,iPhone,iPad,通用剪貼板",false
-paste,貼上,粘贴,粘貼,paste,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"Ctrl+V,剪貼簿,編輯選單,文字編輯器",,"膠水,膠帶,黏著,木板,海報",false
+paste,貼上,粘贴,粘貼,paste,0.90,mainland-term,台灣編輯操作標準,tech,exact,,,"膠水,膠帶,黏著,木板,海報",false
 cut,剪下,剪切,剪切,cut,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"Ctrl+X,剪貼簿,剪貼板,文字編輯器,檔案總管",,"剪切強度,剪切應力,剪切力,金屬剪切",false
 copy,複製,拷贝,拷貝,copy,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"Windows,檔案總管,資源管理器,Ctrl+C",,"電影,Apple,Mac,iPhone,通用剪貼板,拷貝與貼上",false
 undo,復原,撤销,撤銷,undo,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"編輯,操作,按鈕,快捷鍵,Ctrl,Cmd,上一步",,,false
@@ -27,7 +27,7 @@ find,尋找,查找,查找,find,0.90,mainland-term,台灣編輯操作標準,tech,
 replace,取代,替换,替換,replace,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"查找,尋找,搜尋,Ctrl,Cmd,快捷鍵,編輯器,全部",,,false
 refresh,重新整理,刷新,刷新,refresh,0.90,mainland-term,台灣瀏覽器操作,tech,context_sensitive,"頁面,網頁,瀏覽器,畫面,F5,按鈕,快取",,"刷新紀錄,刷新個人",false
 reload,重新載入,重新加载,重新加載,reload,0.90,mainland-term,台灣瀏覽器操作,tech,exact,,,,true
-bookmark,書籤,收藏夹,收藏夾,bookmark,0.90,mainland-term,台灣瀏覽器功能,tech,context_sensitive,"Firefox,瀏覽器選單,Chrome 書籤,瀏覽器工具列",,"有三個書籤,收藏夾裡,我的最愛資料夾,書籤資料夾",false
+bookmark,書籤,收藏夹,收藏夾,bookmark,0.90,mainland-term,台灣瀏覽器功能,tech,exact,,,,false
 extension-browser,擴充套件,浏览器扩展,瀏覽器擴展,browser extension,0.90,mainland-term,台灣瀏覽器功能,tech,exact,,,,true
 incognito,無痕模式,隐身模式,隱身模式,incognito,0.90,mainland-term,台灣瀏覽器隱私,tech,exact,,,,true
 private-browsing,隱私瀏覽,隐私浏览,隱私瀏覽,private browsing,0.85,mainland-term,台灣瀏覽器隱私,tech,exact,,,,true
@@ -85,7 +85,7 @@ directory,目錄,目录,目錄,directory,0.85,mainland-term,台灣檔案系統�
 path,路徑,路径,路徑,path,0.85,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 extension,副檔名,扩展名,擴展名,extension,0.90,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 taskbar,工作列,任务栏,任務欄,taskbar,0.90,mainland-term,台灣桌面元件術語,tech,exact,,,,true
-dock,Dock,程序坞,程序塢,dock,0.90,mainland-term,台灣macOS介面元件,tech,context_sensitive,"macOS,Mac,Apple,Finder",,"Windows,Linux",false
+dock,Dock,程序坞,程序塢,dock,0.90,mainland-term,台灣macOS介面元件,tech,exact,,,,false
 launcher,啟動器,启动器,啟動器,launcher,0.85,mainland-term,台灣應用程式管理,tech,exact,,,,true
 widget,小工具,小部件,小部件,widget,0.90,mainland-term,台灣桌面元件術語,tech,exact,,,,true
 gadget,小工具,小工具,小工具,gadget,0.80,mainland-term,台灣桌面輔助工具,tech,exact,,,,true
