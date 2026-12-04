@@ -111,6 +111,16 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await replacementsIn(text)).toContain(replacement)
   })
 
+  // 語境線索在 CSV 寫台灣用詞，大陸寫法的技術文字也要認得（函式／函數、呼叫／調用）
+  it.each([
+    ['調用這個函數會返回結果', '函式'],
+    ['在函數中調用另一個方法', '呼叫'],
+    ['操作系統調度進程', '行程'],
+    ['先設置好默認值', '預設']
+  ])('reads domain cues in mainland spelling: %s', async (text, replacement) => {
+    expect(await replacementsIn(text)).toContain(replacement)
+  })
+
   // 建議詞只對其中一義，所以只提示、不自動改
   it.each([
     ['實驗室保存克隆羊的樣本', '複製'],
