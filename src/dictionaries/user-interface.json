@@ -2,7 +2,7 @@
   "metadata": {
     "name": "user-interface",
     "version": "1.5.2",
-    "entries": 99
+    "entries": 100
   },
   "lookup": {
     "窗口": {
@@ -572,16 +572,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "像素",
-          "解析度",
-          "分辨率",
-          "格式",
-          "PNG",
-          "JPG",
-          "點陣",
-          "渲染",
-          "處理器",
-          "GPU"
+          "相機",
+          "照相機",
+          "攝影機",
+          "視訊擷取",
+          "醫學攝影",
+          "攝影機畫面"
+        ],
+        "exclude": [
+          "向量",
+          "圖像處理",
+          "處理 3D 圖像",
+          "App 圖像",
+          "應用程式圖像"
         ]
       }
     },
@@ -594,16 +597,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "像素",
-          "解析度",
-          "分辨率",
-          "格式",
-          "PNG",
-          "JPG",
-          "點陣",
-          "渲染",
-          "處理器",
-          "GPU"
+          "相機",
+          "照相機",
+          "攝影機",
+          "視訊擷取",
+          "醫學攝影",
+          "攝影機畫面"
+        ],
+        "exclude": [
+          "向量",
+          "圖像處理",
+          "處理 3D 圖像",
+          "App 圖像",
+          "應用程式圖像"
         ]
       }
     },
@@ -616,16 +622,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "像素",
-          "解析度",
-          "分辨率",
-          "格式",
-          "PNG",
-          "JPG",
-          "點陣",
-          "渲染",
-          "處理器",
-          "GPU"
+          "相機",
+          "照相機",
+          "攝影機",
+          "視訊擷取",
+          "醫學攝影",
+          "攝影機畫面"
+        ],
+        "exclude": [
+          "向量",
+          "圖像處理",
+          "處理 3D 圖像",
+          "App 圖像",
+          "應用程式圖像"
         ]
       }
     },
@@ -638,16 +647,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "像素",
-          "解析度",
-          "分辨率",
-          "格式",
-          "PNG",
-          "JPG",
-          "點陣",
-          "渲染",
-          "處理器",
-          "GPU"
+          "相機",
+          "照相機",
+          "攝影機",
+          "視訊擷取",
+          "醫學攝影",
+          "攝影機畫面"
+        ],
+        "exclude": [
+          "向量",
+          "圖像處理",
+          "處理 3D 圖像",
+          "App 圖像",
+          "應用程式圖像"
         ]
       }
     },
@@ -688,144 +700,422 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面元素標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指针_pointer": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面元素標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指針": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面元素標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指針_pointer": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面元素標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "剪贴板": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪贴板_clipboard": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪貼板": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪貼板_clipboard": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "粘贴": {
       "taiwan": "貼上",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+V",
+          "剪貼簿",
+          "編輯選單",
+          "文字編輯器"
+        ],
+        "exclude": [
+          "膠水",
+          "膠帶",
+          "黏著",
+          "木板",
+          "海報"
+        ]
+      }
     },
     "粘贴_paste": {
       "taiwan": "貼上",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+V",
+          "剪貼簿",
+          "編輯選單",
+          "文字編輯器"
+        ],
+        "exclude": [
+          "膠水",
+          "膠帶",
+          "黏著",
+          "木板",
+          "海報"
+        ]
+      }
     },
     "粘貼": {
       "taiwan": "貼上",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+V",
+          "剪貼簿",
+          "編輯選單",
+          "文字編輯器"
+        ],
+        "exclude": [
+          "膠水",
+          "膠帶",
+          "黏著",
+          "木板",
+          "海報"
+        ]
+      }
     },
     "粘貼_paste": {
       "taiwan": "貼上",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+V",
+          "剪貼簿",
+          "編輯選單",
+          "文字編輯器"
+        ],
+        "exclude": [
+          "膠水",
+          "膠帶",
+          "黏著",
+          "木板",
+          "海報"
+        ]
+      }
     },
     "剪切": {
       "taiwan": "剪下",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+X",
+          "剪貼簿",
+          "剪貼板",
+          "文字編輯器",
+          "檔案總管"
+        ],
+        "exclude": [
+          "剪切強度",
+          "剪切應力",
+          "剪切力",
+          "金屬剪切"
+        ]
+      }
     },
     "剪切_cut": {
       "taiwan": "剪下",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣編輯操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Ctrl+X",
+          "剪貼簿",
+          "剪貼板",
+          "文字編輯器",
+          "檔案總管"
+        ],
+        "exclude": [
+          "剪切強度",
+          "剪切應力",
+          "剪切力",
+          "金屬剪切"
+        ]
+      }
     },
     "拷贝": {
       "taiwan": "複製",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣檔案操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "資源管理器",
+          "Ctrl+C"
+        ],
+        "exclude": [
+          "電影",
+          "Apple",
+          "Mac",
+          "iPhone",
+          "通用剪貼板",
+          "拷貝與貼上"
+        ]
+      }
     },
     "拷贝_copy": {
       "taiwan": "複製",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣檔案操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "資源管理器",
+          "Ctrl+C"
+        ],
+        "exclude": [
+          "電影",
+          "Apple",
+          "Mac",
+          "iPhone",
+          "通用剪貼板",
+          "拷貝與貼上"
+        ]
+      }
     },
     "拷貝": {
       "taiwan": "複製",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣檔案操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "資源管理器",
+          "Ctrl+C"
+        ],
+        "exclude": [
+          "電影",
+          "Apple",
+          "Mac",
+          "iPhone",
+          "通用剪貼板",
+          "拷貝與貼上"
+        ]
+      }
     },
     "拷貝_copy": {
       "taiwan": "複製",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣檔案操作標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "資源管理器",
+          "Ctrl+C"
+        ],
+        "exclude": [
+          "電影",
+          "Apple",
+          "Mac",
+          "iPhone",
+          "通用剪貼板",
+          "拷貝與貼上"
+        ]
+      }
     },
     "撤销": {
       "taiwan": "復原",
@@ -1082,32 +1372,88 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Firefox",
+          "瀏覽器選單",
+          "Chrome 書籤",
+          "瀏覽器工具列"
+        ],
+        "exclude": [
+          "有三個書籤",
+          "收藏夾裡",
+          "我的最愛資料夾",
+          "書籤資料夾"
+        ]
+      }
     },
     "收藏夹_bookmark": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Firefox",
+          "瀏覽器選單",
+          "Chrome 書籤",
+          "瀏覽器工具列"
+        ],
+        "exclude": [
+          "有三個書籤",
+          "收藏夾裡",
+          "我的最愛資料夾",
+          "書籤資料夾"
+        ]
+      }
     },
     "收藏夾": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Firefox",
+          "瀏覽器選單",
+          "Chrome 書籤",
+          "瀏覽器工具列"
+        ],
+        "exclude": [
+          "有三個書籤",
+          "收藏夾裡",
+          "我的最愛資料夾",
+          "書籤資料夾"
+        ]
+      }
     },
     "收藏夾_bookmark": {
       "taiwan": "書籤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣瀏覽器功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Firefox",
+          "瀏覽器選單",
+          "Chrome 書籤",
+          "瀏覽器工具列"
+        ],
+        "exclude": [
+          "有三個書籤",
+          "收藏夾裡",
+          "我的最愛資料夾",
+          "書籤資料夾"
+        ]
+      }
     },
     "浏览器扩展": {
       "taiwan": "擴充套件",
@@ -1274,32 +1620,92 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "安裝程式",
+          "安裝程序",
+          "設定程式",
+          "疑難排解",
+          "安裝模式"
+        ],
+        "exclude": [
+          "登山",
+          "旅遊",
+          "旅行",
+          "景點"
+        ]
+      }
     },
     "向导_wizard": {
       "taiwan": "精靈",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "安裝程式",
+          "安裝程序",
+          "設定程式",
+          "疑難排解",
+          "安裝模式"
+        ],
+        "exclude": [
+          "登山",
+          "旅遊",
+          "旅行",
+          "景點"
+        ]
+      }
     },
     "嚮導": {
       "taiwan": "精靈",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "安裝程式",
+          "安裝程序",
+          "設定程式",
+          "疑難排解",
+          "安裝模式"
+        ],
+        "exclude": [
+          "登山",
+          "旅遊",
+          "旅行",
+          "景點"
+        ]
+      }
     },
     "嚮導_wizard": {
       "taiwan": "精靈",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "安裝程式",
+          "安裝程序",
+          "設定程式",
+          "疑難排解",
+          "安裝模式"
+        ],
+        "exclude": [
+          "登山",
+          "旅遊",
+          "旅行",
+          "景點"
+        ]
+      }
     },
     "模板": {
       "taiwan": "範本",
@@ -1537,33 +1943,85 @@
       "taiwan": "快速鍵",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣鍵盤操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "快速鍵設定頁",
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "筆電",
+          "ASUS",
+          "熱鍵功能",
+          "出廠設定"
+        ]
+      }
     },
     "热键_hotkey": {
       "taiwan": "快速鍵",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣鍵盤操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "快速鍵設定頁",
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "筆電",
+          "ASUS",
+          "熱鍵功能",
+          "出廠設定"
+        ]
+      }
     },
     "熱鍵": {
       "taiwan": "快速鍵",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣鍵盤操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "快速鍵設定頁",
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "筆電",
+          "ASUS",
+          "熱鍵功能",
+          "出廠設定"
+        ]
+      }
     },
     "熱鍵_hotkey": {
       "taiwan": "快速鍵",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣鍵盤操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "快速鍵設定頁",
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "筆電",
+          "ASUS",
+          "熱鍵功能",
+          "出廠設定"
+        ]
+      }
     },
     "键盘快捷键": {
       "taiwan": "鍵盤快速鍵",
@@ -1666,32 +2124,92 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣滑鼠操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "滑鼠",
+          "鼠標",
+          "鼠標左鍵",
+          "觸控板",
+          "檔案總管"
+        ],
+        "exclude": [
+          "球員",
+          "羽球",
+          "撞球",
+          "排球"
+        ]
+      }
     },
     "双击_double_click": {
       "taiwan": "按兩下",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣滑鼠操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "滑鼠",
+          "鼠標",
+          "鼠標左鍵",
+          "觸控板",
+          "檔案總管"
+        ],
+        "exclude": [
+          "球員",
+          "羽球",
+          "撞球",
+          "排球"
+        ]
+      }
     },
     "雙擊": {
       "taiwan": "按兩下",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣滑鼠操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "滑鼠",
+          "鼠標",
+          "鼠標左鍵",
+          "觸控板",
+          "檔案總管"
+        ],
+        "exclude": [
+          "球員",
+          "羽球",
+          "撞球",
+          "排球"
+        ]
+      }
     },
     "雙擊_double_click": {
       "taiwan": "按兩下",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣滑鼠操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "滑鼠",
+          "鼠標",
+          "鼠標左鍵",
+          "觸控板",
+          "檔案總管"
+        ],
+        "exclude": [
+          "球員",
+          "羽球",
+          "撞球",
+          "排球"
+        ]
+      }
     },
     "拖放": {
       "taiwan": "拖放",
@@ -1922,32 +2440,100 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字顯示術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "字型",
+          "字體",
+          "字體設置",
+          "排版",
+          "pt",
+          "點數"
+        ],
+        "exclude": [
+          "國字號",
+          "字號令",
+          "公文",
+          "商號",
+          "文號"
+        ]
+      }
     },
     "字号_font_size": {
       "taiwan": "字型大小",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字顯示術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "字型",
+          "字體",
+          "字體設置",
+          "排版",
+          "pt",
+          "點數"
+        ],
+        "exclude": [
+          "國字號",
+          "字號令",
+          "公文",
+          "商號",
+          "文號"
+        ]
+      }
     },
     "字號": {
       "taiwan": "字型大小",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字顯示術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "字型",
+          "字體",
+          "字體設置",
+          "排版",
+          "pt",
+          "點數"
+        ],
+        "exclude": [
+          "國字號",
+          "字號令",
+          "公文",
+          "商號",
+          "文號"
+        ]
+      }
     },
     "字號_font_size": {
       "taiwan": "字型大小",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字顯示術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "字型",
+          "字體",
+          "字體設置",
+          "排版",
+          "pt",
+          "點數"
+        ],
+        "exclude": [
+          "國字號",
+          "字號令",
+          "公文",
+          "商號",
+          "文號"
+        ]
+      }
     },
     "粗体": {
       "taiwan": "粗體",
@@ -2114,32 +2700,80 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字排版術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "橫排",
+          "水平排版",
+          "段落工具列"
+        ],
+        "exclude": [
+          "垂直",
+          "直式",
+          "直排"
+        ]
+      }
     },
     "两端对齐_justify": {
       "taiwan": "左右對齊",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字排版術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "橫排",
+          "水平排版",
+          "段落工具列"
+        ],
+        "exclude": [
+          "垂直",
+          "直式",
+          "直排"
+        ]
+      }
     },
     "兩端對齊": {
       "taiwan": "左右對齊",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字排版術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "橫排",
+          "水平排版",
+          "段落工具列"
+        ],
+        "exclude": [
+          "垂直",
+          "直式",
+          "直排"
+        ]
+      }
     },
     "兩端對齊_justify": {
       "taiwan": "左右對齊",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣文字排版術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "橫排",
+          "水平排版",
+          "段落工具列"
+        ],
+        "exclude": [
+          "垂直",
+          "直式",
+          "直排"
+        ]
+      }
     },
     "缩进": {
       "taiwan": "縮排",
@@ -2428,32 +3062,104 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資料處理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSV",
+          "JSON",
+          "Excel",
+          "PDF",
+          "檔案格式",
+          "文件格式",
+          "附檔名"
+        ],
+        "exclude": [
+          "公理",
+          "定理",
+          "公式",
+          "推導",
+          "方程式"
+        ]
+      }
     },
     "导出_export": {
       "taiwan": "匯出",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資料處理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSV",
+          "JSON",
+          "Excel",
+          "PDF",
+          "檔案格式",
+          "文件格式",
+          "附檔名"
+        ],
+        "exclude": [
+          "公理",
+          "定理",
+          "公式",
+          "推導",
+          "方程式"
+        ]
+      }
     },
     "導出": {
       "taiwan": "匯出",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資料處理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSV",
+          "JSON",
+          "Excel",
+          "PDF",
+          "檔案格式",
+          "文件格式",
+          "附檔名"
+        ],
+        "exclude": [
+          "公理",
+          "定理",
+          "公式",
+          "推導",
+          "方程式"
+        ]
+      }
     },
     "導出_export": {
       "taiwan": "匯出",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資料處理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSV",
+          "JSON",
+          "Excel",
+          "PDF",
+          "檔案格式",
+          "文件格式",
+          "附檔名"
+        ],
+        "exclude": [
+          "公理",
+          "定理",
+          "公式",
+          "推導",
+          "方程式"
+        ]
+      }
     },
     "导入": {
       "taiwan": "匯入",
@@ -2464,24 +3170,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -2494,24 +3198,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -2524,24 +3226,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -2554,24 +3254,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -2628,32 +3326,100 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "介面選單",
+          "界面菜單",
+          "檢視模式",
+          "切換",
+          "清單模式",
+          "視窗配置"
+        ],
+        "exclude": [
+          "工程製圖",
+          "投影",
+          "剖面",
+          "立體圖",
+          "資料庫視圖"
+        ]
+      }
     },
     "视图_view": {
       "taiwan": "檢視",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "介面選單",
+          "界面菜單",
+          "檢視模式",
+          "切換",
+          "清單模式",
+          "視窗配置"
+        ],
+        "exclude": [
+          "工程製圖",
+          "投影",
+          "剖面",
+          "立體圖",
+          "資料庫視圖"
+        ]
+      }
     },
     "視圖": {
       "taiwan": "檢視",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "介面選單",
+          "界面菜單",
+          "檢視模式",
+          "切換",
+          "清單模式",
+          "視窗配置"
+        ],
+        "exclude": [
+          "工程製圖",
+          "投影",
+          "剖面",
+          "立體圖",
+          "資料庫視圖"
+        ]
+      }
     },
     "視圖_view": {
       "taiwan": "檢視",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "介面選單",
+          "界面菜單",
+          "檢視模式",
+          "切換",
+          "清單模式",
+          "視窗配置"
+        ],
+        "exclude": [
+          "工程製圖",
+          "投影",
+          "剖面",
+          "立體圖",
+          "資料庫視圖"
+        ]
+      }
     },
     "编辑": {
       "taiwan": "編輯",
@@ -2984,25 +3750,24 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "系統",
-          "程式",
-          "軟體",
-          "下載",
-          "上傳",
-          "刪除",
-          "複製",
-          "路徑",
-          "資料夾",
           "副檔名",
           ".json",
           ".txt",
           ".md",
-          "config",
-          "README"
+          ".csv",
+          "檔案總管",
+          "文件管理器",
+          "檔案路徑",
+          "路徑列",
+          "下載系統"
         ],
         "exclude": [
           "公文",
-          "正式"
+          "正式文件",
+          "申請文件",
+          "報名文件",
+          "證明文件",
+          "審查文件"
         ]
       }
     },
@@ -3015,25 +3780,24 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "系統",
-          "程式",
-          "軟體",
-          "下載",
-          "上傳",
-          "刪除",
-          "複製",
-          "路徑",
-          "資料夾",
           "副檔名",
           ".json",
           ".txt",
           ".md",
-          "config",
-          "README"
+          ".csv",
+          "檔案總管",
+          "文件管理器",
+          "檔案路徑",
+          "路徑列",
+          "下載系統"
         ],
         "exclude": [
           "公文",
-          "正式"
+          "正式文件",
+          "申請文件",
+          "報名文件",
+          "證明文件",
+          "審查文件"
         ]
       }
     },
@@ -3182,36 +3946,84 @@
       "autofix_safe": true
     },
     "程序坞": {
-      "taiwan": "工具列",
+      "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "macOS",
+          "Mac",
+          "Apple",
+          "Finder"
+        ],
+        "exclude": [
+          "Windows",
+          "Linux"
+        ]
+      }
     },
     "程序坞_dock": {
-      "taiwan": "工具列",
+      "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "macOS",
+          "Mac",
+          "Apple",
+          "Finder"
+        ],
+        "exclude": [
+          "Windows",
+          "Linux"
+        ]
+      }
     },
     "程序塢": {
-      "taiwan": "工具列",
+      "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "macOS",
+          "Mac",
+          "Apple",
+          "Finder"
+        ],
+        "exclude": [
+          "Windows",
+          "Linux"
+        ]
+      }
     },
     "程序塢_dock": {
-      "taiwan": "工具列",
+      "taiwan": "Dock",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣macOS介面元件",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "macOS",
+          "Mac",
+          "Apple",
+          "Finder"
+        ],
+        "exclude": [
+          "Windows",
+          "Linux"
+        ]
+      }
     },
     "启动器": {
       "taiwan": "啟動器",
@@ -3282,32 +4094,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣桌面美化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "桌面設定",
+          "桌面設置",
+          "鎖定畫面",
+          "鎖屏",
+          "Windows 個人化"
+        ],
+        "exclude": [
+          "發霉",
+          "裝潢",
+          "牆壁",
+          "牆面",
+          "室內裝修"
+        ]
+      }
     },
     "壁纸_wallpaper": {
       "taiwan": "桌布",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣桌面美化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "桌面設定",
+          "桌面設置",
+          "鎖定畫面",
+          "鎖屏",
+          "Windows 個人化"
+        ],
+        "exclude": [
+          "發霉",
+          "裝潢",
+          "牆壁",
+          "牆面",
+          "室內裝修"
+        ]
+      }
     },
     "壁紙": {
       "taiwan": "桌布",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣桌面美化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "桌面設定",
+          "桌面設置",
+          "鎖定畫面",
+          "鎖屏",
+          "Windows 個人化"
+        ],
+        "exclude": [
+          "發霉",
+          "裝潢",
+          "牆壁",
+          "牆面",
+          "室內裝修"
+        ]
+      }
     },
     "壁紙_wallpaper": {
       "taiwan": "桌布",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣桌面美化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "桌面設定",
+          "桌面設置",
+          "鎖定畫面",
+          "鎖屏",
+          "Windows 個人化"
+        ],
+        "exclude": [
+          "發霉",
+          "裝潢",
+          "牆壁",
+          "牆面",
+          "室內裝修"
+        ]
+      }
     },
     "主题": {
       "taiwan": "主題",
@@ -3351,20 +4227,22 @@
       "context": {
         "before": [
           "CSS",
-          "網頁",
-          "介面",
-          "頁面",
-          "flexbox",
-          "grid",
-          "UI",
-          "排版",
-          "元件"
+          "Flexbox",
+          "Grid",
+          "版面",
+          "版型",
+          "頁面排版"
         ],
         "exclude": [
+          "市場",
+          "策略",
           "戰略",
-          "全球",
           "產業",
-          "市場"
+          "企業布局",
+          "企業佈局",
+          "企業的布局",
+          "企業的佈局",
+          "人事"
         ]
       }
     },
@@ -3378,20 +4256,22 @@
       "context": {
         "before": [
           "CSS",
-          "網頁",
-          "介面",
-          "頁面",
-          "flexbox",
-          "grid",
-          "UI",
-          "排版",
-          "元件"
+          "Flexbox",
+          "Grid",
+          "版面",
+          "版型",
+          "頁面排版"
         ],
         "exclude": [
+          "市場",
+          "策略",
           "戰略",
-          "全球",
           "產業",
-          "市場"
+          "企業布局",
+          "企業佈局",
+          "企業的布局",
+          "企業的佈局",
+          "人事"
         ]
       }
     },
@@ -3400,32 +4280,92 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "顯示設定",
+          "顯示設置",
+          "試算表",
+          "對齊物件",
+          "參考線"
+        ],
+        "exclude": [
+          "曲面",
+          "三維網格",
+          "有限元素",
+          "地圖網格"
+        ]
+      }
     },
     "网格_grid": {
       "taiwan": "格線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "顯示設定",
+          "顯示設置",
+          "試算表",
+          "對齊物件",
+          "參考線"
+        ],
+        "exclude": [
+          "曲面",
+          "三維網格",
+          "有限元素",
+          "地圖網格"
+        ]
+      }
     },
     "網格": {
       "taiwan": "格線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "顯示設定",
+          "顯示設置",
+          "試算表",
+          "對齊物件",
+          "參考線"
+        ],
+        "exclude": [
+          "曲面",
+          "三維網格",
+          "有限元素",
+          "地圖網格"
+        ]
+      }
     },
     "網格_grid": {
       "taiwan": "格線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣介面設計術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "顯示設定",
+          "顯示設置",
+          "試算表",
+          "對齊物件",
+          "參考線"
+        ],
+        "exclude": [
+          "曲面",
+          "三維網格",
+          "有限元素",
+          "地圖網格"
+        ]
+      }
     },
     "侧边栏": {
       "taiwan": "側邊欄",
@@ -3559,18 +4499,21 @@
       "taiwan": "擷圖",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣螢幕操作標準",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "快捷鍵",
-          "PrintScreen",
-          "屏幕",
-          "截屏"
+          "文件術語表",
+          "介面詞彙表",
+          "擷圖工具的正式名稱"
         ],
         "exclude": [
-          "螢幕截圖"
+          "Mac",
+          "iPhone",
+          "Android",
+          "拍攝截圖",
+          "快捷鍵截圖"
         ]
       }
     },
@@ -3578,18 +4521,21 @@
       "taiwan": "擷圖",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣螢幕操作標準",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "快捷鍵",
-          "PrintScreen",
-          "屏幕",
-          "截屏"
+          "文件術語表",
+          "介面詞彙表",
+          "擷圖工具的正式名稱"
         ],
         "exclude": [
-          "螢幕截圖"
+          "Mac",
+          "iPhone",
+          "Android",
+          "拍攝截圖",
+          "快捷鍵截圖"
         ]
       }
     },
@@ -3597,18 +4543,21 @@
       "taiwan": "擷圖",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣螢幕操作標準",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "快捷鍵",
-          "PrintScreen",
-          "屏幕",
-          "截屏"
+          "文件術語表",
+          "介面詞彙表",
+          "擷圖工具的正式名稱"
         ],
         "exclude": [
-          "螢幕截圖"
+          "Mac",
+          "iPhone",
+          "Android",
+          "拍攝截圖",
+          "快捷鍵截圖"
         ]
       }
     },
@@ -3616,18 +4565,108 @@
       "taiwan": "擷圖",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣螢幕操作標準",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "快捷鍵",
-          "PrintScreen",
-          "屏幕",
-          "截屏"
+          "文件術語表",
+          "介面詞彙表",
+          "擷圖工具的正式名稱"
         ],
         "exclude": [
-          "螢幕截圖"
+          "Mac",
+          "iPhone",
+          "Android",
+          "拍攝截圖",
+          "快捷鍵截圖"
+        ]
+      }
+    },
+    "布局_layout_normalized": {
+      "taiwan": "版面配置",
+      "confidence": 0.85,
+      "category": "mainland-term",
+      "reason": "台灣介面設計術語",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSS",
+          "Flexbox",
+          "Grid",
+          "版面",
+          "版型",
+          "頁面排版"
+        ],
+        "exclude": [
+          "市場",
+          "策略",
+          "戰略",
+          "產業",
+          "企業布局",
+          "企業佈局",
+          "企業的布局",
+          "企業的佈局",
+          "人事"
+        ]
+      }
+    },
+    "佈局": {
+      "taiwan": "版面配置",
+      "confidence": 0.85,
+      "category": "mainland-term",
+      "reason": "台灣介面設計術語",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSS",
+          "Flexbox",
+          "Grid",
+          "版面",
+          "版型",
+          "頁面排版"
+        ],
+        "exclude": [
+          "市場",
+          "策略",
+          "戰略",
+          "產業",
+          "企業布局",
+          "企業佈局",
+          "企業的布局",
+          "企業的佈局",
+          "人事"
+        ]
+      }
+    },
+    "佈局_layout_normalized": {
+      "taiwan": "版面配置",
+      "confidence": 0.85,
+      "category": "mainland-term",
+      "reason": "台灣介面設計術語",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "CSS",
+          "Flexbox",
+          "Grid",
+          "版面",
+          "版型",
+          "頁面排版"
+        ],
+        "exclude": [
+          "市場",
+          "策略",
+          "戰略",
+          "產業",
+          "企業布局",
+          "企業佈局",
+          "企業的布局",
+          "企業的佈局",
+          "人事"
         ]
       }
     }

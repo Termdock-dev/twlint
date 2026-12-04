@@ -12,7 +12,7 @@
       "description": "AI新興技術",
       "type": "domain",
       "required": false,
-      "entries": 107
+      "entries": 108
     },
     {
       "name": "business-finance",
@@ -26,7 +26,7 @@
       "description": "核心詞庫",
       "type": "core",
       "required": true,
-      "entries": 138
+      "entries": 139
     },
     {
       "name": "hardware-3c",
@@ -40,7 +40,7 @@
       "description": "網路雲端",
       "type": "domain",
       "required": false,
-      "entries": 109
+      "entries": 110
     },
     {
       "name": "operating-system",
@@ -54,21 +54,21 @@
       "description": "社群媒體",
       "type": "domain",
       "required": false,
-      "entries": 95
+      "entries": 97
     },
     {
       "name": "software-development",
       "description": "軟體開發",
       "type": "domain",
       "required": false,
-      "entries": 162
+      "entries": 164
     },
     {
       "name": "user-interface",
       "description": "使用者介面",
       "type": "domain",
       "required": false,
-      "entries": 99
+      "entries": 100
     }
   ],
   "version": "1.5.2"

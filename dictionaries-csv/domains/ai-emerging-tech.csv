@@ -14,21 +14,21 @@ dataset,資料集,数据集,數據集,dataset,0.90,mainland-term,台灣AI資料�
 training-data,訓練資料,训练数据,訓練數據,training data,0.90,mainland-term,台灣AI資料類型,tech,exact,,,,true
 validation-data,驗證資料,验证数据,驗證數據,validation data,0.90,mainland-term,台灣AI資料類型,tech,exact,,,,true
 test-data,測試資料,测试数据,測試數據,test data,0.90,mainland-term,台灣AI資料類型,tech,exact,,,,true
-overfitting,過度擬合,过拟合,過擬合,overfitting,0.90,mainland-term,台灣AI模型問題,tech,exact,,,,true
+overfitting,過度擬合,过拟合,過擬合,overfitting,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"模型過擬合,正式課名",false
 underfitting,欠擬合,欠拟合,欠擬合,underfitting,0.90,mainland-term,台灣AI模型問題,tech,exact,,,,true
 gradient-descent,梯度下降,梯度下降,梯度下降,gradient descent,0.85,mainland-term,台灣AI優化方法,tech,exact,,,,true
 backpropagation,反向傳播,反向传播,反向傳播,backpropagation,0.90,mainland-term,台灣AI訓練方法,tech,exact,,,,true
 activation-function,激活函數,激活函数,激活函數,activation function,0.90,mainland-term,台灣神經網路元件,tech,exact,,,,true
 convolutional-neural-network,卷積神經網路,卷积神经网络,卷積神經網絡,CNN,0.90,mainland-term,台灣深度學習架構,tech,exact,,,,true
-recurrent-neural-network,遞迴神經網路,循环神经网络,循環神經網絡,RNN,0.90,mainland-term,台灣深度學習架構,tech,exact,,,,true
-transformer,轉換器,变换器,變換器,transformer,0.85,mainland-term,台灣深度學習架構,tech,exact,,,,true
+recurrent-neural-network,循環神經網路,循环神经网络,循環神經網絡,RNN,0.90,mainland-term,台灣深度學習架構,tech,exact,,,,true
+transformer,Transformer,变换器,變換器,transformer,0.85,mainland-term,台灣深度學習架構,tech,context_sensitive,"自注意力,注意力機制,自注意,交叉注意力,編碼器,解碼器",,"電壓,馬達,電源,電力,電路,變壓器",false
 attention-mechanism,注意力機制,注意力机制,注意力機制,attention mechanism,0.90,mainland-term,台灣深度學習技術,tech,exact,,,,true
 generative-ai,生成式AI,生成式AI,生成式AI,generative AI,0.85,mainland-term,台灣AI應用類型,tech,exact,,,,true
 large-language-model,大型語言模型,大语言模型,大語言模型,LLM,0.90,mainland-term,台灣AI模型類型,tech,exact,,,,true
 prompt-engineering,提示工程,提示工程,提示工程,prompt engineering,0.85,mainland-term,台灣AI互動技術,tech,exact,,,,true
 fine-tuning,微調,微调,微調,fine-tuning,0.85,mainland-term,台灣AI模型優化,tech,exact,,,,true
 embedding,嵌入,嵌入,嵌入,embedding,0.85,mainland-term,台灣AI表示方法,tech,exact,,,,true
-tokenization,分詞,分词,分詞,tokenization,0.90,mainland-term,台灣NLP處理技術,tech,exact,,,,true
+tokenization,分詞,分词,分詞,word segmentation,0.90,mainland-term,台灣NLP處理技術,tech,exact,,,,true
 chatgpt,ChatGPT,ChatGPT,ChatGPT,ChatGPT,0.80,mainland-term,台灣AI應用產品,tech,exact,,,,true
 gpt,GPT,GPT,GPT,GPT,0.80,mainland-term,台灣AI模型名稱,tech,exact,,,,true
 bert,BERT,BERT,BERT,BERT,0.80,mainland-term,台灣AI模型名稱,tech,exact,,,,true
@@ -65,10 +65,10 @@ quantum-computing,量子運算,量子计算,量子計算,quantum computing,0.90,
 qubit,量子位元,量子比特,量子比特,qubit,0.90,mainland-term,台灣量子運算單位,tech,exact,,,,true
 quantum-entanglement,量子糾纏,量子纠缠,量子糾纏,quantum entanglement,0.90,mainland-term,台灣量子物理現象,tech,exact,,,,true
 quantum-supremacy,量子優越性,量子优越性,量子優越性,quantum supremacy,0.90,mainland-term,台灣量子運算里程碑,tech,exact,,,,true
-biotechnology,生物科技,生物技术,生物技術,biotechnology,0.90,mainland-term,台灣生命科學技術,tech,exact,,,,true
-bioinformatics,生物資訊,生物信息学,生物信息學,bioinformatics,0.90,mainland-term,台灣跨領域科學,tech,exact,,,,true
-genome-sequencing,基因定序,基因测序,基因測序,genome sequencing,0.90,mainland-term,台灣基因體技術,tech,exact,,,,true
-crispr,基因編輯,基因编辑,基因編輯,CRISPR,0.90,mainland-term,台灣基因工程技術,tech,exact,,,,true
+biotechnology,生物科技,生物技术,生物技術,biotechnology,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"生物技術與新藥,生物技術中心,生物技術服務",false
+bioinformatics,生物資訊學,生物信息学,生物信息學,bioinformatics,0.90,mainland-term,台灣跨領域科學,tech,exact,,,,true
+genome-sequencing,基因定序,基因测序,基因測序,gene sequencing,0.90,mainland-term,台灣基因體技術,tech,exact,,,,true
+crispr,基因編輯,基因编辑,基因編輯,gene editing,0.90,mainland-term,台灣基因工程技術,tech,exact,,,,true
 synthetic-biology,合成生物學,合成生物学,合成生物學,synthetic biology,0.90,mainland-term,台灣生物工程領域,tech,exact,,,,true
 nanotechnology,奈米科技,纳米技术,納米技術,nanotechnology,0.90,mainland-term,台灣微型技術標準,tech,exact,,,,true
 nanomaterial,奈米材料,纳米材料,納米材料,nanomaterial,0.90,mainland-term,台灣先進材料技術,tech,exact,,,,true
@@ -80,7 +80,7 @@ autonomous-vehicle,自動駕駛車,自动驾驶车,自動駕駛車,autonomous ve
 self-driving,自動駕駛,自动驾驶,自動駕駛,self-driving,0.90,mainland-term,台灣智慧運輸技術,tech,exact,,,,true
 drone,無人機,无人机,無人機,drone,0.90,mainland-term,台灣無人載具技術,tech,exact,,,,true
 uav,無人飛行載具,无人飞行器,無人飛行器,UAV,0.90,mainland-term,台灣航空科技術語,tech,exact,,,,true
-lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,exact,,,,true
+lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,context_sensitive,"自駕,點雲,測距,光學感測,車用,車載,掃描,搭載",,"或稱,又稱,別名,引文,原文",false
 radar-tech,雷達,雷达,雷達,radar,0.80,mainland-term,台灣感測技術標準,tech,exact,,,,true
 sensor-fusion,感測器融合,传感器融合,傳感器融合,sensor fusion,0.90,mainland-term,台灣感測整合技術,tech,exact,,,,true
 renewable-energy,再生能源,可再生能源,可再生能源,renewable energy,0.90,mainland-term,台灣綠能技術標準,tech,exact,,,,true
@@ -100,9 +100,10 @@ digital-twin,數位雙胞胎,数字孪生,數字孿生,digital twin,0.90,mainlan
 industry-4,工業4.0,工业4.0,工業4.0,Industry 4.0,0.85,mainland-term,台灣製造業革新,tech,exact,,,,true
 cyber-physical-system,虛實整合系統,信息物理系统,信息物理系統,CPS,0.90,mainland-term,台灣工業自動化,tech,exact,,,,true
 digital-transformation,數位轉型,数字化转型,數字化轉型,digital transformation,0.90,mainland-term,台灣企業革新術語,tech,exact,,,,true
-big-data,巨量資料,大数据,大數據,big data,0.90,mainland-term,台灣資料技術術語,tech,exact,,,,true
-data-analytics,資料分析,数据分析,數據分析,data analytics,0.90,mainland-term,台灣資料處理術語,tech,exact,,,,true
+big-data,巨量資料,大数据,大數據,big data,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"大數據分析人才,課程名稱,引用",false
+data-analytics,資料分析,数据分析,數據分析,data analytics,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"數據分析人才,課程名稱,引用",false
 data-science,資料科學,数据科学,數據科學,data science,0.90,mainland-term,台灣跨領域學科,tech,exact,,,,true
 data-mining,資料探勘,数据挖掘,數據挖掘,data mining,0.90,mainland-term,台灣資料處理技術,tech,exact,,,,true
 predictive-analytics,預測分析,预测分析,預測分析,predictive analytics,0.90,mainland-term,台灣資料應用技術,tech,exact,,,,true
-smart,智慧,智能,智能,smart,0.90,mainland-term,台灣人工智慧標準,tech,exact,,,,true
+smart,智慧,智能,智能,smart,0.90,mainland-term,台灣人工智慧標準,tech,context_sensitive,,"手機,家電,音箱,手錶,燈具,恆溫器,門鎖","智能障礙,智能測驗,多元智能",false
+distributed-ledger-normalized,分散式帳本,分布式账本,分佈式賬本,distributed ledger,0.90,mainland-term,台灣區塊鏈架構,tech,exact,,,,true

@@ -2,7 +2,7 @@
   "metadata": {
     "name": "social-media",
     "version": "1.5.2",
-    "entries": 95
+    "entries": 97
   },
   "lookup": {
     "社交媒体": {
@@ -94,26 +94,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "發佈面板",
+          "發布面板",
+          "發文欄",
+          "發佈一則",
+          "發布一則"
+        ],
+        "exclude": [
+          "帳號狀態",
+          "訂單狀態",
+          "付款狀態",
+          "線上狀態"
         ]
       }
     },
@@ -126,26 +117,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "發佈面板",
+          "發布面板",
+          "發文欄",
+          "發佈一則",
+          "發布一則"
+        ],
+        "exclude": [
+          "帳號狀態",
+          "訂單狀態",
+          "付款狀態",
+          "線上狀態"
         ]
       }
     },
@@ -158,26 +140,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "發佈面板",
+          "發布面板",
+          "發文欄",
+          "發佈一則",
+          "發布一則"
+        ],
+        "exclude": [
+          "帳號狀態",
+          "訂單狀態",
+          "付款狀態",
+          "線上狀態"
         ]
       }
     },
@@ -190,26 +163,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "發佈面板",
+          "發布面板",
+          "發文欄",
+          "發佈一則",
+          "發布一則"
+        ],
+        "exclude": [
+          "帳號狀態",
+          "訂單狀態",
+          "付款狀態",
+          "線上狀態"
         ]
       }
     },
@@ -222,26 +186,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "限時發佈",
+          "限時發布",
+          "限時功能",
+          "24 小時後消失"
+        ],
+        "exclude": [
+          "人生故事",
+          "睡前故事",
+          "我的故事",
+          "家族故事"
         ]
       }
     },
@@ -254,26 +208,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "限時發佈",
+          "限時發布",
+          "限時功能",
+          "24 小時後消失"
+        ],
+        "exclude": [
+          "人生故事",
+          "睡前故事",
+          "我的故事",
+          "家族故事"
         ]
       }
     },
@@ -390,30 +334,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "編輯公開頁面",
+          "公開頁面編輯",
+          "個人頁面編輯",
+          "個人主頁編輯"
         ],
         "exclude": [
           "個人資料保護",
-          "個資"
+          "個資",
+          "隱私",
+          "蒐集",
+          "上傳個人資料"
         ]
       }
     },
@@ -426,30 +357,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "編輯公開頁面",
+          "公開頁面編輯",
+          "個人頁面編輯",
+          "個人主頁編輯"
         ],
         "exclude": [
           "個人資料保護",
-          "個資"
+          "個資",
+          "隱私",
+          "蒐集",
+          "上傳個人資料"
         ]
       }
     },
@@ -462,30 +380,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "編輯公開頁面",
+          "公開頁面編輯",
+          "個人頁面編輯",
+          "個人主頁編輯"
         ],
         "exclude": [
           "個人資料保護",
-          "個資"
+          "個資",
+          "隱私",
+          "蒐集",
+          "上傳個人資料"
         ]
       }
     },
@@ -498,30 +403,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "編輯公開頁面",
+          "公開頁面編輯",
+          "個人頁面編輯",
+          "個人主頁編輯"
         ],
         "exclude": [
           "個人資料保護",
-          "個資"
+          "個資",
+          "隱私",
+          "蒐集",
+          "上傳個人資料"
         ]
       }
     },
@@ -534,29 +426,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "關注列表"
         ],
         "exclude": [
-          "粉絲見面會"
+          "粉絲見面會",
+          "粉絲到場",
+          "應援",
+          "粉絲團",
+          "粉絲會"
         ]
       }
     },
@@ -569,29 +448,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "關注列表"
         ],
         "exclude": [
-          "粉絲見面會"
+          "粉絲見面會",
+          "粉絲到場",
+          "應援",
+          "粉絲團",
+          "粉絲會"
         ]
       }
     },
@@ -604,29 +470,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "關注列表"
         ],
         "exclude": [
-          "粉絲見面會"
+          "粉絲見面會",
+          "粉絲到場",
+          "應援",
+          "粉絲團",
+          "粉絲會"
         ]
       }
     },
@@ -639,29 +492,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "關注列表"
         ],
         "exclude": [
-          "粉絲見面會"
+          "粉絲見面會",
+          "粉絲到場",
+          "應援",
+          "粉絲團",
+          "粉絲會"
         ]
       }
     },
@@ -674,26 +514,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "個人首頁"
+        ],
+        "after": [
+          "分頁",
+          "頁籤"
+        ],
+        "exclude": [
+          "關注議題",
+          "關注公共政策"
         ]
       }
     },
@@ -706,26 +537,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "個人首頁"
+        ],
+        "after": [
+          "分頁",
+          "頁籤"
+        ],
+        "exclude": [
+          "關注議題",
+          "關注公共政策"
         ]
       }
     },
@@ -738,26 +560,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "個人首頁"
+        ],
+        "after": [
+          "分頁",
+          "頁籤"
+        ],
+        "exclude": [
+          "關注議題",
+          "關注公共政策"
         ]
       }
     },
@@ -770,26 +583,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "追蹤清單",
+          "追蹤列表",
+          "個人首頁"
+        ],
+        "after": [
+          "分頁",
+          "頁籤"
+        ],
+        "exclude": [
+          "關注議題",
+          "關注公共政策"
         ]
       }
     },
@@ -834,30 +638,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "貼文下方",
+          "帖子下方",
+          "留言區",
+          "留言欄",
+          "留言串"
         ],
         "exclude": [
           "評論家",
-          "評論界"
+          "評論界",
+          "電影評論",
+          "書評",
+          "專欄評論"
         ]
       }
     },
@@ -870,30 +662,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "貼文下方",
+          "帖子下方",
+          "留言區",
+          "留言欄",
+          "留言串"
         ],
         "exclude": [
           "評論家",
-          "評論界"
+          "評論界",
+          "電影評論",
+          "書評",
+          "專欄評論"
         ]
       }
     },
@@ -906,30 +686,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "貼文下方",
+          "帖子下方",
+          "留言區",
+          "留言欄",
+          "留言串"
         ],
         "exclude": [
           "評論家",
-          "評論界"
+          "評論界",
+          "電影評論",
+          "書評",
+          "專欄評論"
         ]
       }
     },
@@ -942,30 +710,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態"
+          "貼文下方",
+          "帖子下方",
+          "留言區",
+          "留言欄",
+          "留言串"
         ],
         "exclude": [
           "評論家",
-          "評論界"
+          "評論界",
+          "電影評論",
+          "書評",
+          "專欄評論"
         ]
       }
     },
@@ -978,6 +734,7 @@
       "autofix_safe": false,
       "context": {
         "before": [
+          "聊天",
           "留言",
           "評論",
           "訊息",
@@ -988,7 +745,13 @@
           "私信"
         ],
         "exclude": [
-          "回復原狀"
+          "回復原狀",
+          "回復健康",
+          "回復秩序",
+          "回復正常",
+          "回覆健康",
+          "回覆原狀",
+          "回覆秩序"
         ]
       }
     },
@@ -1001,6 +764,7 @@
       "autofix_safe": false,
       "context": {
         "before": [
+          "聊天",
           "留言",
           "評論",
           "訊息",
@@ -1011,7 +775,13 @@
           "私信"
         ],
         "exclude": [
-          "回復原狀"
+          "回復原狀",
+          "回復健康",
+          "回復秩序",
+          "回復正常",
+          "回覆健康",
+          "回覆原狀",
+          "回覆秩序"
         ]
       }
     },
@@ -1024,6 +794,7 @@
       "autofix_safe": false,
       "context": {
         "before": [
+          "聊天",
           "留言",
           "評論",
           "訊息",
@@ -1034,7 +805,13 @@
           "私信"
         ],
         "exclude": [
-          "回復原狀"
+          "回復原狀",
+          "回復健康",
+          "回復秩序",
+          "回復正常",
+          "回覆健康",
+          "回覆原狀",
+          "回覆秩序"
         ]
       }
     },
@@ -1047,6 +824,7 @@
       "autofix_safe": false,
       "context": {
         "before": [
+          "聊天",
           "留言",
           "評論",
           "訊息",
@@ -1057,7 +835,13 @@
           "私信"
         ],
         "exclude": [
-          "回復原狀"
+          "回復原狀",
+          "回復健康",
+          "回復秩序",
+          "回復正常",
+          "回覆健康",
+          "回覆原狀",
+          "回覆秩序"
         ]
       }
     },
@@ -1130,32 +914,80 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群分類術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "#",
+          "貼文編輯器",
+          "社群發文欄"
+        ],
+        "exclude": [
+          "書中",
+          "文章分類",
+          "館藏"
+        ]
+      }
     },
     "话题标签_hashtag": {
       "taiwan": "標籤",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群分類術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "#",
+          "貼文編輯器",
+          "社群發文欄"
+        ],
+        "exclude": [
+          "書中",
+          "文章分類",
+          "館藏"
+        ]
+      }
     },
     "話題標籤": {
       "taiwan": "標籤",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群分類術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "#",
+          "貼文編輯器",
+          "社群發文欄"
+        ],
+        "exclude": [
+          "書中",
+          "文章分類",
+          "館藏"
+        ]
+      }
     },
     "話題標籤_hashtag": {
       "taiwan": "標籤",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群分類術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "#",
+          "貼文編輯器",
+          "社群發文欄"
+        ],
+        "exclude": [
+          "書中",
+          "文章分類",
+          "館藏"
+        ]
+      }
     },
     "标记": {
       "taiwan": "標記",
@@ -1390,30 +1222,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "訊息",
-          "聊天",
-          "LINE",
-          "輸入"
+          "聊天輸入框",
+          "聊天工具列",
+          "表情選擇器",
+          "emoji 選單"
+        ],
+        "exclude": [
+          "照片裡",
+          "人物表情",
+          "臉部表情",
+          "面部表情"
         ]
       }
     },
@@ -1426,30 +1244,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "訊息",
-          "聊天",
-          "LINE",
-          "輸入"
+          "聊天輸入框",
+          "聊天工具列",
+          "表情選擇器",
+          "emoji 選單"
+        ],
+        "exclude": [
+          "照片裡",
+          "人物表情",
+          "臉部表情",
+          "面部表情"
         ]
       }
     },
@@ -1458,32 +1262,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣數位表達術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天室",
+          "聊天介面",
+          "聊天界面",
+          "聊天視窗",
+          "LINE 訊息"
+        ],
+        "exclude": [
+          "實體",
+          "紙本",
+          "一包",
+          "撕下",
+          "包裝"
+        ]
+      }
     },
     "贴纸_sticker": {
       "taiwan": "貼圖",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣數位表達術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天室",
+          "聊天介面",
+          "聊天界面",
+          "聊天視窗",
+          "LINE 訊息"
+        ],
+        "exclude": [
+          "實體",
+          "紙本",
+          "一包",
+          "撕下",
+          "包裝"
+        ]
+      }
     },
     "貼紙": {
       "taiwan": "貼圖",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣數位表達術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天室",
+          "聊天介面",
+          "聊天界面",
+          "聊天視窗",
+          "LINE 訊息"
+        ],
+        "exclude": [
+          "實體",
+          "紙本",
+          "一包",
+          "撕下",
+          "包裝"
+        ]
+      }
     },
     "貼紙_sticker": {
       "taiwan": "貼圖",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣數位表達術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天室",
+          "聊天介面",
+          "聊天界面",
+          "聊天視窗",
+          "LINE 訊息"
+        ],
+        "exclude": [
+          "實體",
+          "紙本",
+          "一包",
+          "撕下",
+          "包裝"
+        ]
+      }
     },
     "动图": {
       "taiwan": "動圖",
@@ -1518,52 +1386,136 @@
       "autofix_safe": true
     },
     "表情包": {
-      "taiwan": "迷因",
+      "taiwan": "貼圖包",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路文化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "聊天用貼圖組，不是迷因",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天視窗",
+          "聊天界面",
+          "聊天介面",
+          "聊天",
+          "貼圖商店",
+          "表情商店",
+          "表情商城"
+        ],
+        "exclude": [
+          "迷因圖",
+          "網路迷因",
+          "網絡迷因"
+        ]
+      }
     },
     "表情包_meme": {
-      "taiwan": "迷因",
+      "taiwan": "貼圖包",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路文化術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "聊天用貼圖組，不是迷因",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "聊天視窗",
+          "聊天界面",
+          "聊天介面",
+          "聊天",
+          "貼圖商店",
+          "表情商店",
+          "表情商城"
+        ],
+        "exclude": [
+          "迷因圖",
+          "網路迷因",
+          "網絡迷因"
+        ]
+      }
     },
     "病毒式传播": {
-      "taiwan": "爆紅",
+      "taiwan": "病毒式傳播",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路傳播術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "傳播方式，不表示已爆紅",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "社群",
+          "社交媒體",
+          "短影音",
+          "內容行銷"
+        ],
+        "exclude": [
+          "疾病",
+          "疫情",
+          "傳染"
+        ]
+      }
     },
     "病毒式传播_viral": {
-      "taiwan": "爆紅",
+      "taiwan": "病毒式傳播",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路傳播術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "傳播方式，不表示已爆紅",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "社群",
+          "社交媒體",
+          "短影音",
+          "內容行銷"
+        ],
+        "exclude": [
+          "疾病",
+          "疫情",
+          "傳染"
+        ]
+      }
     },
     "病毒式傳播": {
-      "taiwan": "爆紅",
+      "taiwan": "病毒式傳播",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路傳播術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "傳播方式，不表示已爆紅",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "社群",
+          "社交媒體",
+          "短影音",
+          "內容行銷"
+        ],
+        "exclude": [
+          "疾病",
+          "疫情",
+          "傳染"
+        ]
+      }
     },
     "病毒式傳播_viral": {
-      "taiwan": "爆紅",
+      "taiwan": "病毒式傳播",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣網路傳播術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "傳播方式，不表示已爆紅",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "社群",
+          "社交媒體",
+          "短影音",
+          "內容行銷"
+        ],
+        "exclude": [
+          "疾病",
+          "疫情",
+          "傳染"
+        ]
+      }
     },
     "热门": {
       "taiwan": "熱門",
@@ -1902,32 +1854,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣媒體功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電子報",
+          "訂閱頻道",
+          "訂閱清單",
+          "頻道會員"
+        ],
+        "exclude": [
+          "住房",
+          "房間",
+          "飯店",
+          "機票",
+          "車票",
+          "旅館"
+        ]
+      }
     },
     "退订_unsubscribe": {
       "taiwan": "取消訂閱",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣媒體功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電子報",
+          "訂閱頻道",
+          "訂閱清單",
+          "頻道會員"
+        ],
+        "exclude": [
+          "住房",
+          "房間",
+          "飯店",
+          "機票",
+          "車票",
+          "旅館"
+        ]
+      }
     },
     "退訂": {
       "taiwan": "取消訂閱",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣媒體功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電子報",
+          "訂閱頻道",
+          "訂閱清單",
+          "頻道會員"
+        ],
+        "exclude": [
+          "住房",
+          "房間",
+          "飯店",
+          "機票",
+          "車票",
+          "旅館"
+        ]
+      }
     },
     "退訂_unsubscribe": {
       "taiwan": "取消訂閱",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣媒體功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電子報",
+          "訂閱頻道",
+          "訂閱清單",
+          "頻道會員"
+        ],
+        "exclude": [
+          "住房",
+          "房間",
+          "飯店",
+          "機票",
+          "車票",
+          "旅館"
+        ]
+      }
     },
     "小铃铛": {
       "taiwan": "小鈴鐺",
@@ -1966,16 +1982,66 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣技術術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "算法_algorithm": {
       "taiwan": "演算法",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣技術術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "互动率": {
       "taiwan": "互動率",
@@ -2018,19 +2084,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帖子",
-          "觸及",
-          "曝光",
-          "印象",
-          "粉專",
-          "廣告",
-          "社群",
-          "社區"
+          "廣告後台",
+          "受眾分析",
+          "廣告成效",
+          "貼文洞察",
+          "社群成效"
         ],
         "exclude": [
           "測試覆蓋率",
-          "程式碼覆蓋率"
+          "程式碼覆蓋率",
+          "基地台",
+          "人口",
+          "網路覆蓋率",
+          "地圖",
+          "地區"
         ]
       }
     },
@@ -2043,19 +2110,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帖子",
-          "觸及",
-          "曝光",
-          "印象",
-          "粉專",
-          "廣告",
-          "社群",
-          "社區"
+          "廣告後台",
+          "受眾分析",
+          "廣告成效",
+          "貼文洞察",
+          "社群成效"
         ],
         "exclude": [
           "測試覆蓋率",
-          "程式碼覆蓋率"
+          "程式碼覆蓋率",
+          "基地台",
+          "人口",
+          "網路覆蓋率",
+          "地圖",
+          "地區"
         ]
       }
     },
@@ -2068,19 +2136,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帖子",
-          "觸及",
-          "曝光",
-          "印象",
-          "粉專",
-          "廣告",
-          "社群",
-          "社區"
+          "廣告後台",
+          "受眾分析",
+          "廣告成效",
+          "貼文洞察",
+          "社群成效"
         ],
         "exclude": [
           "測試覆蓋率",
-          "程式碼覆蓋率"
+          "程式碼覆蓋率",
+          "基地台",
+          "人口",
+          "網路覆蓋率",
+          "地圖",
+          "地區"
         ]
       }
     },
@@ -2093,19 +2162,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帖子",
-          "觸及",
-          "曝光",
-          "印象",
-          "粉專",
-          "廣告",
-          "社群",
-          "社區"
+          "廣告後台",
+          "受眾分析",
+          "廣告成效",
+          "貼文洞察",
+          "社群成效"
         ],
         "exclude": [
           "測試覆蓋率",
-          "程式碼覆蓋率"
+          "程式碼覆蓋率",
+          "基地台",
+          "人口",
+          "網路覆蓋率",
+          "地圖",
+          "地區"
         ]
       }
     },
@@ -2118,34 +2188,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "廣告",
-          "觸及",
-          "點擊"
+          "廣告投放",
+          "廣告成效",
+          "廣告後台",
+          "曝光次數"
+        ],
+        "after": [
+          "次數",
+          "總次數"
         ],
         "exclude": [
           "刻板印象",
           "印象派",
-          "印象深刻"
+          "印象深刻",
+          "我的印象"
         ]
       }
     },
@@ -2158,34 +2214,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "廣告",
-          "觸及",
-          "點擊"
+          "廣告投放",
+          "廣告成效",
+          "廣告後台",
+          "曝光次數"
+        ],
+        "after": [
+          "次數",
+          "總次數"
         ],
         "exclude": [
           "刻板印象",
           "印象派",
-          "印象深刻"
+          "印象深刻",
+          "我的印象"
         ]
       }
     },
@@ -2366,32 +2408,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "創作者",
+          "廣告收益",
+          "頻道收益",
+          "廣告分潤",
+          "內容創作"
+        ],
+        "exclude": [
+          "資產",
+          "房產",
+          "現金",
+          "抵押品",
+          "庫存"
+        ]
+      }
     },
     "变现_monetization": {
       "taiwan": "營利",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "創作者",
+          "廣告收益",
+          "頻道收益",
+          "廣告分潤",
+          "內容創作"
+        ],
+        "exclude": [
+          "資產",
+          "房產",
+          "現金",
+          "抵押品",
+          "庫存"
+        ]
+      }
     },
     "變現": {
       "taiwan": "營利",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "創作者",
+          "廣告收益",
+          "頻道收益",
+          "廣告分潤",
+          "內容創作"
+        ],
+        "exclude": [
+          "資產",
+          "房產",
+          "現金",
+          "抵押品",
+          "庫存"
+        ]
+      }
     },
     "變現_monetization": {
       "taiwan": "營利",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "創作者",
+          "廣告收益",
+          "頻道收益",
+          "廣告分潤",
+          "內容創作"
+        ],
+        "exclude": [
+          "資產",
+          "房產",
+          "現金",
+          "抵押品",
+          "庫存"
+        ]
+      }
     },
     "赞助": {
       "taiwan": "贊助",
@@ -2478,32 +2584,88 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "付費合作",
+          "贊助合作",
+          "商業合作",
+          "品牌贊助"
+        ],
+        "exclude": [
+          "沒有收取贊助",
+          "無酬",
+          "未收費",
+          "沒有付費"
+        ]
+      }
     },
     "软文_sponsored_post": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "付費合作",
+          "贊助合作",
+          "商業合作",
+          "品牌贊助"
+        ],
+        "exclude": [
+          "沒有收取贊助",
+          "無酬",
+          "未收費",
+          "沒有付費"
+        ]
+      }
     },
     "軟文": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "付費合作",
+          "贊助合作",
+          "商業合作",
+          "品牌贊助"
+        ],
+        "exclude": [
+          "沒有收取贊助",
+          "無酬",
+          "未收費",
+          "沒有付費"
+        ]
+      }
     },
     "軟文_sponsored_post": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "付費合作",
+          "贊助合作",
+          "商業合作",
+          "品牌贊助"
+        ],
+        "exclude": [
+          "沒有收取贊助",
+          "無酬",
+          "未收費",
+          "沒有付費"
+        ]
+      }
     },
     "广告": {
       "taiwan": "廣告",
@@ -2642,35 +2804,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "開源",
-          "GitHub",
-          "Discord",
-          "論壇",
-          "開發者"
+          "邀請連結",
+          "線上論壇",
+          "線上社群平台",
+          "Discord 伺服器",
+          "開源專案"
         ],
         "exclude": [
           "社區大學",
-          "社區營造"
+          "社區營造",
+          "社區居民",
+          "社區的居民",
+          "里長",
+          "管委會"
         ]
       }
     },
@@ -2683,35 +2829,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "開源",
-          "GitHub",
-          "Discord",
-          "論壇",
-          "開發者"
+          "邀請連結",
+          "線上論壇",
+          "線上社群平台",
+          "Discord 伺服器",
+          "開源專案"
         ],
         "exclude": [
           "社區大學",
-          "社區營造"
+          "社區營造",
+          "社區居民",
+          "社區的居民",
+          "里長",
+          "管委會"
         ]
       }
     },
@@ -2724,35 +2854,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "開源",
-          "GitHub",
-          "Discord",
-          "論壇",
-          "開發者"
+          "邀請連結",
+          "線上論壇",
+          "線上社群平台",
+          "Discord 伺服器",
+          "開源專案"
         ],
         "exclude": [
           "社區大學",
-          "社區營造"
+          "社區營造",
+          "社區居民",
+          "社區的居民",
+          "里長",
+          "管委會"
         ]
       }
     },
@@ -2765,35 +2879,19 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "開源",
-          "GitHub",
-          "Discord",
-          "論壇",
-          "開發者"
+          "邀請連結",
+          "線上論壇",
+          "線上社群平台",
+          "Discord 伺服器",
+          "開源專案"
         ],
         "exclude": [
           "社區大學",
-          "社區營造"
+          "社區營造",
+          "社區居民",
+          "社區的居民",
+          "里長",
+          "管委會"
         ]
       }
     },
@@ -2834,32 +2932,88 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Facebook術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Facebook",
+          "臉書",
+          "粉專",
+          "Meta 商務套件"
+        ],
+        "exclude": [
+          "網站主頁",
+          "個人主頁",
+          "個人網站",
+          "首頁"
+        ]
+      }
     },
     "主页_page": {
       "taiwan": "粉絲專頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Facebook術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Facebook",
+          "臉書",
+          "粉專",
+          "Meta 商務套件"
+        ],
+        "exclude": [
+          "網站主頁",
+          "個人主頁",
+          "個人網站",
+          "首頁"
+        ]
+      }
     },
     "主頁": {
       "taiwan": "粉絲專頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Facebook術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Facebook",
+          "臉書",
+          "粉專",
+          "Meta 商務套件"
+        ],
+        "exclude": [
+          "網站主頁",
+          "個人主頁",
+          "個人網站",
+          "首頁"
+        ]
+      }
     },
     "主頁_page": {
       "taiwan": "粉絲專頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Facebook術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Facebook",
+          "臉書",
+          "粉專",
+          "Meta 商務套件"
+        ],
+        "exclude": [
+          "網站主頁",
+          "個人主頁",
+          "個人網站",
+          "首頁"
+        ]
+      }
     },
     "活动": {
       "taiwan": "活動",
@@ -3025,129 +3179,323 @@
       "taiwan": "迴力鏢",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅提示指定術語表的道具名稱",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "術語表",
+          "道具清單"
+        ],
+        "exclude": [
+          "Instagram",
+          "IG",
+          "Boomerang",
+          "飛回來"
+        ]
+      }
     },
     "回旋镖_boomerang": {
       "taiwan": "迴力鏢",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅提示指定術語表的道具名稱",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "術語表",
+          "道具清單"
+        ],
+        "exclude": [
+          "Instagram",
+          "IG",
+          "Boomerang",
+          "飛回來"
+        ]
+      }
     },
     "迴旋鏢": {
       "taiwan": "迴力鏢",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅提示指定術語表的道具名稱",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "術語表",
+          "道具清單"
+        ],
+        "exclude": [
+          "Instagram",
+          "IG",
+          "Boomerang",
+          "飛回來"
+        ]
+      }
     },
     "迴旋鏢_boomerang": {
       "taiwan": "迴力鏢",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅提示指定術語表的道具名稱",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "術語表",
+          "道具清單"
+        ],
+        "exclude": [
+          "Instagram",
+          "IG",
+          "Boomerang",
+          "飛回來"
+        ]
+      }
     },
-    "短视频": {
-      "taiwan": "短影音",
-      "confidence": 0.9,
-      "category": "mainland-term",
-      "reason": "台灣YouTube功能",
-      "match_type": "exact",
-      "autofix_safe": true
-    },
-    "短视频_reel": {
-      "taiwan": "連續短片",
-      "confidence": 0.9,
-      "category": "mainland-term",
-      "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
-    },
-    "短視頻": {
-      "taiwan": "短影音",
-      "confidence": 0.9,
-      "category": "mainland-term",
-      "reason": "台灣YouTube功能",
-      "match_type": "exact",
-      "autofix_safe": true
-    },
-    "短視頻_reel": {
-      "taiwan": "連續短片",
+    "短视频分页": {
+      "taiwan": "Reels 分頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Instagram功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "IG"
+        ],
+        "exclude": [
+          "YouTube",
+          "一般短視頻"
+        ]
+      }
     },
-    "短视频_shorts": {
-      "taiwan": "短影音",
+    "短视频分页_reel": {
+      "taiwan": "Reels 分頁",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣Instagram功能",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "IG"
+        ],
+        "exclude": [
+          "YouTube",
+          "一般短視頻"
+        ]
+      }
+    },
+    "短視頻分頁": {
+      "taiwan": "Reels 分頁",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣Instagram功能",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "IG"
+        ],
+        "exclude": [
+          "YouTube",
+          "一般短視頻"
+        ]
+      }
+    },
+    "短視頻分頁_reel": {
+      "taiwan": "Reels 分頁",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣Instagram功能",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "IG"
+        ],
+        "exclude": [
+          "YouTube",
+          "一般短視頻"
+        ]
+      }
+    },
+    "短视频分页_shorts": {
+      "taiwan": "Shorts 分頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣YouTube功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "YouTube"
+        ],
+        "exclude": [
+          "Instagram",
+          "一般短視頻"
+        ]
+      }
     },
-    "短視頻_shorts": {
-      "taiwan": "短影音",
+    "短視頻分頁_shorts": {
+      "taiwan": "Shorts 分頁",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣YouTube功能",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "YouTube"
+        ],
+        "exclude": [
+          "Instagram",
+          "一般短視頻"
+        ]
+      }
     },
     "高光": {
       "taiwan": "精選",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "限時動態"
+        ],
+        "exclude": [
+          "光照",
+          "攝影",
+          "亮部",
+          "曝光",
+          "陰影",
+          "反射"
+        ]
+      }
     },
     "高光_highlight": {
       "taiwan": "精選",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram",
+          "限時動態"
+        ],
+        "exclude": [
+          "光照",
+          "攝影",
+          "亮部",
+          "曝光",
+          "陰影",
+          "反射"
+        ]
+      }
     },
     "归档": {
       "taiwan": "封存",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram 貼文",
+          "把貼文",
+          "把限時動態",
+          "將貼文",
+          "將限時動態"
+        ],
+        "exclude": [
+          "病歷",
+          "文書",
+          "公文",
+          "檔案管理"
+        ]
+      }
     },
     "归档_archive": {
       "taiwan": "封存",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram 貼文",
+          "把貼文",
+          "把限時動態",
+          "將貼文",
+          "將限時動態"
+        ],
+        "exclude": [
+          "病歷",
+          "文書",
+          "公文",
+          "檔案管理"
+        ]
+      }
     },
     "歸檔": {
       "taiwan": "封存",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram 貼文",
+          "把貼文",
+          "把限時動態",
+          "將貼文",
+          "將限時動態"
+        ],
+        "exclude": [
+          "病歷",
+          "文書",
+          "公文",
+          "檔案管理"
+        ]
+      }
     },
     "歸檔_archive": {
       "taiwan": "封存",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram 貼文",
+          "把貼文",
+          "把限時動態",
+          "將貼文",
+          "將限時動態"
+        ],
+        "exclude": [
+          "病歷",
+          "文書",
+          "公文",
+          "檔案管理"
+        ]
+      }
     },
     "收藏": {
       "taiwan": "已儲存",
@@ -3158,33 +3506,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "書籤",
-          "瀏覽器"
+          "貼文選單",
+          "書籤選單",
+          "已儲存分頁"
         ],
         "exclude": [
           "收藏家",
           "收藏品",
-          "典藏"
+          "典藏",
+          "我收藏的",
+          "收藏郵票"
         ]
       }
     },
@@ -3197,33 +3528,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "貼文",
-          "帳號",
-          "社群",
-          "Facebook",
-          "臉書",
-          "Instagram",
-          "IG",
-          "YouTube",
-          "Twitter",
-          "推特",
-          "Threads",
-          "TikTok",
-          "抖音",
-          "微博",
-          "按讚",
-          "追蹤",
-          "分享",
-          "直播",
-          "網紅",
-          "動態",
-          "書籤",
-          "瀏覽器"
+          "貼文選單",
+          "書籤選單",
+          "已儲存分頁"
         ],
         "exclude": [
           "收藏家",
           "收藏品",
-          "典藏"
+          "典藏",
+          "我收藏的",
+          "收藏郵票"
         ]
       }
     },
@@ -3260,52 +3574,144 @@
       "autofix_safe": true
     },
     "发现": {
-      "taiwan": "發現",
+      "taiwan": "探索",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram"
+        ],
+        "after": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ],
+        "exclude": [
+          "發現新物種",
+          "發現問題",
+          "新證據"
+        ]
+      }
     },
     "发现_explore": {
       "taiwan": "探索",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram"
+        ],
+        "after": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ],
+        "exclude": [
+          "發現新物種",
+          "發現問題",
+          "新證據"
+        ]
+      }
     },
     "發現": {
-      "taiwan": "發現",
+      "taiwan": "探索",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram"
+        ],
+        "after": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ],
+        "exclude": [
+          "發現新物種",
+          "發現問題",
+          "新證據"
+        ]
+      }
     },
     "發現_explore": {
       "taiwan": "探索",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Instagram"
+        ],
+        "after": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ],
+        "exclude": [
+          "發現新物種",
+          "發現問題",
+          "新證據"
+        ]
+      }
     },
     "发现_discover": {
       "taiwan": "發現",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "新物種",
+          "新證據",
+          "問題",
+          "線索"
+        ],
+        "exclude": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ]
+      }
     },
     "發現_discover": {
       "taiwan": "發現",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣社群功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "新物種",
+          "新證據",
+          "問題",
+          "線索"
+        ],
+        "exclude": [
+          "分頁",
+          "頁籤",
+          "標籤",
+          "按鈕"
+        ]
+      }
     },
     "推荐": {
       "taiwan": "推薦",
@@ -3536,32 +3942,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "貼文選單",
+          "留言選單",
+          "貼文右上角",
+          "社群平台檢舉"
+        ],
+        "exclude": [
+          "警察",
+          "警方",
+          "市警局",
+          "派出所",
+          "違法事證",
+          "內部舉報"
+        ]
+      }
     },
     "举报_report": {
       "taiwan": "檢舉",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "貼文選單",
+          "留言選單",
+          "貼文右上角",
+          "社群平台檢舉"
+        ],
+        "exclude": [
+          "警察",
+          "警方",
+          "市警局",
+          "派出所",
+          "違法事證",
+          "內部舉報"
+        ]
+      }
     },
     "舉報": {
       "taiwan": "檢舉",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "貼文選單",
+          "留言選單",
+          "貼文右上角",
+          "社群平台檢舉"
+        ],
+        "exclude": [
+          "警察",
+          "警方",
+          "市警局",
+          "派出所",
+          "違法事證",
+          "內部舉報"
+        ]
+      }
     },
     "舉報_report": {
       "taiwan": "檢舉",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣社群管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "貼文選單",
+          "留言選單",
+          "貼文右上角",
+          "社群平台檢舉"
+        ],
+        "exclude": [
+          "警察",
+          "警方",
+          "市警局",
+          "派出所",
+          "違法事證",
+          "內部舉報"
+        ]
+      }
     },
     "标记_flag": {
       "taiwan": "標記",
@@ -3768,6 +4238,62 @@
       "confidence": 0.8,
       "category": "mainland-term",
       "reason": "台灣認證標記術語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "点赞_like_normalized": {
+      "taiwan": "按讚",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣社群互動術語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "點贊": {
+      "taiwan": "按讚",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣社群互動術語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "點贊_like_normalized": {
+      "taiwan": "按讚",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣社群互動術語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "短视频": {
+      "taiwan": "短影音",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "未指明平台功能時使用一般短影音用語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "短视频_short_video": {
+      "taiwan": "短影音",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "未指明平台功能時使用一般短影音用語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "短視頻": {
+      "taiwan": "短影音",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "未指明平台功能時使用一般短影音用語",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "短視頻_short_video": {
+      "taiwan": "短影音",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "未指明平台功能時使用一般短影音用語",
       "match_type": "exact",
       "autofix_safe": true
     }

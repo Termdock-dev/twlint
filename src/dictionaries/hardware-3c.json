@@ -330,32 +330,112 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "光碟",
+          "光盤",
+          "磁碟",
+          "磁盤",
+          "硬碟",
+          "軟碟",
+          "SSD",
+          "HDD"
+        ],
+        "exclude": [
+          "壓縮機",
+          "伺服",
+          "變頻",
+          "馬達",
+          "電機",
+          "驅動程式"
+        ]
+      }
     },
     "驱动器_drive": {
       "taiwan": "磁碟機",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "光碟",
+          "光盤",
+          "磁碟",
+          "磁盤",
+          "硬碟",
+          "軟碟",
+          "SSD",
+          "HDD"
+        ],
+        "exclude": [
+          "壓縮機",
+          "伺服",
+          "變頻",
+          "馬達",
+          "電機",
+          "驅動程式"
+        ]
+      }
     },
     "驅動器": {
       "taiwan": "磁碟機",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "光碟",
+          "光盤",
+          "磁碟",
+          "磁盤",
+          "硬碟",
+          "軟碟",
+          "SSD",
+          "HDD"
+        ],
+        "exclude": [
+          "壓縮機",
+          "伺服",
+          "變頻",
+          "馬達",
+          "電機",
+          "驅動程式"
+        ]
+      }
     },
     "驅動器_drive": {
       "taiwan": "磁碟機",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "光碟",
+          "光盤",
+          "磁碟",
+          "磁盤",
+          "硬碟",
+          "軟碟",
+          "SSD",
+          "HDD"
+        ],
+        "exclude": [
+          "壓縮機",
+          "伺服",
+          "變頻",
+          "馬達",
+          "電機",
+          "驅動程式"
+        ]
+      }
     },
     "主板": {
       "taiwan": "主機板",
@@ -583,7 +663,7 @@
       "taiwan": "顯示埠",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣顯示介面標準",
+      "reason": "一般顯示輸出埠，不限 DisplayPort",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -591,7 +671,7 @@
       "taiwan": "顯示埠",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣顯示介面標準",
+      "reason": "一般顯示輸出埠，不限 DisplayPort",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -599,7 +679,7 @@
       "taiwan": "顯示埠",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣顯示介面標準",
+      "reason": "一般顯示輸出埠，不限 DisplayPort",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -607,41 +687,105 @@
       "taiwan": "顯示埠",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣顯示介面標準",
+      "reason": "一般顯示輸出埠，不限 DisplayPort",
       "match_type": "exact",
       "autofix_safe": true
     },
     "雷电": {
-      "taiwan": "雷電",
+      "taiwan": "Thunderbolt",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣高速介面標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB-C",
+          "Intel",
+          "轉接器",
+          "Mac",
+          "Thunderbolt"
+        ],
+        "exclude": [
+          "雷電交加",
+          "颱風",
+          "閃電",
+          "風雨",
+          "氣象"
+        ]
+      }
     },
     "雷电_thunderbolt": {
-      "taiwan": "雷電",
+      "taiwan": "Thunderbolt",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣高速介面標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB-C",
+          "Intel",
+          "轉接器",
+          "Mac",
+          "Thunderbolt"
+        ],
+        "exclude": [
+          "雷電交加",
+          "颱風",
+          "閃電",
+          "風雨",
+          "氣象"
+        ]
+      }
     },
     "雷電": {
-      "taiwan": "雷電",
+      "taiwan": "Thunderbolt",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣高速介面標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB-C",
+          "Intel",
+          "轉接器",
+          "Mac",
+          "Thunderbolt"
+        ],
+        "exclude": [
+          "雷電交加",
+          "颱風",
+          "閃電",
+          "風雨",
+          "氣象"
+        ]
+      }
     },
     "雷電_thunderbolt": {
-      "taiwan": "雷電",
+      "taiwan": "Thunderbolt",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣高速介面標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB-C",
+          "Intel",
+          "轉接器",
+          "Mac",
+          "Thunderbolt"
+        ],
+        "exclude": [
+          "雷電交加",
+          "颱風",
+          "閃電",
+          "風雨",
+          "氣象"
+        ]
+      }
     },
     "屏幕": {
       "taiwan": "螢幕",
@@ -728,16 +872,50 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣顯示技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "螢幕",
+          "屏幕",
+          "顯示器",
+          "面板",
+          "影像輸出",
+          "視頻輸出"
+        ],
+        "exclude": [
+          "角分辨率",
+          "角秒",
+          "光譜",
+          "光學儀器",
+          "望遠鏡"
+        ]
+      }
     },
     "分辨率_resolution": {
       "taiwan": "解析度",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣顯示技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "螢幕",
+          "屏幕",
+          "顯示器",
+          "面板",
+          "影像輸出",
+          "視頻輸出"
+        ],
+        "exclude": [
+          "角分辨率",
+          "角秒",
+          "光譜",
+          "光學儀器",
+          "望遠鏡"
+        ]
+      }
     },
     "刷新率": {
       "taiwan": "更新率",
@@ -1176,32 +1354,92 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊裝置標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "平板",
+          "饋紙式",
+          "文件",
+          "條碼",
+          "條形碼"
+        ],
+        "exclude": [
+          "光學雷達掃描儀",
+          "光達掃描儀",
+          "醫療儀器",
+          "紅外線"
+        ]
+      }
     },
     "扫描仪_scanner": {
       "taiwan": "掃描器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊裝置標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "平板",
+          "饋紙式",
+          "文件",
+          "條碼",
+          "條形碼"
+        ],
+        "exclude": [
+          "光學雷達掃描儀",
+          "光達掃描儀",
+          "醫療儀器",
+          "紅外線"
+        ]
+      }
     },
     "掃描儀": {
       "taiwan": "掃描器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊裝置標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "平板",
+          "饋紙式",
+          "文件",
+          "條碼",
+          "條形碼"
+        ],
+        "exclude": [
+          "光學雷達掃描儀",
+          "光達掃描儀",
+          "醫療儀器",
+          "紅外線"
+        ]
+      }
     },
     "掃描儀_scanner": {
       "taiwan": "掃描器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊裝置標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "平板",
+          "饋紙式",
+          "文件",
+          "條碼",
+          "條形碼"
+        ],
+        "exclude": [
+          "光學雷達掃描儀",
+          "光達掃描儀",
+          "醫療儀器",
+          "紅外線"
+        ]
+      }
     },
     "电源": {
       "taiwan": "電源供應器",
@@ -1424,7 +1662,7 @@
       "autofix_safe": true
     },
     "基准测试工具": {
-      "taiwan": "效能測試工具",
+      "taiwan": "基準測試工具",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣硬體測試標準",
@@ -1432,7 +1670,7 @@
       "autofix_safe": true
     },
     "基准测试工具_benchmark_tool": {
-      "taiwan": "效能測試工具",
+      "taiwan": "基準測試工具",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣硬體測試標準",
@@ -1440,7 +1678,7 @@
       "autofix_safe": true
     },
     "基準測試工具": {
-      "taiwan": "效能測試工具",
+      "taiwan": "基準測試工具",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣硬體測試標準",
@@ -1448,7 +1686,7 @@
       "autofix_safe": true
     },
     "基準測試工具_benchmark_tool": {
-      "taiwan": "效能測試工具",
+      "taiwan": "基準測試工具",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣硬體測試標準",
@@ -1572,64 +1810,180 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "配置",
+          "分配",
+          "分區",
+          "虛擬機"
+        ],
+        "exclude": [
+          "存儲設備",
+          "存儲資料",
+          "存儲檔案",
+          "設備容量"
+        ]
+      }
     },
     "存储_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "配置",
+          "分配",
+          "分區",
+          "虛擬機"
+        ],
+        "exclude": [
+          "存儲設備",
+          "存儲資料",
+          "存儲檔案",
+          "設備容量"
+        ]
+      }
     },
     "存儲": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "配置",
+          "分配",
+          "分區",
+          "虛擬機"
+        ],
+        "exclude": [
+          "存儲設備",
+          "存儲資料",
+          "存儲檔案",
+          "設備容量"
+        ]
+      }
     },
     "存儲_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "配置",
+          "分配",
+          "分區",
+          "虛擬機"
+        ],
+        "exclude": [
+          "存儲設備",
+          "存儲資料",
+          "存儲檔案",
+          "設備容量"
+        ]
+      }
     },
     "磁盘阵列": {
       "taiwan": "磁碟陣列",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "RAID 0",
+          "RAID 1",
+          "RAID 5",
+          "RAID 6",
+          "RAID 10",
+          "RAID 級別"
+        ],
+        "exclude": [
+          "不採用 RAID",
+          "未採用 RAID",
+          "未使用 RAID"
+        ]
+      }
     },
     "磁盘阵列_raid": {
       "taiwan": "磁碟陣列",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "RAID 0",
+          "RAID 1",
+          "RAID 5",
+          "RAID 6",
+          "RAID 10",
+          "RAID 級別"
+        ],
+        "exclude": [
+          "不採用 RAID",
+          "未採用 RAID",
+          "未使用 RAID"
+        ]
+      }
     },
     "磁盤陣列": {
       "taiwan": "磁碟陣列",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "RAID 0",
+          "RAID 1",
+          "RAID 5",
+          "RAID 6",
+          "RAID 10",
+          "RAID 級別"
+        ],
+        "exclude": [
+          "不採用 RAID",
+          "未採用 RAID",
+          "未使用 RAID"
+        ]
+      }
     },
     "磁盤陣列_raid": {
       "taiwan": "磁碟陣列",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "RAID 0",
+          "RAID 1",
+          "RAID 5",
+          "RAID 6",
+          "RAID 10",
+          "RAID 級別"
+        ],
+        "exclude": [
+          "不採用 RAID",
+          "未採用 RAID",
+          "未使用 RAID"
+        ]
+      }
     },
     "网络附加存储": {
       "taiwan": "網路附接儲存",
@@ -1668,16 +2022,52 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣光學技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "高功率",
+          "二氧化碳",
+          "光纖",
+          "半導體",
+          "切割機",
+          "測距"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文",
+          "激光雷達"
+        ]
+      }
     },
     "激光_laser": {
       "taiwan": "雷射",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣光學技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "高功率",
+          "二氧化碳",
+          "光纖",
+          "半導體",
+          "切割機",
+          "測距"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文",
+          "激光雷達"
+        ]
+      }
     },
     "传感器": {
       "taiwan": "感測器",
@@ -1716,32 +2106,96 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣控制元件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "馬達",
+          "電機",
+          "閥門",
+          "汽缸",
+          "液壓",
+          "氣動"
+        ],
+        "exclude": [
+          "程式執行器",
+          "任務執行器",
+          "工作執行器",
+          "測試執行器"
+        ]
+      }
     },
     "执行器_actuator": {
       "taiwan": "致動器",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣控制元件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "馬達",
+          "電機",
+          "閥門",
+          "汽缸",
+          "液壓",
+          "氣動"
+        ],
+        "exclude": [
+          "程式執行器",
+          "任務執行器",
+          "工作執行器",
+          "測試執行器"
+        ]
+      }
     },
     "執行器": {
       "taiwan": "致動器",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣控制元件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "馬達",
+          "電機",
+          "閥門",
+          "汽缸",
+          "液壓",
+          "氣動"
+        ],
+        "exclude": [
+          "程式執行器",
+          "任務執行器",
+          "工作執行器",
+          "測試執行器"
+        ]
+      }
     },
     "執行器_actuator": {
       "taiwan": "致動器",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣控制元件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "馬達",
+          "電機",
+          "閥門",
+          "汽缸",
+          "液壓",
+          "氣動"
+        ],
+        "exclude": [
+          "程式執行器",
+          "任務執行器",
+          "工作執行器",
+          "測試執行器"
+        ]
+      }
     },
     "微机电系统": {
       "taiwan": "微機電系統",
@@ -1780,32 +2234,108 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷达_lidar": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷達": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷達_lidar": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "雷达": {
       "taiwan": "雷達",
@@ -1904,84 +2434,238 @@
       "autofix_safe": true
     },
     "适配器": {
-      "taiwan": "轉接頭",
-      "confidence": 0.85,
+      "taiwan": "轉接器",
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB",
+          "HDMI",
+          "電源",
+          "充電器",
+          "插頭",
+          "電壓"
+        ],
+        "exclude": [
+          "授權鎖",
+          "接收器",
+          "接收訊號"
+        ]
+      }
     },
     "适配器_adapter": {
       "taiwan": "轉接器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB",
+          "HDMI",
+          "電源",
+          "充電器",
+          "插頭",
+          "電壓"
+        ],
+        "exclude": [
+          "授權鎖",
+          "接收器",
+          "接收訊號"
+        ]
+      }
     },
     "適配器": {
-      "taiwan": "轉接頭",
-      "confidence": 0.85,
+      "taiwan": "轉接器",
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB",
+          "HDMI",
+          "電源",
+          "充電器",
+          "插頭",
+          "電壓"
+        ],
+        "exclude": [
+          "授權鎖",
+          "接收器",
+          "接收訊號"
+        ]
+      }
     },
     "適配器_adapter": {
       "taiwan": "轉接器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "USB",
+          "HDMI",
+          "電源",
+          "充電器",
+          "插頭",
+          "電壓"
+        ],
+        "exclude": [
+          "授權鎖",
+          "接收器",
+          "接收訊號"
+        ]
+      }
     },
     "适配器_dongle": {
       "taiwan": "轉接頭",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "藍牙接收器",
+          "USB 接收器",
+          "授權鎖"
+        ],
+        "exclude": [
+          "電源",
+          "充電器",
+          "電壓",
+          "插頭"
+        ]
+      }
     },
     "適配器_dongle": {
       "taiwan": "轉接頭",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣週邊配件標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "藍牙接收器",
+          "USB 接收器",
+          "授權鎖"
+        ],
+        "exclude": [
+          "電源",
+          "充電器",
+          "電壓",
+          "插頭"
+        ]
+      }
     },
     "电缆": {
       "taiwan": "纜線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣連接線材標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HDMI",
+          "USB",
+          "DisplayPort",
+          "Thunderbolt",
+          "電腦周邊"
+        ],
+        "exclude": [
+          "台電",
+          "臺電",
+          "地下",
+          "輸電",
+          "電力",
+          "高壓"
+        ]
+      }
     },
     "电缆_cable": {
       "taiwan": "纜線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣連接線材標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HDMI",
+          "USB",
+          "DisplayPort",
+          "Thunderbolt",
+          "電腦周邊"
+        ],
+        "exclude": [
+          "台電",
+          "臺電",
+          "地下",
+          "輸電",
+          "電力",
+          "高壓"
+        ]
+      }
     },
     "電纜": {
       "taiwan": "纜線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣連接線材標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HDMI",
+          "USB",
+          "DisplayPort",
+          "Thunderbolt",
+          "電腦周邊"
+        ],
+        "exclude": [
+          "台電",
+          "臺電",
+          "地下",
+          "輸電",
+          "電力",
+          "高壓"
+        ]
+      }
     },
     "電纜_cable": {
       "taiwan": "纜線",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣連接線材標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HDMI",
+          "USB",
+          "DisplayPort",
+          "Thunderbolt",
+          "電腦周邊"
+        ],
+        "exclude": [
+          "台電",
+          "臺電",
+          "地下",
+          "輸電",
+          "電力",
+          "高壓"
+        ]
+      }
     },
     "连接器": {
       "taiwan": "連接器",
@@ -2083,33 +2767,77 @@
       "taiwan": "顯示卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣顯示硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文"
+        ]
+      }
     },
     "显卡_graphics_card": {
       "taiwan": "顯示卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣顯示硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文"
+        ]
+      }
     },
     "顯卡": {
       "taiwan": "顯示卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣顯示硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文"
+        ]
+      }
     },
     "顯卡_graphics_card": {
       "taiwan": "顯示卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣顯示硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文"
+        ]
+      }
     },
     "声卡": {
       "taiwan": "音效卡",
@@ -2147,33 +2875,81 @@
       "taiwan": "網路卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文",
+          "無線網卡"
+        ]
+      }
     },
     "网卡_network_card": {
       "taiwan": "網路卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文",
+          "無線網卡"
+        ]
+      }
     },
     "網卡": {
       "taiwan": "網路卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文",
+          "無線網卡"
+        ]
+      }
     },
     "網卡_network_card": {
       "taiwan": "網路卡",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路硬體標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "正式品名欄",
+          "展開簡稱",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "通路名稱",
+          "引用原文",
+          "無線網卡"
+        ]
+      }
     },
     "无线网卡": {
       "taiwan": "無線網卡",
@@ -2243,7 +3019,7 @@
       "taiwan": "無線網路",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣無線技術標準",
+      "reason": "一般無線網路，不限 Wi-Fi",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -2251,7 +3027,7 @@
       "taiwan": "無線網路",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣無線技術標準",
+      "reason": "一般無線網路，不限 Wi-Fi",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -2259,7 +3035,7 @@
       "taiwan": "無線網路",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣無線技術標準",
+      "reason": "一般無線網路，不限 Wi-Fi",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -2267,7 +3043,7 @@
       "taiwan": "無線網路",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣無線技術標準",
+      "reason": "一般無線網路，不限 Wi-Fi",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -2308,32 +3084,84 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣通訊技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "4G",
+          "LTE",
+          "行動通訊",
+          "移動通信",
+          "3GPP"
+        ],
+        "exclude": [
+          "公司歷史",
+          "產業歷史"
+        ]
+      }
     },
     "长期演进_lte": {
       "taiwan": "長期演進技術",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣通訊技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "4G",
+          "LTE",
+          "行動通訊",
+          "移動通信",
+          "3GPP"
+        ],
+        "exclude": [
+          "公司歷史",
+          "產業歷史"
+        ]
+      }
     },
     "長期演進": {
       "taiwan": "長期演進技術",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣通訊技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "4G",
+          "LTE",
+          "行動通訊",
+          "移動通信",
+          "3GPP"
+        ],
+        "exclude": [
+          "公司歷史",
+          "產業歷史"
+        ]
+      }
     },
     "長期演進_lte": {
       "taiwan": "長期演進技術",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣通訊技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "4G",
+          "LTE",
+          "行動通訊",
+          "移動通信",
+          "3GPP"
+        ],
+        "exclude": [
+          "公司歷史",
+          "產業歷史"
+        ]
+      }
     },
     "近场通信": {
       "taiwan": "近場通訊",
@@ -2404,32 +3232,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "乙太網路",
+          "以太網絡",
+          "網路",
+          "網絡",
+          "區域網路",
+          "VLAN",
+          "PoE"
+        ],
+        "exclude": [
+          "電話",
+          "話務",
+          "電信總機"
+        ]
+      }
     },
     "交换机_switch": {
       "taiwan": "交換器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "乙太網路",
+          "以太網絡",
+          "網路",
+          "網絡",
+          "區域網路",
+          "VLAN",
+          "PoE"
+        ],
+        "exclude": [
+          "電話",
+          "話務",
+          "電信總機"
+        ]
+      }
     },
     "交換機": {
       "taiwan": "交換器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "乙太網路",
+          "以太網絡",
+          "網路",
+          "網絡",
+          "區域網路",
+          "VLAN",
+          "PoE"
+        ],
+        "exclude": [
+          "電話",
+          "話務",
+          "電信總機"
+        ]
+      }
     },
     "交換機_switch": {
       "taiwan": "交換器",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路設備標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "乙太網路",
+          "以太網絡",
+          "網路",
+          "網絡",
+          "區域網路",
+          "VLAN",
+          "PoE"
+        ],
+        "exclude": [
+          "電話",
+          "話務",
+          "電信總機"
+        ]
+      }
     },
     "集线器": {
       "taiwan": "集線器",
@@ -2479,7 +3371,7 @@
       "match_type": "exact",
       "autofix_safe": true
     },
-    "調製解調器": {
+    "調制解調器": {
       "taiwan": "數據機",
       "confidence": 0.9,
       "category": "mainland-term",
@@ -2487,7 +3379,7 @@
       "match_type": "exact",
       "autofix_safe": true
     },
-    "調製解調器_modem": {
+    "調制解調器_modem": {
       "taiwan": "數據機",
       "confidence": 0.9,
       "category": "mainland-term",

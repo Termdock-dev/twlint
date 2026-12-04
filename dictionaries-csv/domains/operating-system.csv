@@ -3,19 +3,19 @@ operating-system,作業系統,操作系统,操作系統,OS,0.95,mainland-term,�
 kernel,核心,内核,內核,kernel,0.90,mainland-term,台灣作業系統核心,tech,exact,,,,true
 shell,命令殼層,外壳,外殼,shell,0.90,mainland-term,台灣系統介面術語,tech,context_sensitive,"命令,指令,shell,bash,zsh,SSH,終端機,腳本,Linux,Unix,輸入",,,false
 terminal,終端機,终端,終端,terminal,0.90,mainland-term,台灣命令列介面,tech,context_sensitive,"命令,指令,shell,bash,zsh,SSH,終端機,腳本,Linux,Unix,輸入",,,false
-console,主控台,控制台,控制台,console,0.90,mainland-term,台灣系統管理介面,tech,exact,,,,true
+console,主控台,控制台,控制檯,console,0.90,mainland-term,台灣系統管理介面,tech,context_sensitive,"MMC,電腦管理,管理單元,開發者工具,開發人員工具",,"Windows 設定,Windows 開啟控制台,控制面板,Control Panel",false
 command-line,命令列,命令行,命令行,command line,0.90,mainland-term,台灣系統操作介面,tech,exact,,,,true
 gui,圖形介面,图形界面,圖形界面,GUI,0.90,mainland-term,台灣使用者介面類型,tech,exact,,,,true
 desktop-environment,桌面環境,桌面环境,桌面環境,desktop environment,0.90,mainland-term,台灣作業系統介面,tech,exact,,,,true
-boot,開機,启动,啟動,boot,0.85,mainland-term,台灣系統啟動術語,tech,exact,,,,true
+boot,開機,启动,啟動,boot,0.85,mainland-term,台灣系統啟動術語,tech,context_sensitive,"BIOS,UEFI,開機磁碟,從硬碟,開機順序,bootloader",,"啟動服務,啟動應用程式,啟動計畫",false
 bootloader,開機載入器,引导程序,引導程序,bootloader,0.90,mainland-term,台灣系統啟動元件,tech,exact,,,,true
-startup,啟動,启动,啟動,startup,0.85,mainland-term,台灣系統操作術語,tech,exact,,,,true
+startup,啟動,启动,啟動,startup,0.85,mainland-term,台灣系統操作術語,tech,context_sensitive,"應用程式,背景服務,活動,計畫",,"BIOS,UEFI,開機磁碟,開機順序",false
 shutdown,關機,关机,關機,shutdown,0.90,mainland-term,台灣系統操作術語,tech,exact,,,,true
 restart,重新啟動,重启,重啟,restart,0.90,mainland-term,台灣系統操作術語,tech,context_sensitive,,"電腦,系統,伺服器,服務器,服務,應用程式,應用程序,裝置,設備,手機,路由器,容器,主機",,false
 sleep,睡眠,睡眠,睡眠,sleep,0.85,mainland-term,台灣電源管理術語,tech,exact,,,,true
 hibernate,休眠,休眠,休眠,hibernate,0.85,mainland-term,台灣電源管理術語,tech,exact,,,,true
-standby,待命,待机,待機,standby,0.90,mainland-term,台灣電源管理術語,tech,exact,,,,true
-process-os,處理程序,进程,進程,process,0.90,mainland-term,台灣系統執行單位,tech,exact,,,,true
+standby,待命,待机,待機,standby,0.90,mainland-term,台灣電源管理術語,tech,context_sensitive,"電源選單,電源模式,ACPI,睡眠模式",,"人員,手機,待機時間,待機續航",false
+process-os,處理程序,进程,進程,process,0.90,mainland-term,台灣系統執行單位,tech,context_sensitive,"Windows,Win32,PowerShell",,"歷史,談判,維和,和平,變革",false
 thread-os,執行緒,线程,線程,thread,0.95,mainland-term,台灣程式執行單位,tech,exact,,,,true
 service,服務,服务,服務,service,0.85,mainland-term,台灣系統背景程序,tech,exact,,,,true
 daemon,常駐程式,守护进程,守護進程,daemon,0.90,mainland-term,台灣系統背景程序,tech,exact,,,,true
@@ -28,16 +28,16 @@ memory-management,記憶體管理,内存管理,內存管理,memory management,0.
 virtual-memory,虛擬記憶體,虚拟内存,虛擬內存,virtual memory,0.95,mainland-term,台灣記憶體技術,tech,exact,,,,true
 swap,交換空間,交换空间,交換空間,swap,0.85,mainland-term,台灣記憶體管理,tech,exact,,,,true
 paging,分頁,分页,分頁,paging,0.85,mainland-term,台灣記憶體管理技術,tech,exact,,,,true
-page-fault,分頁錯誤,页面错误,頁面錯誤,page fault,0.90,mainland-term,台灣記憶體錯誤類型,tech,exact,,,,true
+page-fault,分頁錯誤,页面错误,頁面錯誤,page fault,0.90,mainland-term,台灣記憶體錯誤類型,tech,context_sensitive,"虛擬記憶體,虛擬內存,頁表,換頁,缺頁,分頁檔",,"網頁,瀏覽器,網站,HTTP,瀏覽頁面",false
 interrupt,中斷,中断,中斷,interrupt,0.85,mainland-term,台灣系統事件處理,tech,exact,,,,true
-exception-os,例外,异常,異常,exception,0.90,mainland-term,台灣系統錯誤處理,tech,context_sensitive,"程式,錯誤,拋出,try,catch,throw,例外,處理,系統,日誌",,"出血,反應,症狀,細胞,檢查,體溫,醫學",false
+exception-os,例外,异常,異常,exception,0.90,mainland-term,台灣系統錯誤處理,tech,context_sensitive,"try,catch,throw,捕捉,拋出",,"異常流量,異常登入,出血,反應,症狀,細胞,檢查,體溫",false
 signal,信號,信号,信號,signal,0.85,mainland-term,台灣行程間通訊,tech,exact,,,,true
 pipe,管道,管道,管道,pipe,0.80,mainland-term,台灣行程間通訊,tech,exact,,,,true
 socket,通訊端,套接字,套接字,socket,0.90,mainland-term,台灣網路程式設計,tech,exact,,,,true
 file-system,檔案系統,文件系统,文件系統,file system,0.90,mainland-term,台灣系統儲存管理,tech,exact,,,,true
 permission,權限,权限,權限,permission,0.85,mainland-term,台灣系統安全術語,tech,exact,,,,true
 privilege,特權,特权,特權,privilege,0.85,mainland-term,台灣系統安全術語,tech,exact,,,,true
-administrator,系統管理員,管理员,管理員,administrator,0.90,mainland-term,台灣使用者權限,tech,exact,,,,true
+administrator,系統管理員,管理员,管理員,administrator,0.90,mainland-term,台灣使用者權限,tech,context_sensitive,"root,提權,系統權限,最高權限,UAC,系統帳戶",,"大樓,社區,裝置管理員,工作管理員,網站管理員,群組管理員",false
 root,根使用者,根用户,根用戶,root,0.90,mainland-term,台灣系統最高權限,tech,exact,,,,true
 guest,訪客,访客,訪客,guest,0.85,mainland-term,台灣使用者權限,tech,exact,,,,true
 user,使用者,用户,用戶,user,0.85,mainland-term,台灣使用者介面標準,tech,context_sensitive,"介面,接口,帳號,賬號,帳戶,賬戶,登入,登錄,權限,App,應用程式,應用程序,軟體,軟件,程序,網站,系統,設定,設置,註冊,數據",,電信用戶,false
@@ -46,16 +46,16 @@ unmount,卸載,卸载,卸載,unmount,0.90,mainland-term,台灣系統操作術語
 partition,分割區,分区,分區,partition,0.90,mainland-term,台灣磁碟管理術語,tech,context_sensitive,"磁碟,硬碟,SSD,分割,格式化,掛載,開機,MBR,GPT,fdisk",,,false
 format-disk,格式化,格式化,格式化,format,0.80,mainland-term,台灣磁碟操作術語,tech,exact,,,,true
 defragment,重組,碎片整理,碎片整理,defragment,0.90,mainland-term,台灣磁碟優化術語,tech,exact,,,,true
-registry,登錄檔,注册表,註冊表,registry,0.90,mainland-term,台灣Windows系統術語,tech,exact,,,,true
+registry,登錄,注册表,註冊表,registry,0.90,mainland-term,台灣Windows系統術語,tech,context_sensitive,"Windows,regedit,HKEY_",,".reg 檔案,匯出檔案",false
 registry-key,登錄機碼,注册表项,註冊表項,registry key,0.90,mainland-term,台灣Windows系統術語,tech,exact,,,,true
 environment-variable,環境變數,环境变量,環境變量,environment variable,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
 path-variable,路徑變數,路径变量,路徑變量,path variable,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
-log,記錄,日志,日誌,log,0.85,mainland-term,台灣系統監控標準,tech,exact,,,,true
-event-log,事件記錄,事件日志,事件日誌,event log,0.90,mainland-term,台灣系統監控標準,tech,exact,,,,true
-system-log,系統記錄,系统日志,系統日誌,system log,0.90,mainland-term,台灣系統監控標準,tech,exact,,,,true
-error-log,錯誤記錄,错误日志,錯誤日誌,error log,0.90,mainland-term,台灣系統監控標準,tech,exact,,,,true
+log,記錄,日志,日誌,log,0.90,mainland-term,台灣系統監控標準,tech,context_sensitive,"事件檢視器,Event Viewer",,"旅行,讀書,日誌紀錄,事件日誌,系統日誌,錯誤日誌",false
+event-log,事件記錄,事件日志,事件日誌,event log,0.90,mainland-term,台灣系統監控標準,tech,context_sensitive,"事件檢視器,Event Viewer",,"資安稽核,備份政策",false
+system-log,系統記錄,系统日志,系統日誌,system log,0.90,mainland-term,台灣系統監控標準,tech,context_sensitive,"事件檢視器,Event Viewer",,"Linux,syslog,journalctl",false
+error-log,錯誤記錄,错误日志,錯誤日誌,error log,0.90,mainland-term,台灣系統監控標準,tech,context_sensitive,"事件檢視器,Event Viewer",,"syslog,journalctl,維運手冊",false
 crash,當機,崩溃,崩潰,crash,0.90,mainland-term,台灣系統錯誤類型,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,閃退",,,false
-hang,停止回應,挂起,掛起,hang,0.90,mainland-term,台灣系統錯誤類型,tech,exact,,,,true
+hang,暫停,挂起,掛起,suspend,0.90,mainland-term,台灣系統錯誤類型,tech,context_sensitive,"工作排程,執行緒,線程,程序,工作可",,"無回應,停止回應,當機",false
 freeze,凍結,冻结,凍結,freeze,0.85,mainland-term,台灣系統錯誤類型,tech,exact,,,,true
 blue-screen,藍色畫面,蓝屏,藍屏,blue screen,0.90,mainland-term,台灣Windows錯誤,tech,exact,,,,true
 kernel-panic,核心錯誤,内核恐慌,內核恐慌,kernel panic,0.90,mainland-term,台灣系統嚴重錯誤,tech,exact,,,,true
@@ -72,8 +72,8 @@ task-manager,工作管理員,任务管理器,任務管理器,task manager,0.90,m
 control-panel,控制台,控制面板,控制面板,control panel,0.90,mainland-term,台灣系統設定介面,tech,exact,,,,true
 system-tray,系統匣,系统托盘,系統托盤,system tray,0.90,mainland-term,台灣桌面元件術語,tech,exact,,,,true
 notification-area,通知區域,通知区域,通知區域,notification area,0.85,mainland-term,台灣桌面元件術語,tech,exact,,,,true
-clipboard-os,剪貼簿,剪贴板,剪貼板,clipboard,0.90,mainland-term,台灣系統功能術語,tech,exact,,,,true
-recycle-bin,資源回收筒,回收站,回收站,recycle bin,0.90,mainland-term,台灣檔案管理術語,tech,exact,,,,true
+clipboard-os,剪貼簿,剪贴板,剪貼板,clipboard,0.90,mainland-term,台灣系統功能術語,tech,context_sensitive,"Windows,Win+V",,"Apple,Mac,iPhone,iPad,通用剪貼板",false
+recycle-bin,資源回收筒,回收站,回收站,recycle bin,0.90,mainland-term,台灣檔案管理術語,tech,context_sensitive,"Windows,檔案總管,桌面圖示",,"玻璃,寶特瓶,紙箱,資源回收站,垃圾分類",false
 restore-point,還原點,还原点,還原點,restore point,0.90,mainland-term,台灣系統復原術語,tech,exact,,,,true
 system-restore,系統還原,系统还原,系統還原,system restore,0.90,mainland-term,台灣系統復原功能,tech,exact,,,,true
 recovery-mode,復原模式,恢复模式,恢復模式,recovery mode,0.90,mainland-term,台灣系統修復術語,tech,exact,,,,true

@@ -10,7 +10,7 @@ memory,記憶體,内存,內存,memory,0.95,mainland-term,台灣計算機硬體�
 ssd,固態硬碟,固态硬盘,固態硬盤,SSD,0.90,mainland-term,台灣儲存裝置標準,tech,exact,,,,true
 hdd,傳統硬碟,机械硬盘,機械硬盤,HDD,0.85,mainland-term,台灣儲存裝置標準,tech,exact,,,,true
 disk,磁碟,磁盘,磁盤,disk,0.90,mainland-term,台灣儲存裝置標準,tech,exact,,,,true
-drive,磁碟機,驱动器,驅動器,drive,0.90,mainland-term,台灣儲存設備標準,tech,exact,,,,true
+drive,磁碟機,驱动器,驅動器,drive,0.90,mainland-term,台灣儲存設備標準,tech,context_sensitive,"光碟,光盤,磁碟,磁盤,硬碟,軟碟,SSD,HDD",,"壓縮機,伺服,變頻,馬達,電機,驅動程式",false
 motherboard,主機板,主板,主板,motherboard,0.90,mainland-term,台灣電腦組件標準,tech,context_sensitive,"電腦,CPU,顯示卡,記憶體,插槽,BIOS,硬體",,"交易所主板,主板上市",false
 chipset,晶片組,芯片组,芯片組,chipset,0.90,mainland-term,台灣晶片技術標準,tech,exact,,,,true
 chip,晶片,芯片,芯片,chip,0.95,mainland-term,台灣半導體標準,tech,exact,,,,true
@@ -18,12 +18,12 @@ bios,基本輸入輸出系統,基本输入输出系统,基本輸入輸出系統,
 uefi,統一可延伸韌體介面,统一可扩展固件接口,統一可擴展固件接口,UEFI,0.90,mainland-term,台灣韌體標準,tech,exact,,,,true
 usb,通用序列匯流排,通用串行总线,通用串行總線,USB,0.90,mainland-term,台灣介面標準,tech,exact,,,,true
 hdmi,高畫質多媒體介面,高清多媒体接口,高清多媒體接口,HDMI,0.90,mainland-term,台灣顯示介面標準,tech,exact,,,,true
-displayport,顯示埠,显示端口,顯示端口,DisplayPort,0.85,mainland-term,台灣顯示介面標準,tech,exact,,,,true
-thunderbolt,雷電,雷电,雷電,Thunderbolt,0.85,mainland-term,台灣高速介面標準,tech,exact,,,,true
+displayport,顯示埠,显示端口,顯示端口,display output port,0.85,mainland-term,一般顯示輸出埠，不限 DisplayPort,tech,exact,,,,true
+thunderbolt,Thunderbolt,雷电,雷電,Thunderbolt,0.85,mainland-term,台灣高速介面標準,tech,context_sensitive,"USB-C,Intel,轉接器,Mac,Thunderbolt",,"雷電交加,颱風,閃電,風雨,氣象",false
 screen,螢幕,屏幕,屏幕,screen,0.95,mainland-term,台灣顯示裝置標準,tech,exact,,,,true
 display,顯示器,显示器,顯示器,display,0.90,mainland-term,台灣顯示裝置標準,tech,exact,,,,true
 monitor,監視器,监视器,監視器,monitor,0.85,mainland-term,台灣顯示設備標準,tech,exact,,,,true
-resolution,解析度,分辨率,分辨率,resolution,0.90,mainland-term,台灣顯示技術標準,tech,exact,,,,true
+resolution,解析度,分辨率,分辨率,resolution,0.90,mainland-term,台灣顯示技術標準,tech,context_sensitive,"螢幕,屏幕,顯示器,面板,影像輸出,視頻輸出",,"角分辨率,角秒,光譜,光學儀器,望遠鏡",false
 refresh-rate,更新率,刷新率,刷新率,refresh rate,0.90,mainland-term,台灣顯示技術標準,tech,exact,,,,true
 lcd,液晶顯示器,液晶显示器,液晶顯示器,LCD,0.90,mainland-term,台灣顯示技術標準,tech,exact,,,,true
 led,發光二極體,发光二极管,發光二極管,LED,0.90,mainland-term,台灣顯示技術標準,tech,exact,,,,true
@@ -38,48 +38,48 @@ microphone,麥克風,麦克风,麥克風,microphone,0.85,mainland-term,台灣音
 speaker,揚聲器,扬声器,揚聲器,speaker,0.85,mainland-term,台灣音訊裝置標準,tech,exact,,,,true
 headphone,耳機,耳机,耳機,headphone,0.80,mainland-term,台灣音訊裝置標準,tech,exact,,,,true
 printer,印表機,打印机,打印機,printer,0.90,mainland-term,台灣週邊裝置標準,tech,exact,,,,true
-scanner,掃描器,扫描仪,掃描儀,scanner,0.90,mainland-term,台灣週邊裝置標準,tech,exact,,,,true
+scanner,掃描器,扫描仪,掃描儀,scanner,0.90,mainland-term,台灣週邊裝置標準,tech,context_sensitive,"平板,饋紙式,文件,條碼,條形碼",,"光學雷達掃描儀,光達掃描儀,醫療儀器,紅外線",false
 power-supply,電源供應器,电源,電源,power supply,0.90,mainland-term,台灣電腦組件標準,tech,context_sensitive,"瓦數,供電,機殼,PSU,80 PLUS,模組化",,"電源線,電源鍵,電源開關",false
 cooling-fan,散熱風扇,散热风扇,散熱風扇,cooling fan,0.85,mainland-term,台灣散熱系統標準,tech,exact,,,,true
 heat-sink,散熱片,散热片,散熱片,heat sink,0.85,mainland-term,台灣散熱系統標準,tech,exact,,,,true
 thermal-paste,散熱膏,导热硅脂,導熱硅脂,thermal paste,0.85,mainland-term,台灣散熱材料標準,tech,exact,,,,true
 overclocking,超頻,超频,超頻,overclocking,0.85,mainland-term,台灣效能調校技術,tech,exact,,,,true
-benchmark-tool,效能測試工具,基准测试工具,基準測試工具,benchmark tool,0.85,mainland-term,台灣硬體測試標準,tech,exact,,,,true
+benchmark-tool,基準測試工具,基准测试工具,基準測試工具,benchmark tool,0.85,mainland-term,台灣硬體測試標準,tech,exact,,,,true
 driver,驅動程式,驱动程序,驅動程序,driver,0.90,mainland-term,台灣硬體管理標準,tech,exact,,,,true
 register,暫存器,寄存器,寄存器,register,0.90,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 bus,匯流排,总线,總線,bus,0.90,mainland-term,台灣電腦架構標準,tech,exact,,,,true
 bandwidth,頻寬,带宽,帶寬,bandwidth,0.95,mainland-term,台灣網路技術標準,tech,exact,,,,true
-storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,exact,,,,true
-raid,磁碟陣列,磁盘阵列,磁盤陣列,RAID,0.90,mainland-term,台灣儲存技術標準,tech,exact,,,,true
+storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,context_sensitive,"配置,分配,分區,虛擬機",,"存儲設備,存儲資料,存儲檔案,設備容量",false
+raid,磁碟陣列,磁盘阵列,磁盤陣列,RAID,0.90,mainland-term,台灣儲存技術標準,tech,context_sensitive,"RAID 0,RAID 1,RAID 5,RAID 6,RAID 10,RAID 級別",,"不採用 RAID,未採用 RAID,未使用 RAID",false
 nas,網路附接儲存,网络附加存储,網絡附加存儲,NAS,0.90,mainland-term,台灣儲存設備標準,tech,exact,,,,true
-laser,雷射,激光,激光,laser,0.95,mainland-term,台灣光學技術標準,tech,exact,,,,true
+laser,雷射,激光,激光,laser,0.95,mainland-term,台灣光學技術標準,tech,context_sensitive,"高功率,二氧化碳,光纖,半導體,切割機,測距",,"或稱,又稱,別名,引文,原文,激光雷達",false
 sensor,感測器,传感器,傳感器,sensor,0.90,mainland-term,台灣感測裝置標準,tech,exact,,,,true
-actuator,致動器,执行器,執行器,actuator,0.85,mainland-term,台灣控制元件標準,tech,exact,,,,true
+actuator,致動器,执行器,執行器,actuator,0.85,mainland-term,台灣控制元件標準,tech,context_sensitive,"馬達,電機,閥門,汽缸,液壓,氣動",,"程式執行器,任務執行器,工作執行器,測試執行器",false
 mems,微機電系統,微机电系统,微機電系統,MEMS,0.90,mainland-term,台灣微型技術標準,tech,exact,,,,true
-lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,exact,,,,true
+lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,context_sensitive,"自駕,點雲,測距,光學感測,車用,車載,掃描,搭載",,"或稱,又稱,別名,引文,原文",false
 radar,雷達,雷达,雷達,radar,0.80,mainland-term,台灣感測技術標準,tech,exact,,,,true
 battery,電池,电池,電池,battery,0.85,mainland-term,台灣電源技術標準,tech,exact,,,,true
 lithium-battery,鋰電池,锂电池,鋰電池,lithium battery,0.85,mainland-term,台灣電池技術標準,tech,exact,,,,true
-adapter,轉接器,适配器,適配器,adapter,0.90,mainland-term,台灣週邊配件標準,tech,exact,,,,true
-dongle,轉接頭,适配器,適配器,dongle,0.85,mainland-term,台灣週邊配件標準,tech,exact,,,,true
-cable,纜線,电缆,電纜,cable,0.85,mainland-term,台灣連接線材標準,tech,exact,,,,true
+adapter,轉接器,适配器,適配器,adapter,0.90,mainland-term,台灣週邊配件標準,tech,context_sensitive,"USB,HDMI,電源,充電器,插頭,電壓",,"授權鎖,接收器,接收訊號",false
+dongle,轉接頭,适配器,適配器,dongle,0.85,mainland-term,台灣週邊配件標準,tech,context_sensitive,"藍牙接收器,USB 接收器,授權鎖",,"電源,充電器,電壓,插頭",false
+cable,纜線,电缆,電纜,cable,0.85,mainland-term,台灣連接線材標準,tech,context_sensitive,"HDMI,USB,DisplayPort,Thunderbolt,電腦周邊",,"台電,臺電,地下,輸電,電力,高壓",false
 connector,連接器,连接器,連接器,connector,0.85,mainland-term,台灣介面元件標準,tech,exact,,,,true
 port,連接埠,端口,端口,port,0.95,mainland-term,台灣介面端點標準,tech,exact,,,,true
 slot,插槽,插槽,插槽,slot,0.85,mainland-term,台灣擴充介面標準,tech,exact,,,,true
 expansion-card,擴充卡,扩展卡,擴展卡,expansion card,0.90,mainland-term,台灣硬體擴充標準,tech,exact,,,,true
-graphics-card,顯示卡,显卡,顯卡,graphics card,0.90,mainland-term,台灣顯示硬體標準,tech,exact,,,,true
+graphics-card,顯示卡,显卡,顯卡,graphics card,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"正式品名欄,展開簡稱,介面詞彙表",,"通路名稱,引用原文",false
 sound-card,音效卡,声卡,聲卡,sound card,0.90,mainland-term,台灣音訊硬體標準,tech,exact,,,,true
-network-card,網路卡,网卡,網卡,network card,0.90,mainland-term,台灣網路硬體標準,tech,exact,,,,true
+network-card,網路卡,网卡,網卡,network card,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"正式品名欄,展開簡稱,介面詞彙表",,"通路名稱,引用原文,無線網卡",false
 wireless-card,無線網卡,无线网卡,無線網卡,wireless card,0.90,mainland-term,台灣無線硬體標準,tech,exact,,,,true
 bluetooth,藍牙,蓝牙,藍牙,Bluetooth,0.85,mainland-term,台灣無線技術標準,tech,exact,,,,true
-wifi,無線網路,无线网络,無線網絡,Wi-Fi,0.90,mainland-term,台灣無線技術標準,tech,exact,,,,true
+wifi,無線網路,无线网络,無線網絡,wireless network,0.90,mainland-term,一般無線網路，不限 Wi-Fi,tech,exact,,,,true
 5g,第五代行動通訊,第五代移动通信,第五代移動通信,5G,0.90,mainland-term,台灣通訊技術標準,tech,exact,,,,true
-lte,長期演進技術,长期演进,長期演進,LTE,0.85,mainland-term,台灣通訊技術標準,tech,exact,,,,true
+lte,長期演進技術,长期演进,長期演進,LTE,0.85,mainland-term,台灣通訊技術標準,tech,context_sensitive,"4G,LTE,行動通訊,移動通信,3GPP",,"公司歷史,產業歷史",false
 nfc,近場通訊,近场通信,近場通信,NFC,0.85,mainland-term,台灣無線技術標準,tech,exact,,,,true
 ethernet,乙太網路,以太网,以太網,Ethernet,0.90,mainland-term,台灣網路標準,tech,exact,,,,true
-switch,交換器,交换机,交換機,switch,0.90,mainland-term,台灣網路設備標準,tech,exact,,,,true
+switch,交換器,交换机,交換機,switch,0.90,mainland-term,台灣網路設備標準,tech,context_sensitive,"乙太網路,以太網絡,網路,網絡,區域網路,VLAN,PoE",,"電話,話務,電信總機",false
 hub,集線器,集线器,集線器,hub,0.90,mainland-term,台灣網路設備標準,tech,exact,,,,true
-modem,數據機,调制解调器,調製解調器,modem,0.90,mainland-term,台灣網路設備標準,tech,exact,,,,true
+modem,數據機,调制解调器,調制解調器,modem,0.90,mainland-term,台灣網路設備標準,tech,exact,,,,true
 gateway,閘道器,网关,網關,gateway,0.90,mainland-term,台灣網路設備術語,tech,exact,,,,true
 repeater,中繼器,中继器,中繼器,repeater,0.85,mainland-term,台灣網路設備術語,tech,exact,,,,true
 bridge,橋接器,网桥,網橋,bridge,0.90,mainland-term,台灣網路設備術語,tech,exact,,,,true

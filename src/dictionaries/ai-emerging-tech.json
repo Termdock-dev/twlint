@@ -2,7 +2,7 @@
   "metadata": {
     "name": "ai-emerging-tech",
     "version": "1.5.2",
-    "entries": 107
+    "entries": 108
   },
   "lookup": {
     "人工智能": {
@@ -473,33 +473,73 @@
       "taiwan": "過度擬合",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣AI模型問題",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "模型過擬合",
+          "正式課名"
+        ]
+      }
     },
     "过拟合_overfitting": {
       "taiwan": "過度擬合",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣AI模型問題",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "模型過擬合",
+          "正式課名"
+        ]
+      }
     },
     "過擬合": {
       "taiwan": "過度擬合",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣AI模型問題",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "模型過擬合",
+          "正式課名"
+        ]
+      }
     },
     "過擬合_overfitting": {
       "taiwan": "過度擬合",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣AI模型問題",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "模型過擬合",
+          "正式課名"
+        ]
+      }
     },
     "欠拟合": {
       "taiwan": "欠擬合",
@@ -646,7 +686,7 @@
       "autofix_safe": true
     },
     "循环神经网络": {
-      "taiwan": "遞迴神經網路",
+      "taiwan": "循環神經網路",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
@@ -654,7 +694,7 @@
       "autofix_safe": true
     },
     "循环神经网络_recurrent_neural_network": {
-      "taiwan": "遞迴神經網路",
+      "taiwan": "循環神經網路",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
@@ -662,7 +702,7 @@
       "autofix_safe": true
     },
     "循環神經網絡": {
-      "taiwan": "遞迴神經網路",
+      "taiwan": "循環神經網路",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
@@ -670,7 +710,7 @@
       "autofix_safe": true
     },
     "循環神經網絡_recurrent_neural_network": {
-      "taiwan": "遞迴神經網路",
+      "taiwan": "循環神經網路",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
@@ -678,36 +718,108 @@
       "autofix_safe": true
     },
     "变换器": {
-      "taiwan": "轉換器",
+      "taiwan": "Transformer",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自注意力",
+          "注意力機制",
+          "自注意",
+          "交叉注意力",
+          "編碼器",
+          "解碼器"
+        ],
+        "exclude": [
+          "電壓",
+          "馬達",
+          "電源",
+          "電力",
+          "電路",
+          "變壓器"
+        ]
+      }
     },
     "变换器_transformer": {
-      "taiwan": "轉換器",
+      "taiwan": "Transformer",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自注意力",
+          "注意力機制",
+          "自注意",
+          "交叉注意力",
+          "編碼器",
+          "解碼器"
+        ],
+        "exclude": [
+          "電壓",
+          "馬達",
+          "電源",
+          "電力",
+          "電路",
+          "變壓器"
+        ]
+      }
     },
     "變換器": {
-      "taiwan": "轉換器",
+      "taiwan": "Transformer",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自注意力",
+          "注意力機制",
+          "自注意",
+          "交叉注意力",
+          "編碼器",
+          "解碼器"
+        ],
+        "exclude": [
+          "電壓",
+          "馬達",
+          "電源",
+          "電力",
+          "電路",
+          "變壓器"
+        ]
+      }
     },
     "變換器_transformer": {
-      "taiwan": "轉換器",
+      "taiwan": "Transformer",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣深度學習架構",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自注意力",
+          "注意力機制",
+          "自注意",
+          "交叉注意力",
+          "編碼器",
+          "解碼器"
+        ],
+        "exclude": [
+          "電壓",
+          "馬達",
+          "電源",
+          "電力",
+          "電路",
+          "變壓器"
+        ]
+      }
     },
     "注意力机制": {
       "taiwan": "注意力機制",
@@ -1929,36 +2041,80 @@
       "taiwan": "生物科技",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣生命科學技術",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生物技術與新藥",
+          "生物技術中心",
+          "生物技術服務"
+        ]
+      }
     },
     "生物技术_biotechnology": {
       "taiwan": "生物科技",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣生命科學技術",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生物技術與新藥",
+          "生物技術中心",
+          "生物技術服務"
+        ]
+      }
     },
     "生物技術": {
       "taiwan": "生物科技",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣生命科學技術",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生物技術與新藥",
+          "生物技術中心",
+          "生物技術服務"
+        ]
+      }
     },
     "生物技術_biotechnology": {
       "taiwan": "生物科技",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣生命科學技術",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生物技術與新藥",
+          "生物技術中心",
+          "生物技術服務"
+        ]
+      }
     },
     "生物信息学": {
-      "taiwan": "生物資訊",
+      "taiwan": "生物資訊學",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣跨領域科學",
@@ -1966,7 +2122,7 @@
       "autofix_safe": true
     },
     "生物信息学_bioinformatics": {
-      "taiwan": "生物資訊",
+      "taiwan": "生物資訊學",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣跨領域科學",
@@ -1974,7 +2130,7 @@
       "autofix_safe": true
     },
     "生物信息學": {
-      "taiwan": "生物資訊",
+      "taiwan": "生物資訊學",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣跨領域科學",
@@ -1982,7 +2138,7 @@
       "autofix_safe": true
     },
     "生物信息學_bioinformatics": {
-      "taiwan": "生物資訊",
+      "taiwan": "生物資訊學",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣跨領域科學",
@@ -2394,32 +2550,108 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷达_lidar": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷達": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "激光雷達_lidar": {
       "taiwan": "光達",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "自駕",
+          "點雲",
+          "測距",
+          "光學感測",
+          "車用",
+          "車載",
+          "掃描",
+          "搭載"
+        ],
+        "exclude": [
+          "或稱",
+          "又稱",
+          "別名",
+          "引文",
+          "原文"
+        ]
+      }
     },
     "雷达": {
       "taiwan": "雷達",
@@ -3017,65 +3249,153 @@
       "taiwan": "巨量資料",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料技術術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "大數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "大数据_big_data": {
       "taiwan": "巨量資料",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料技術術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "大數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "大數據": {
       "taiwan": "巨量資料",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料技術術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "大數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "大數據_big_data": {
       "taiwan": "巨量資料",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料技術術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "大數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "数据分析": {
       "taiwan": "資料分析",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料處理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "数据分析_data_analytics": {
       "taiwan": "資料分析",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料處理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "數據分析": {
       "taiwan": "資料分析",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料處理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "數據分析_data_analytics": {
       "taiwan": "資料分析",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣資料處理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "數據分析人才",
+          "課程名稱",
+          "引用"
+        ]
+      }
     },
     "数据科学": {
       "taiwan": "資料科學",
@@ -3178,14 +3498,70 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣人工智慧標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "手機",
+          "家電",
+          "音箱",
+          "手錶",
+          "燈具",
+          "恆溫器",
+          "門鎖"
+        ],
+        "exclude": [
+          "智能障礙",
+          "智能測驗",
+          "多元智能"
+        ]
+      }
     },
     "智能_smart": {
       "taiwan": "智慧",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣人工智慧標準",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "手機",
+          "家電",
+          "音箱",
+          "手錶",
+          "燈具",
+          "恆溫器",
+          "門鎖"
+        ],
+        "exclude": [
+          "智能障礙",
+          "智能測驗",
+          "多元智能"
+        ]
+      }
+    },
+    "分布式账本_distributed_ledger_normalized": {
+      "taiwan": "分散式帳本",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣區塊鏈架構",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "分佈式賬本": {
+      "taiwan": "分散式帳本",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣區塊鏈架構",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "分佈式賬本_distributed_ledger_normalized": {
+      "taiwan": "分散式帳本",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣區塊鏈架構",
       "match_type": "exact",
       "autofix_safe": true
     }

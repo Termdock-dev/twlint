@@ -1,43 +1,43 @@
 id,taiwan,china_simplified,china_traditional,english,confidence,category,reason,domain,match_type,context_before,context_after,context_exclude,autofix_safe
 access-visit,存取,访问,訪問,access,0.95,mainland-term,台灣技術標準用語,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,權限,讀寫,記憶體",,"訪問團,正式訪問,國事訪問",false
-quality-business,品質,质量,質量,quality,0.90,mainland-term,台灣的質量只指物理的 mass，指 quality 時用品質,business,exact,,,"物理,物體,物体,物質,質點,密度,體積,重量,重力,公斤,kg,守恆,定律,加速度,慣性,牛頓,公式,單位,千克,m/s,速度,能量,質心,質量數,身體質量,髮質量,膚質量,水質量,土質量,音質量,材質量,地質量",true
+quality-business,品質,质量,質量,quality,0.90,mainland-term,台灣的質量只指物理的 mass，指 quality 時用品質,business,context_sensitive,"產品,軟體,軟件,服務,商品,代碼,程式,品管,製造,良率,提高,提升",,"恆星,星體,天體,行星,物體,物理,公斤,千克,密度,體積,守恆,重量,重力,身體質量指數,髮質量尺,水質量測",true
 activate,啟用,激活,激活,activate,0.90,mainland-term,台灣系統操作標準,tech,context_sensitive,,"Windows,Office,帳號,序號,授權,軟體,軟件,產品金鑰,License,license,金鑰",,false
 add,新增,添加,添加,add,0.85,mainland-term,台灣介面操作慣用語,tech,context_sensitive,"按鈕,選項,欄位,使用者,帳號,介面,列表,元件,點擊",,"調味,食物,材料,成分,添加物,添加劑,無添加",false
-algorithm,演算法,算法,算法,algorithm,0.95,mainland-term,台灣學術標準用語,tech,exact,,,,true
+algorithm,演算法,算法,算法,algorithm,0.95,mainland-term,台灣學術標準用語,tech,context_sensitive,"排序,搜尋,搜索,時間複雜度,空間複雜度,模型訓練,推薦,雜湊,哈希,軟體,軟件,程式,程序",,"計價,折扣,薪資,算術,這道題,這題",false
 application,應用程式,应用程序,應用程序,application,0.90,mainland-term,台灣軟體開發標準,tech,exact,,,,true
 array,陣列,数组,數組,array,0.95,mainland-term,台灣程式設計標準,tech,exact,,,,true
 async,非同步,异步,異步,asynchronous,0.90,mainland-term,台灣程式設計標準 (工程師也常用 async),tech,exact,,,,true
 attribute,屬性,属性,屬性,attribute,0.80,mainland-term,台灣物件導向標準,tech,exact,,,,true
-audio,音訊,音频,音頻,audio,0.85,mainland-term,台灣多媒體標準,tech,exact,,,,true
-auth,驗證,认证,認證,authentication,0.90,mainland-term,台灣資安標準用語,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,登入,密碼,OAuth,token,JWT",,"能力認證,認證考試",false
+audio,音訊,音频,音頻,audio,0.85,mainland-term,台灣多媒體標準,tech,context_sensitive,"MP3,WAV,播放,錄製,音軌,串流",,"放大器,頻率,頻段,振盪器",false
+auth,驗證,认证,認證,authentication,0.90,mainland-term,台灣資安標準用語,tech,context_sensitive,"登入,登錄,登陸,密碼,OAuth,JWT,身分驗證,身份驗證,多因素,雙因素",,"產品認證,認證機構,能力認證,認證考試,安全認證",false
 authorization,授權,授权,授權,authorization,0.85,mainland-term,台灣權限管理標準,tech,exact,,,,true
 bandwidth,頻寬,带宽,帶寬,bandwidth,0.95,mainland-term,台灣網路技術標準,tech,exact,,,,true
-binary,二元,二进制,二進制,binary,0.90,mainland-term,台灣計算機科學標準,tech,exact,,,,true
+binary,二進位,二进制,二進制,binary numeral system,0.90,mainland-term,台灣計算機科學標準,tech,exact,,,,true
 boolean,布林,布尔,布爾,boolean,0.95,mainland-term,台灣程式語言標準,tech,exact,,,,true
 byte,位元組,字节,字節,byte,0.95,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 cache,快取,缓存,緩存,cache,0.90,mainland-term,台灣系統技術標準 (工程師也常用 cache),tech,exact,,,,true
-call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,exact,,,,true
+call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
 callback,回呼,回调,回調,callback,0.85,mainland-term,台灣非同步程式設計 (工程師也常用 callback),tech,exact,,,,true
 certificate,憑證,证书,證書,certificate,0.90,mainland-term,台灣資安認證標準,tech,context_sensitive,"網路,IP,TCP,UDP,HTTP,路由,封包,連線,伺服器,VPC,CIDR,遮罩,SSL,TLS,HTTPS,加密",,,false
 character,字元,字符,字符,character,0.90,mainland-term,台灣文字處理標準,tech,exact,,,,true
-clone,複製,克隆,克隆,clone,0.85,mainland-term,台灣版本控制標準,tech,exact,,,,true
-code,程式碼,代码,代碼,code,0.95,mainland-term,台灣軟體開發標準,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,寫,撰寫,編寫,提交",,"國家代碼,航空公司代碼,郵遞區號",false
+clone,複製,克隆,克隆,clone,0.85,mainland-term,台灣版本控制標準,tech,context_sensitive,"Git,git clone,原始碼,源代碼",,"克隆羊,動物克隆,生物克隆,細胞,胚胎",false
+code,程式碼,代码,代碼,code,0.95,mainland-term,台灣軟體開發標準,tech,context_sensitive,"原始碼,源碼,編寫,撰寫,提交,審查,JavaScript,TypeScript,Python",,"國家代碼,航空公司代碼,郵遞區號,錯誤代碼,狀態代碼,商品代碼",false
 compile,編譯,编译,編譯,compile,0.95,mainland-term,台灣程式語言標準,tech,exact,,,,true
 compiler,編譯器,编译器,編譯器,compiler,0.95,mainland-term,台灣程式語言工具,tech,exact,,,,true
 component,組件,组件,組件,component,0.85,mainland-term,台灣軟體架構標準,tech,exact,,,,true
 compress,壓縮,压缩,壓縮,compress,0.90,mainland-term,台灣資料處理標準,tech,exact,,,,true
-concurrency,並行性,并发性,併發性,concurrency,0.85,mainland-term,台灣平行處理標準,tech,exact,,,,true
+concurrency,並行性,并发性,併發性,concurrency,0.85,mainland-term,台灣平行處理標準,tech,context_sensitive,"執行緒,線程,排程,交錯執行,非同步",,"併發症,並行性,平行性",false
 connect,連線,连接,連接,connect,0.90,mainland-term,台灣網路連接標準,tech,context_sensitive,"網路,IP,TCP,UDP,HTTP,路由,封包,連線,伺服器,VPC,CIDR,遮罩,資料庫,WiFi,藍牙,USB,VPN,SSH",,"管,道路,橋,零件",false
 constructor,建構子,构造函数,構造函數,constructor,0.90,mainland-term,台灣物件導向標準,tech,exact,,,,true
 control,控制項,控件,控件,control,0.90,mainland-term,台灣介面元件標準,tech,exact,,,,true
-copy,複製,拷贝,拷貝,copy,0.85,mainland-term,台灣檔案操作標準,tech,exact,,,,true
+copy,複製,拷贝,拷貝,copy,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"Windows,檔案總管,資源管理器,Ctrl+C",,"電影,Apple,Mac,iPhone,通用剪貼板,拷貝與貼上",false
 create,建立,创建,創建,create,0.85,mainland-term,台灣系統操作標準,tech,context_sensitive,"檔案,資料夾,帳號,專案,伺服器,資料庫,分支,容器,環境,實體",,"公司,品牌,企業,王朝",false
 cursor,游標,光标,光標,cursor,0.90,mainland-term,台灣介面操作標準,tech,exact,,,,true
 custom,自訂,自定义,自定義,custom,0.85,mainland-term,台灣客製化標準,tech,exact,,,,true
 data,資料,数据,數據,data,0.95,mainland-term,台灣資訊處理標準,tech,context_sensitive,"程式,程序,程式碼,代碼,函式,函數,變數,變量,API,JSON,SQL,資料庫,數據庫,欄位,字段,讀取,寫入,檔案,伺服器,服務器,陣列,數組,物件,類別,執行,運行,編譯,軟件,用戶,傳輸,儲存,解析,匯入,導入,匯出,導出",,"研究數據,統計數據,實驗數據,數據顯示",false
 database,資料庫,数据库,數據庫,database,0.95,mainland-term,台灣資料管理標準,tech,exact,,,,true
 debug,除錯,调试,調試,debug,0.90,mainland-term,台灣程式開發標準 (工程師也常用 debug),tech,exact,,,,true
-default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,exact,,,,true
+default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,context_sensitive,"設定,參數,初始值,偏好設定,組態,配置文件",,"默認這項安排,默認了這項安排,默認事實,默認了事實",false
 definition,定義,定义,定義,definition,0.80,mainland-term,台灣程式語言標準,tech,exact,,,,true
 directory,目錄,目录,目錄,directory,0.85,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 disk,磁碟,磁盘,磁盤,disk,0.90,mainland-term,台灣儲存裝置標準,tech,exact,,,,true
@@ -45,31 +45,31 @@ download,下載,下载,下載,download,0.80,mainland-term,台灣網路傳輸標�
 driver,驅動程式,驱动程序,驅動程序,driver,0.90,mainland-term,台灣硬體管理標準,tech,exact,,,,true
 email,電子郵件,电子邮件,電子郵件,email,0.80,mainland-term,台灣網路通訊標準,tech,exact,,,,true
 enable,啟用,启用,啟用,enable,0.85,mainland-term,台灣系統操作標準,tech,exact,,,,true
-exception,例外,异常,異常,exception,0.90,mainland-term,台灣錯誤處理標準,tech,context_sensitive,"程式,錯誤,拋出,try,catch,throw,例外,處理,系統,日誌",,"出血,反應,症狀,細胞,檢查,體溫,醫學",false
-export,匯出,导出,導出,export,0.90,mainland-term,台灣資料處理標準,tech,exact,,,,true
+exception,例外,异常,異常,exception,0.90,mainland-term,台灣錯誤處理標準,tech,context_sensitive,"try,catch,throw,捕捉,拋出",,"異常流量,異常登入,出血,反應,症狀,細胞,檢查,體溫",false
+export,匯出,导出,導出,export,0.90,mainland-term,台灣資料處理標準,tech,context_sensitive,"CSV,JSON,Excel,PDF,檔案格式,文件格式,附檔名",,"公理,定理,公式,推導,方程式",false
 extension,擴充功能,扩展,擴展,extension,0.85,mainland-term,台灣軟體功能標準,tech,context_sensitive,"瀏覽器,Chrome,Firefox,VS Code,外掛,安裝,插件,商店",,,false
 field,欄位,字段,字段,field,0.90,mainland-term,台灣資料庫標準,tech,exact,,,,true
-file,檔案,文件,文件,file,0.90,mainland-term,台灣檔案系統標準,tech,context_sensitive,"系統,程式,軟體,下載,上傳,刪除,複製,路徑,資料夾,副檔名,.json,.txt,.md,config,README",,"公文,正式",false
+file,檔案,文件,文件,file,0.90,mainland-term,台灣檔案系統標準,tech,context_sensitive,"副檔名,.json,.txt,.md,.csv,檔案總管,文件管理器,檔案路徑,路徑列,下載系統",,"公文,正式文件,申請文件,報名文件,證明文件,審查文件",false
 filter,過濾器,过滤器,過濾器,filter,0.85,mainland-term,台灣資料處理標準,tech,exact,,,,true
 firmware,韌體,固件,固件,firmware,0.95,mainland-term,台灣硬體技術標準,tech,exact,,,,true
 folder,資料夾,文件夹,文件夾,folder,0.90,mainland-term,台灣檔案管理標準,tech,exact,,,,true
-function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,exact,,,,true
+function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,context_sensitive,"宣告,呼叫,參數列,傳入參數,JavaScript,Python,TypeScript",,"數學,極限,導數,雜湊函數,函數式程式設計,三角函數,連續函數",false
 handler,處理器,处理器,處理器,handler,0.85,mainland-term,台灣程式設計標準,tech,exact,,,,true
 hardware,硬體,硬件,硬件,hardware,0.95,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 hash,雜湊,哈希,哈希,hash,0.90,mainland-term,台灣密碼學標準,tech,context_sensitive,"雜湊,MD5,SHA,演算法,函數,函式",,哈希姆,false
 header,標頭,头部,頭部,header,0.85,mainland-term,台灣網路協定標準,tech,context_sensitive,"HTTP,請求,回應,封包,Content,Accept,Authorization,header",,,false
 icon,圖示,图标,圖標,icon,0.85,mainland-term,台灣介面設計標準,tech,exact,,,,true
-image,影像,图像,圖像,image,0.85,mainland-term,台灣多媒體標準,tech,context_sensitive,"像素,解析度,分辨率,格式,PNG,JPG,點陣,渲染,處理器,GPU",,,false
+image,影像,图像,圖像,image,0.85,mainland-term,台灣多媒體標準,tech,context_sensitive,"相機,照相機,攝影機,視訊擷取,醫學攝影,攝影機畫面",,"向量,圖像處理,處理 3D 圖像,App 圖像,應用程式圖像",false
 implement,實作,实现,實現,implement,0.90,mainland-term,台灣軟體開發標準,tech,context_sensitive,"功能,介面,API,程式,模組,函式,方法,class,元件,架構",,"夢想,目標,願景,理想",false
-import,匯入,导入,導入,import,0.90,mainland-term,台灣程式開發標準,tech,context_sensitive,"程式,模組,套件,資料,檔案,函式,CSV,JSON,匯入,Excel",,"精華,離子,皮膚,導入儀,美容,保養",false
-info,資訊,信息,信息,information,0.85,mainland-term,台灣資訊處理標準,tech,exact,,,,true
+import,匯入,导入,導入,import,0.90,mainland-term,台灣程式開發標準,tech,context_sensitive,"CSV,JSON,Excel,Python 模組,JavaScript 模組,匯入精靈",,"離子,皮膚,美容,導入新系統,導入資料庫,導入軟體,導入軟件,產品導入",false
+info,資訊,信息,信息,information,0.85,mainland-term,台灣資訊處理標準,tech,context_sensitive,"聯絡,聯系,帳戶基本,詳細,設定檔,聯繫",,"一則,傳來,留言,簡訊,回覆,收件匣",false
 inheritance,繼承,继承,繼承,inheritance,0.85,mainland-term,台灣物件導向標準,tech,exact,,,,true
 instance,實體,实例,實例,instance,0.90,mainland-term,台灣物件導向標準,tech,context_sensitive,"類別,物件,class,建立,new,建構子,虛擬機,EC2,容器,伺服器,資料庫",,"舉例,例如,案例,實例化,用實例",false
 integrate,整合,集成,集成,integrate,0.85,mainland-term,台灣系統整合標準,tech,exact,,,,true
-interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,exact,,,,true
+interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,context_sensitive,"API,SDK,程式,回呼,公開方法",,"水管,管線,螺紋,管道,接頭,焊接",false
 internet,網際網路,互联网,互聯網,internet,0.90,mainland-term,台灣網路技術標準,tech,exact,,,,true
-invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,exact,,,,true
-iterate,疊代,迭代,迭代,iterate,0.90,mainland-term,台灣程式設計標準,tech,exact,,,,true
+invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
+iterate,疊代,迭代,迭代,iterate,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"迭代法,牛頓迭代",false
 library,程式庫,程序库,程序庫,library,0.95,mainland-term,台灣軟體開發標準,tech,exact,,,,true
 link,連結,链接,鏈接,link,0.85,mainland-term,台灣網路技術標準,tech,exact,,,,true
 load,載入,加载,加載,load,0.90,mainland-term,台灣系統操作標準,tech,exact,,,,true
@@ -83,15 +83,15 @@ mouse,滑鼠,鼠标,鼠標,mouse,0.90,mainland-term,台灣週邊裝置標準,tec
 network,網路,网络,網絡,network,0.95,mainland-term,台灣網路技術標準,tech,exact,,,,true
 online,線上,在线,在線,online,0.85,mainland-term,台灣網路服務標準,tech,exact,,,,true
 optimize,最佳化,优化,優化,optimize,0.90,mainland-term,台灣效能調校標準,tech,context_sensitive,"效能,演算法,查詢,編譯,記憶體,CPU,資料庫,回應時間,程式,系統",,"保養,膚質,身體,飲食,生活,流程",false
-overflow,溢位,溢出,溢出,overflow,0.85,mainland-term,台灣程式錯誤處理,tech,exact,,,,true
+overflow,溢位,溢出,溢出,overflow,0.85,mainland-term,台灣程式錯誤處理,tech,context_sensitive,"整數,緩衝區,緩存區,暫存器,數值,浮點數",,"水位,液體,容器,水槽,溢出杯口",false
 parameter,參數,参数,參數,parameter,0.85,mainland-term,台灣程式設計標準,tech,exact,,,,true
-performance,效能,性能,性能,performance,0.90,mainland-term,台灣系統評測標準,tech,context_sensitive,"效能,系統,CPU,記憶體,瓶頸,基準測試,負載,延遲,吞吐",,"汽車,引擎,馬力,車輛,產品",false
+performance,效能,性能,性能,performance,0.90,mainland-term,台灣系統評測標準,tech,context_sensitive,"基準測試,CPU,記憶體瓶頸,負載測試,運算瓶頸",,"汽車,引擎,馬力,車輛,產品,傳輸性能,正式指標",false
 plugin,外掛程式,插件,插件,plugin,0.90,mainland-term,台灣軟體擴充標準,tech,exact,,,,true
-pointer,指標,指针,指針,pointer,0.90,mainland-term,台灣程式設計標準,tech,exact,,,,true
+pointer,指標,指针,指針,pointer,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"記憶體,內存,位址,地址,C++,解參照,解引用",,"鐘錶,時鐘,儀表,十二點,空速",false
 print,列印,打印,打印,print,0.90,mainland-term,台灣週邊裝置標準,tech,exact,,,,true
-process,行程,进程,進程,process,0.90,mainland-term,台灣作業系統標準,tech,exact,,,,true
+process,行程,进程,進程,process,0.90,mainland-term,台灣作業系統標準,tech,context_sensitive,"PID,執行緒,線程,排程,作業系統,程序佇列,核心",,"歷史,談判,維和,和平,民主,Windows,處理程序",false
 program,程式,程序,程序,program,0.95,mainland-term,台灣軟體開發標準,tech,context_sensitive,"軟體,代碼,程式碼,編寫,應用程式,電腦,開發,bug,安裝",,"法律,作業,標準,流程,手續,司法",false
-protocol,協定,协议,協議,protocol,0.90,mainland-term,台灣網路通訊標準,tech,context_sensitive,"HTTP,HTTPS,TCP,UDP,IP,file://,javascript:,URL,URI,MCP,DevTools,Chrome,通訊,網路,傳輸,主機,設定",,條款,false
+protocol,協定,协议,協議,protocol,0.90,mainland-term,台灣網路通訊標準,tech,context_sensitive,"HTTP,HTTPS,TCP,UDP,通訊,通信,傳輸層,網路封包",,"授權,使用者協議,用戶協議,隱私,簽署,服務條款,條款",false
 query,查詢,查询,查詢,query,0.80,mainland-term,台灣資料庫標準,tech,exact,,,,true
 queue,佇列,队列,隊列,queue,0.95,mainland-term,台灣資料結構標準,tech,context_sensitive,"程式,資料,任務,訊息,排程,FIFO,消費者,生產者,處理",,"研究,醫學,流行病,臨床,族群,受試者",false
 read,讀取,读取,讀取,read,0.80,mainland-term,台灣檔案操作標準,tech,exact,,,,true
@@ -99,25 +99,25 @@ register,暫存器,寄存器,寄存器,register,0.90,mainland-term,台灣計算�
 remote,遠端,远程,遠程,remote,0.90,mainland-term,台灣網路連線標準,tech,exact,,,,true
 response,回應,响应,響應,response,0.85,mainland-term,台灣網路通訊標準,tech,context_sensitive,"伺服器,HTTP,API,請求,狀態碼,端點,服務端",,"號召,積極",false
 run,執行,运行,運行,run,0.85,mainland-term,台灣系統操作標準,tech,context_sensitive,"程式,軟體,系統,服務,腳本,指令,容器,docker,環境,伺服器",,"火車,列車,機器,設備,營運,軌道",false
-runtime,執行時期,运行时,運行時,runtime,0.85,mainland-term,台灣程式執行標準,tech,exact,,,,true
+runtime,執行時期,运行时,運行時,runtime,0.85,mainland-term,台灣程式執行標準,tech,context_sensitive,"JavaScript,Node.js,.NET,JVM,語言引擎,直譯器,虛擬機",,"列車,電梯,機械,引擎運行時,車輛",false
 save,儲存,保存,保存,save,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"檔案,資料,設定,修改,變更,按鈕,Ctrl,對話方塊,自動",,"食物,紀念,實力,體力,期限,保存期",false
-schedule,排程,调度,調度,schedule,0.90,mainland-term,台灣系統管理標準,tech,exact,,,,true
+schedule,排程,调度,調度,schedule,0.90,mainland-term,台灣系統管理標準,tech,context_sensitive,"CPU,排程器,處理器,作業系統,作業佇列,執行緒",,"交通,人力,車輛,物資",false
 script,指令碼,脚本,腳本,script,0.85,mainland-term,台灣自動化標準,tech,context_sensitive,"VBScript,JScript,ActionScript,AppleScript",,,false
-search,搜尋,搜索,搜索,search,0.85,mainland-term,台灣資料查找標準,tech,exact,,,,true
+search,搜尋,搜索,搜索,search,0.85,mainland-term,台灣資料查找標準,tech,context_sensitive,"搜尋框,搜索框,關鍵字,全文索引,站內搜尋,搜尋引擎,搜索引擎",,"法院,檢警,搜索票,搜索令,搜救,搜索現場",false
 server,伺服器,服务器,服務器,server,0.95,mainland-term,台灣網路服務標準,tech,exact,,,,true
-session,工作階段,会话,會話,session,0.90,mainland-term,台灣網路連線標準,tech,exact,,,,true
+session,工作階段,会话,會話,session,0.90,mainland-term,台灣網路連線標準,tech,context_sensitive,"登入,登錄,登陸,Cookie,連線,連接,session ID,驗證工作階段",,"日語,英語,會話課,會話練習,交談",false
 software,軟體,软件,軟件,software,0.95,mainland-term,台灣技術標準用語,tech,exact,,,,true
-storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,exact,,,,true
+storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,context_sensitive,"配置,分配,分區,虛擬機",,"存儲設備,存儲資料,存儲檔案,設備容量",false
 string,字串,字符串,字符串,string,0.95,mainland-term,台灣程式設計標準,tech,exact,,,,true
 system,系統,系统,系統,system,0.80,mainland-term,台灣計算機技術標準,tech,exact,,,,true
 thread,執行緒,线程,線程,thread,0.95,mainland-term,台灣平行處理標準,tech,exact,,,,true
 tutorial,教學,教程,教程,tutorial,0.85,mainland-term,台灣教育訓練標準,tech,exact,,,,true
-type,型別,类型,類型,type,0.90,mainland-term,台灣程式語言標準,tech,context_sensitive,"函式,参数,參數,變數,字面量,泛型,MIME,enum,列舉,回傳,返回,型別",,,true
+type,型別,类型,類型,type,0.90,mainland-term,台灣程式語言標準,tech,context_sensitive,"型別宣告,函式,泛型,enum,列舉,強制轉型,型別檢查,類型推斷,類型系統",,"報表類型,內容類型,MIME,文件類型,檔案類型,商品類型",false
 upload,上傳,上传,上傳,upload,0.80,mainland-term,台灣網路傳輸標準,tech,exact,,,,true
 user,使用者,用户,用戶,user,0.85,mainland-term,台灣使用者介面標準,tech,context_sensitive,"介面,接口,帳號,賬號,帳戶,賬戶,登入,登錄,權限,App,應用程式,應用程序,軟體,軟件,程序,網站,系統,設定,設置,註冊,數據",,電信用戶,false
 variable,變數,变量,變量,variable,0.90,mainland-term,台灣程式設計標準,tech,exact,,,,true
-video,影片,视频,視頻,video,0.90,mainland-term,台灣多媒體標準,tech,exact,,,,true
-view,檢視,视图,視圖,view,0.85,mainland-term,台灣介面設計標準,tech,exact,,,,true
+video,影片,视频,視頻,video,0.90,mainland-term,台灣多媒體標準,tech,context_sensitive,"上傳,影片剪輯,影片播放,剪接,錄製,播放",,"通話,視訊,會議,視頻信號,視頻訊號,即時視頻",false
+view,檢視,视图,視圖,view,0.85,mainland-term,台灣介面設計標準,tech,context_sensitive,"介面選單,界面菜單,檢視模式,切換,清單模式,視窗配置",,"工程製圖,投影,剖面,立體圖,資料庫視圖",false
 window,視窗,窗口,窗口,window,0.90,mainland-term,台灣介面設計標準,tech,context_sensitive,"彈出,對話,應用,瀏覽器,作業系統,最小化,最大化,視窗",,"服務,售票,掛號",false
 write,寫入,写入,寫入,write,0.80,mainland-term,台灣檔案操作標準,tech,exact,,,,true
 contain,包含,包含,包含,contain,1.0,fixed-term,避免 '包' 被錯誤匹配,general,exact,,,,false
@@ -137,3 +137,4 @@ questionnaire,問卷,问卷,問卷,questionnaire,1.0,fixed-term,避免 '卷' 被
 mound,土堆,土堆,土堆,mound,1.0,fixed-term,避免 '堆' 被錯誤匹配,general,exact,,,,false
 algorithm,演算法,演算法,演算法,algorithm,1.0,fixed-term,避免 '算法' 錯誤匹配 '演算法',general,exact,,,,false
 influence-application,影響應用,影响应用,影響應用,influence application,1.0,fixed-term,避免 '響應' 錯誤匹配 '影響應用',general,exact,,,,false
+binary-normalized,二進位,二进制,二進製,binary numeral system,0.90,mainland-term,台灣計算機科學標準,tech,exact,,,,true

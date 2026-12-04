@@ -15,36 +15,36 @@ combobox,下拉式方塊,组合框,組合框,combobox,0.90,mainland-term,台灣�
 control,控制項,控件,控件,control,0.90,mainland-term,台灣介面元件標準,tech,exact,,,,true
 button,按鈕,按钮,按鈕,button,0.85,mainland-term,台灣介面元件標準,tech,exact,,,,true
 icon,圖示,图标,圖標,icon,0.85,mainland-term,台灣介面設計標準,tech,exact,,,,true
-image,影像,图像,圖像,image,0.85,mainland-term,台灣多媒體標準,tech,context_sensitive,"像素,解析度,分辨率,格式,PNG,JPG,點陣,渲染,處理器,GPU",,,false
+image,影像,图像,圖像,image,0.85,mainland-term,台灣多媒體標準,tech,context_sensitive,"相機,照相機,攝影機,視訊擷取,醫學攝影,攝影機畫面",,"向量,圖像處理,處理 3D 圖像,App 圖像,應用程式圖像",false
 cursor,游標,光标,光標,cursor,0.90,mainland-term,台灣介面操作標準,tech,exact,,,,true
-pointer,指標,指针,指針,pointer,0.90,mainland-term,台灣介面元素標準,tech,exact,,,,true
-clipboard,剪貼簿,剪贴板,剪貼板,clipboard,0.90,mainland-term,台灣系統功能標準,tech,exact,,,,true
-paste,貼上,粘贴,粘貼,paste,0.90,mainland-term,台灣編輯操作標準,tech,exact,,,,true
-cut,剪下,剪切,剪切,cut,0.90,mainland-term,台灣編輯操作標準,tech,exact,,,,true
-copy,複製,拷贝,拷貝,copy,0.85,mainland-term,台灣檔案操作標準,tech,exact,,,,true
+pointer,指標,指针,指針,pointer,0.90,mainland-term,台灣介面元素標準,tech,context_sensitive,"記憶體,內存,位址,地址,C++,解參照,解引用",,"鐘錶,時鐘,儀表,十二點,空速",false
+clipboard,剪貼簿,剪贴板,剪貼板,clipboard,0.90,mainland-term,台灣系統功能標準,tech,context_sensitive,"Windows,Win+V",,"Apple,Mac,iPhone,iPad,通用剪貼板",false
+paste,貼上,粘贴,粘貼,paste,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"Ctrl+V,剪貼簿,編輯選單,文字編輯器",,"膠水,膠帶,黏著,木板,海報",false
+cut,剪下,剪切,剪切,cut,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"Ctrl+X,剪貼簿,剪貼板,文字編輯器,檔案總管",,"剪切強度,剪切應力,剪切力,金屬剪切",false
+copy,複製,拷贝,拷貝,copy,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"Windows,檔案總管,資源管理器,Ctrl+C",,"電影,Apple,Mac,iPhone,通用剪貼板,拷貝與貼上",false
 undo,復原,撤销,撤銷,undo,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"編輯,操作,按鈕,快捷鍵,Ctrl,Cmd,上一步",,,false
 find,尋找,查找,查找,find,0.90,mainland-term,台灣編輯操作標準,tech,exact,,,,true
 replace,取代,替换,替換,replace,0.90,mainland-term,台灣編輯操作標準,tech,context_sensitive,"查找,尋找,搜尋,Ctrl,Cmd,快捷鍵,編輯器,全部",,,false
 refresh,重新整理,刷新,刷新,refresh,0.90,mainland-term,台灣瀏覽器操作,tech,context_sensitive,"頁面,網頁,瀏覽器,畫面,F5,按鈕,快取",,"刷新紀錄,刷新個人",false
 reload,重新載入,重新加载,重新加載,reload,0.90,mainland-term,台灣瀏覽器操作,tech,exact,,,,true
-bookmark,書籤,收藏夹,收藏夾,bookmark,0.90,mainland-term,台灣瀏覽器功能,tech,exact,,,,true
+bookmark,書籤,收藏夹,收藏夾,bookmark,0.90,mainland-term,台灣瀏覽器功能,tech,context_sensitive,"Firefox,瀏覽器選單,Chrome 書籤,瀏覽器工具列",,"有三個書籤,收藏夾裡,我的最愛資料夾,書籤資料夾",false
 extension-browser,擴充套件,浏览器扩展,瀏覽器擴展,browser extension,0.90,mainland-term,台灣瀏覽器功能,tech,exact,,,,true
 incognito,無痕模式,隐身模式,隱身模式,incognito,0.90,mainland-term,台灣瀏覽器隱私,tech,exact,,,,true
 private-browsing,隱私瀏覽,隐私浏览,隱私瀏覽,private browsing,0.85,mainland-term,台灣瀏覽器隱私,tech,exact,,,,true
 pop-up,彈出視窗,弹窗,彈窗,pop-up,0.90,mainland-term,台灣網頁元件標準,tech,exact,,,,true
 modal,強制回應視窗,模态窗口,模態窗口,modal,0.85,mainland-term,台灣介面設計標準,tech,exact,,,,true
-wizard,精靈,向导,嚮導,wizard,0.90,mainland-term,台灣介面設計標準,tech,exact,,,,true
+wizard,精靈,向导,嚮導,wizard,0.90,mainland-term,台灣介面設計標準,tech,context_sensitive,"安裝程式,安裝程序,設定程式,疑難排解,安裝模式",,"登山,旅遊,旅行,景點",false
 template,範本,模板,模板,template,0.90,mainland-term,台灣文件標準術語,tech,context_sensitive,"程式,代碼,HTML,CSS,設計,網頁,郵件,專案",,"混凝土,工程,建築,營建",false
 preference,偏好設定,首选项,首選項,preference,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
 option,選項,选项,選項,option,0.85,mainland-term,台灣系統設定術語,tech,exact,,,,true
 setting,設定,设置,設置,setting,0.90,mainland-term,台灣系統設定術語,tech,context_sensitive,"選單,偏好,應用程式,App,點擊,打開,開啟,頁面,系統",,,false
-profile,設定檔,配置文件,配置文件,profile,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
+profile,設定檔,配置文件,配置文件,configuration file,0.90,mainland-term,台灣系統設定術語,tech,exact,,,,true
 shortcut,捷徑,快捷方式,快捷方式,shortcut,0.90,mainland-term,台灣系統功能術語,tech,exact,,,,true
-hotkey,快速鍵,热键,熱鍵,hotkey,0.90,mainland-term,台灣鍵盤操作術語,tech,exact,,,,true
+hotkey,快速鍵,热键,熱鍵,hotkey,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"快速鍵設定頁,文件指定用語,介面詞彙表",,"筆電,ASUS,熱鍵功能,出廠設定",false
 keyboard-shortcut,鍵盤快速鍵,键盘快捷键,鍵盤快捷鍵,keyboard shortcut,0.90,mainland-term,台灣鍵盤操作術語,tech,exact,,,,true
 context-menu,快顯功能表,右键菜单,右鍵菜單,context menu,0.90,mainland-term,台灣介面操作術語,tech,exact,,,,true
 right-click,按右鍵,右击,右擊,right-click,0.90,mainland-term,台灣滑鼠操作術語,tech,exact,,,,true
-double-click,按兩下,双击,雙擊,double-click,0.90,mainland-term,台灣滑鼠操作術語,tech,exact,,,,true
+double-click,按兩下,双击,雙擊,double-click,0.90,mainland-term,台灣滑鼠操作術語,tech,context_sensitive,"滑鼠,鼠標,鼠標左鍵,觸控板,檔案總管",,"球員,羽球,撞球,排球",false
 drag-drop,拖放,拖放,拖放,drag and drop,0.85,mainland-term,台灣介面操作術語,tech,exact,,,,true
 zoom-out,縮小,缩小,縮小,zoom out,0.85,mainland-term,台灣顯示操作術語,tech,exact,,,,true
 resize,調整大小,调整大小,調整大小,resize,0.85,mainland-term,台灣視窗操作術語,tech,exact,,,,true
@@ -54,47 +54,48 @@ screensaver,螢幕保護程式,屏保,屏保,screensaver,0.90,mainland-term,台�
 resolution-setting,解析度設定,分辨率设置,分辨率設置,resolution setting,0.90,mainland-term,台灣顯示設定術語,tech,exact,,,,true
 contrast,對比,对比度,對比度,contrast,0.85,mainland-term,台灣顯示設定術語,tech,exact,,,,true
 saturation,飽和度,饱和度,飽和度,saturation,0.85,mainland-term,台灣顯示設定術語,tech,exact,,,,true
-font-size,字型大小,字号,字號,font size,0.90,mainland-term,台灣文字顯示術語,tech,exact,,,,true
+font-size,字型大小,字号,字號,font size,0.90,mainland-term,台灣文字顯示術語,tech,context_sensitive,"字型,字體,字體設置,排版,pt,點數",,"國字號,字號令,公文,商號,文號",false
 bold,粗體,粗体,粗體,bold,0.85,mainland-term,台灣文字格式術語,tech,exact,,,,true
 italic,斜體,斜体,斜體,italic,0.85,mainland-term,台灣文字格式術語,tech,exact,,,,true
 underline,底線,下划线,下劃線,underline,0.90,mainland-term,台灣文字格式術語,tech,exact,,,,true
 strikethrough,刪除線,删除线,刪除線,strikethrough,0.85,mainland-term,台灣文字格式術語,tech,exact,,,,true
 alignment,對齊,对齐,對齊,alignment,0.85,mainland-term,台灣文字排版術語,tech,exact,,,,true
-justify,左右對齊,两端对齐,兩端對齊,justify,0.90,mainland-term,台灣文字排版術語,tech,exact,,,,true
+justify,左右對齊,两端对齐,兩端對齊,justify,0.90,mainland-term,台灣文字排版術語,tech,context_sensitive,"橫排,水平排版,段落工具列",,"垂直,直式,直排",false
 indent,縮排,缩进,縮進,indent,0.90,mainland-term,台灣文字排版術語,tech,exact,,,,true
-header-text,標題,标题,標題,header,0.85,mainland-term,台灣文件結構術語,tech,exact,,,,true
+header-text,標題,标题,標題,heading,0.85,mainland-term,台灣文件結構術語,tech,exact,,,,true
 page-number,頁碼,页码,頁碼,page number,0.85,mainland-term,台灣文件結構術語,tech,exact,,,,true
 table-of-contents,目錄,目录,目錄,table of contents,0.85,mainland-term,台灣文件結構術語,tech,exact,,,,true
 hyperlink,超連結,超链接,超鏈接,hyperlink,0.90,mainland-term,台灣網頁元件術語,tech,exact,,,,true
 confirm,確認,确认,確認,confirm,0.85,mainland-term,台灣系統訊息術語,tech,exact,,,,true
 save,儲存,保存,保存,save,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"檔案,資料,設定,修改,變更,按鈕,Ctrl,對話方塊,自動",,"食物,紀念,實力,體力,期限,保存期",false
 load,載入,加载,加載,load,0.90,mainland-term,台灣系統操作標準,tech,exact,,,,true
-export,匯出,导出,導出,export,0.90,mainland-term,台灣資料處理標準,tech,exact,,,,true
-import,匯入,导入,導入,import,0.90,mainland-term,台灣資料處理標準,tech,context_sensitive,"程式,模組,套件,資料,檔案,函式,CSV,JSON,匯入,Excel",,"精華,離子,皮膚,導入儀,美容,保養",false
+export,匯出,导出,導出,export,0.90,mainland-term,台灣資料處理標準,tech,context_sensitive,"CSV,JSON,Excel,PDF,檔案格式,文件格式,附檔名",,"公理,定理,公式,推導,方程式",false
+import,匯入,导入,導入,import,0.90,mainland-term,台灣資料處理標準,tech,context_sensitive,"CSV,JSON,Excel,Python 模組,JavaScript 模組,匯入精靈",,"離子,皮膚,美容,導入新系統,導入資料庫,導入軟體,導入軟件,產品導入",false
 print,列印,打印,打印,print,0.90,mainland-term,台灣週邊裝置標準,tech,exact,,,,true
 preview,預覽,预览,預覽,preview,0.85,mainland-term,台灣顯示功能術語,tech,exact,,,,true
-view,檢視,视图,視圖,view,0.85,mainland-term,台灣介面設計標準,tech,exact,,,,true
+view,檢視,视图,視圖,view,0.85,mainland-term,台灣介面設計標準,tech,context_sensitive,"介面選單,界面菜單,檢視模式,切換,清單模式,視窗配置",,"工程製圖,投影,剖面,立體圖,資料庫視圖",false
 edit,編輯,编辑,編輯,edit,0.85,mainland-term,台灣操作功能術語,tech,exact,,,,true
 delete,刪除,删除,刪除,delete,0.85,mainland-term,台灣操作功能術語,tech,exact,,,,true
 create,建立,创建,創建,create,0.85,mainland-term,台灣系統操作標準,tech,context_sensitive,"檔案,資料夾,帳號,專案,伺服器,資料庫,分支,容器,環境,實體",,"公司,品牌,企業,王朝",false
 open,開啟,打开,打開,open,0.85,mainland-term,台灣檔案操作標準,tech,context_sensitive,"檔案,程式,軟體,應用,瀏覽器,設定,連結,終端,視窗",,"門,書,窗,蓋,瓶",false
 close,關閉,关闭,關閉,close,0.85,mainland-term,台灣系統操作標準,tech,exact,,,,true
-file,檔案,文件,文件,file,0.90,mainland-term,台灣檔案系統標準,tech,context_sensitive,"系統,程式,軟體,下載,上傳,刪除,複製,路徑,資料夾,副檔名,.json,.txt,.md,config,README",,"公文,正式",false
+file,檔案,文件,文件,file,0.90,mainland-term,台灣檔案系統標準,tech,context_sensitive,"副檔名,.json,.txt,.md,.csv,檔案總管,文件管理器,檔案路徑,路徑列,下載系統",,"公文,正式文件,申請文件,報名文件,證明文件,審查文件",false
 folder,資料夾,文件夹,文件夾,folder,0.90,mainland-term,台灣檔案管理標準,tech,exact,,,,true
 directory,目錄,目录,目錄,directory,0.85,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 path,路徑,路径,路徑,path,0.85,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 extension,副檔名,扩展名,擴展名,extension,0.90,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 taskbar,工作列,任务栏,任務欄,taskbar,0.90,mainland-term,台灣桌面元件術語,tech,exact,,,,true
-dock,工具列,程序坞,程序塢,dock,0.90,mainland-term,台灣macOS介面元件,tech,exact,,,,true
+dock,Dock,程序坞,程序塢,dock,0.90,mainland-term,台灣macOS介面元件,tech,context_sensitive,"macOS,Mac,Apple,Finder",,"Windows,Linux",false
 launcher,啟動器,启动器,啟動器,launcher,0.85,mainland-term,台灣應用程式管理,tech,exact,,,,true
 widget,小工具,小部件,小部件,widget,0.90,mainland-term,台灣桌面元件術語,tech,exact,,,,true
 gadget,小工具,小工具,小工具,gadget,0.80,mainland-term,台灣桌面輔助工具,tech,exact,,,,true
-wallpaper,桌布,壁纸,壁紙,wallpaper,0.90,mainland-term,台灣桌面美化術語,tech,exact,,,,true
+wallpaper,桌布,壁纸,壁紙,wallpaper,0.90,mainland-term,台灣桌面美化術語,tech,context_sensitive,"桌面設定,桌面設置,鎖定畫面,鎖屏,Windows 個人化",,"發霉,裝潢,牆壁,牆面,室內裝修",false
 theme,主題,主题,主題,theme,0.85,mainland-term,台灣介面美化術語,tech,exact,,,,true
-layout,版面配置,布局,布局,layout,0.85,mainland-term,台灣介面設計術語,tech,context_sensitive,"CSS,網頁,介面,頁面,flexbox,grid,UI,排版,元件",,"戰略,全球,產業,市場",false
-grid,格線,网格,網格,grid,0.85,mainland-term,台灣介面設計術語,tech,exact,,,,true
+layout,版面配置,布局,布局,layout,0.85,mainland-term,台灣介面設計術語,tech,context_sensitive,"CSS,Flexbox,Grid,版面,版型,頁面排版",,"市場,策略,戰略,產業,企業布局,企業佈局,企業的布局,企業的佈局,人事",false
+grid,格線,网格,網格,grid,0.85,mainland-term,台灣介面設計術語,tech,context_sensitive,"顯示設定,顯示設置,試算表,對齊物件,參考線",,"曲面,三維網格,有限元素,地圖網格",false
 sidebar,側邊欄,侧边栏,側邊欄,sidebar,0.85,mainland-term,台灣介面元件術語,tech,exact,,,,true
 ribbon,功能區,功能区,功能區,ribbon,0.85,mainland-term,台灣Office介面術語,tech,exact,,,,true
 placeholder,預留位置,占位符,佔位符,placeholder,0.90,mainland-term,台灣介面設計術語,tech,exact,,,,true
 slider,滑桿,滑块,滑塊,slider,0.90,mainland-term,台灣介面元件術語,tech,exact,,,,true
-screenshot-ui,擷圖,截图,截圖,screenshot,0.90,mainland-term,台灣螢幕操作標準,tech,context_sensitive,"快捷鍵,PrintScreen,屏幕,截屏",,螢幕截圖,false
+screenshot-ui,擷圖,截图,截圖,screenshot,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件術語表,介面詞彙表,擷圖工具的正式名稱",,"Mac,iPhone,Android,拍攝截圖,快捷鍵截圖",false
+layout-normalized,版面配置,布局,佈局,layout,0.85,mainland-term,台灣介面設計術語,tech,context_sensitive,"CSS,Flexbox,Grid,版面,版型,頁面排版",,"市場,策略,戰略,產業,企業布局,企業佈局,企業的布局,企業的佈局,人事",false
