@@ -295,7 +295,7 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
   })
 
   it.each([
-    ['這個軟體的質量很好', '品質', true],
+    ['這個軟體的質量很好', '品質', false],
     ['在搜尋框輸入關鍵字以搜索資料', '搜尋', false],
     ['可連接第三方的智能燈具', '智慧', false],
     ['請呼叫函數並讀取結果', '函式', false],
@@ -476,7 +476,7 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
   })
 })
 
-// 只在有品質線索時修正「質量」，保留物理用法。
+// 只在有品質線索時提示「質量」，保留物理用法；語境敏感詞不自動修正（CONTRIBUTING.md）
 describe('質量 with quality cues means 品質 (core dictionary)', () => {
   let dictManager: DictionaryManager
   let rule: MainlandTermsRule
@@ -493,10 +493,10 @@ describe('質量 with quality cues means 品質 (core dictionary)', () => {
     '產品的質量很好',
     '提高代碼質量',
     '軟體質量測試結果'
-  ])('flags and fixes 質量 → 品質: %s', async text => {
+  ])('suggests 質量 → 品質 without autofix: %s', async text => {
     const issues = await rule.check(text)
     expect(issues.flatMap(issue => issue.suggestions ?? [])).toContain('品質')
-    expect(await rule.fix(text)).toBe(text.replace('質量', '品質'))
+    expect(await rule.fix(text)).toBe(text)
   })
 
   it.each([
