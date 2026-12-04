@@ -258,16 +258,92 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統管理介面",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "MMC",
+          "電腦管理",
+          "管理單元",
+          "開發者工具",
+          "開發人員工具"
+        ],
+        "exclude": [
+          "Windows 設定",
+          "Windows 開啟控制台",
+          "控制面板",
+          "Control Panel"
+        ]
+      }
     },
     "控制台_console": {
       "taiwan": "主控台",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統管理介面",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "MMC",
+          "電腦管理",
+          "管理單元",
+          "開發者工具",
+          "開發人員工具"
+        ],
+        "exclude": [
+          "Windows 設定",
+          "Windows 開啟控制台",
+          "控制面板",
+          "Control Panel"
+        ]
+      }
+    },
+    "控制檯": {
+      "taiwan": "主控台",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣系統管理介面",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "MMC",
+          "電腦管理",
+          "管理單元",
+          "開發者工具",
+          "開發人員工具"
+        ],
+        "exclude": [
+          "Windows 設定",
+          "Windows 開啟控制台",
+          "控制面板",
+          "Control Panel"
+        ]
+      }
+    },
+    "控制檯_console": {
+      "taiwan": "主控台",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣系統管理介面",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "MMC",
+          "電腦管理",
+          "管理單元",
+          "開發者工具",
+          "開發人員工具"
+        ],
+        "exclude": [
+          "Windows 設定",
+          "Windows 開啟控制台",
+          "控制面板",
+          "Control Panel"
+        ]
+      }
     },
     "命令行": {
       "taiwan": "命令列",
@@ -350,36 +426,96 @@
       "autofix_safe": true
     },
     "启动": {
-      "taiwan": "啟動",
+      "taiwan": "開機",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "台灣系統啟動術語",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "從硬碟",
+          "開機順序",
+          "bootloader"
+        ],
+        "exclude": [
+          "啟動服務",
+          "啟動應用程式",
+          "啟動計畫"
+        ]
+      }
     },
     "启动_boot": {
       "taiwan": "開機",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統啟動術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "從硬碟",
+          "開機順序",
+          "bootloader"
+        ],
+        "exclude": [
+          "啟動服務",
+          "啟動應用程式",
+          "啟動計畫"
+        ]
+      }
     },
     "啟動": {
-      "taiwan": "啟動",
+      "taiwan": "開機",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "台灣系統啟動術語",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "從硬碟",
+          "開機順序",
+          "bootloader"
+        ],
+        "exclude": [
+          "啟動服務",
+          "啟動應用程式",
+          "啟動計畫"
+        ]
+      }
     },
     "啟動_boot": {
       "taiwan": "開機",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統啟動術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "從硬碟",
+          "開機順序",
+          "bootloader"
+        ],
+        "exclude": [
+          "啟動服務",
+          "啟動應用程式",
+          "啟動計畫"
+        ]
+      }
     },
     "引导程序": {
       "taiwan": "開機載入器",
@@ -418,16 +554,44 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "應用程式",
+          "背景服務",
+          "活動",
+          "計畫"
+        ],
+        "exclude": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "開機順序"
+        ]
+      }
     },
     "啟動_startup": {
       "taiwan": "啟動",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統操作術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "應用程式",
+          "背景服務",
+          "活動",
+          "計畫"
+        ],
+        "exclude": [
+          "BIOS",
+          "UEFI",
+          "開機磁碟",
+          "開機順序"
+        ]
+      }
     },
     "关机": {
       "taiwan": "關機",
@@ -598,64 +762,176 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣電源管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電源選單",
+          "電源模式",
+          "ACPI",
+          "睡眠模式"
+        ],
+        "exclude": [
+          "人員",
+          "手機",
+          "待機時間",
+          "待機續航"
+        ]
+      }
     },
     "待机_standby": {
       "taiwan": "待命",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣電源管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電源選單",
+          "電源模式",
+          "ACPI",
+          "睡眠模式"
+        ],
+        "exclude": [
+          "人員",
+          "手機",
+          "待機時間",
+          "待機續航"
+        ]
+      }
     },
     "待機": {
       "taiwan": "待命",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣電源管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電源選單",
+          "電源模式",
+          "ACPI",
+          "睡眠模式"
+        ],
+        "exclude": [
+          "人員",
+          "手機",
+          "待機時間",
+          "待機續航"
+        ]
+      }
     },
     "待機_standby": {
       "taiwan": "待命",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣電源管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "電源選單",
+          "電源模式",
+          "ACPI",
+          "睡眠模式"
+        ],
+        "exclude": [
+          "人員",
+          "手機",
+          "待機時間",
+          "待機續航"
+        ]
+      }
     },
     "进程": {
       "taiwan": "處理程序",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統執行單位",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win32",
+          "PowerShell"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "變革"
+        ]
+      }
     },
     "进程_process_os": {
       "taiwan": "處理程序",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統執行單位",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win32",
+          "PowerShell"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "變革"
+        ]
+      }
     },
     "進程": {
       "taiwan": "處理程序",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統執行單位",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win32",
+          "PowerShell"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "變革"
+        ]
+      }
     },
     "進程_process_os": {
       "taiwan": "處理程序",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統執行單位",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win32",
+          "PowerShell"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "變革"
+        ]
+      }
     },
     "线程": {
       "taiwan": "執行緒",
@@ -1118,32 +1394,100 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣記憶體錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "虛擬記憶體",
+          "虛擬內存",
+          "頁表",
+          "換頁",
+          "缺頁",
+          "分頁檔"
+        ],
+        "exclude": [
+          "網頁",
+          "瀏覽器",
+          "網站",
+          "HTTP",
+          "瀏覽頁面"
+        ]
+      }
     },
     "页面错误_page_fault": {
       "taiwan": "分頁錯誤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣記憶體錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "虛擬記憶體",
+          "虛擬內存",
+          "頁表",
+          "換頁",
+          "缺頁",
+          "分頁檔"
+        ],
+        "exclude": [
+          "網頁",
+          "瀏覽器",
+          "網站",
+          "HTTP",
+          "瀏覽頁面"
+        ]
+      }
     },
     "頁面錯誤": {
       "taiwan": "分頁錯誤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣記憶體錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "虛擬記憶體",
+          "虛擬內存",
+          "頁表",
+          "換頁",
+          "缺頁",
+          "分頁檔"
+        ],
+        "exclude": [
+          "網頁",
+          "瀏覽器",
+          "網站",
+          "HTTP",
+          "瀏覽頁面"
+        ]
+      }
     },
     "頁面錯誤_page_fault": {
       "taiwan": "分頁錯誤",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣記憶體錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "虛擬記憶體",
+          "虛擬內存",
+          "頁表",
+          "換頁",
+          "缺頁",
+          "分頁檔"
+        ],
+        "exclude": [
+          "網頁",
+          "瀏覽器",
+          "網站",
+          "HTTP",
+          "瀏覽頁面"
+        ]
+      }
     },
     "中断": {
       "taiwan": "中斷",
@@ -1186,25 +1530,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1217,25 +1557,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1248,25 +1584,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1279,25 +1611,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1466,32 +1794,104 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣使用者權限",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "root",
+          "提權",
+          "系統權限",
+          "最高權限",
+          "UAC",
+          "系統帳戶"
+        ],
+        "exclude": [
+          "大樓",
+          "社區",
+          "裝置管理員",
+          "工作管理員",
+          "網站管理員",
+          "群組管理員"
+        ]
+      }
     },
     "管理员_administrator": {
       "taiwan": "系統管理員",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣使用者權限",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "root",
+          "提權",
+          "系統權限",
+          "最高權限",
+          "UAC",
+          "系統帳戶"
+        ],
+        "exclude": [
+          "大樓",
+          "社區",
+          "裝置管理員",
+          "工作管理員",
+          "網站管理員",
+          "群組管理員"
+        ]
+      }
     },
     "管理員": {
       "taiwan": "系統管理員",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣使用者權限",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "root",
+          "提權",
+          "系統權限",
+          "最高權限",
+          "UAC",
+          "系統帳戶"
+        ],
+        "exclude": [
+          "大樓",
+          "社區",
+          "裝置管理員",
+          "工作管理員",
+          "網站管理員",
+          "群組管理員"
+        ]
+      }
     },
     "管理員_administrator": {
       "taiwan": "系統管理員",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣使用者權限",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "root",
+          "提權",
+          "系統權限",
+          "最高權限",
+          "UAC",
+          "系統帳戶"
+        ],
+        "exclude": [
+          "大樓",
+          "社區",
+          "裝置管理員",
+          "工作管理員",
+          "網站管理員",
+          "群組管理員"
+        ]
+      }
     },
     "根用户": {
       "taiwan": "根使用者",
@@ -1886,36 +2286,80 @@
       "autofix_safe": true
     },
     "注册表": {
-      "taiwan": "登錄檔",
+      "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "regedit",
+          "HKEY_"
+        ],
+        "exclude": [
+          ".reg 檔案",
+          "匯出檔案"
+        ]
+      }
     },
     "注册表_registry": {
-      "taiwan": "登錄檔",
+      "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "regedit",
+          "HKEY_"
+        ],
+        "exclude": [
+          ".reg 檔案",
+          "匯出檔案"
+        ]
+      }
     },
     "註冊表": {
-      "taiwan": "登錄檔",
+      "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "regedit",
+          "HKEY_"
+        ],
+        "exclude": [
+          ".reg 檔案",
+          "匯出檔案"
+        ]
+      }
     },
     "註冊表_registry": {
-      "taiwan": "登錄檔",
+      "taiwan": "登錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣Windows系統術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "regedit",
+          "HKEY_"
+        ],
+        "exclude": [
+          ".reg 檔案",
+          "匯出檔案"
+        ]
+      }
     },
     "注册表项": {
       "taiwan": "登錄機碼",
@@ -2015,131 +2459,315 @@
     },
     "日志": {
       "taiwan": "記錄",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "旅行",
+          "讀書",
+          "日誌紀錄",
+          "事件日誌",
+          "系統日誌",
+          "錯誤日誌"
+        ]
+      }
     },
     "日志_log": {
       "taiwan": "記錄",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "旅行",
+          "讀書",
+          "日誌紀錄",
+          "事件日誌",
+          "系統日誌",
+          "錯誤日誌"
+        ]
+      }
     },
     "日誌": {
       "taiwan": "記錄",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "旅行",
+          "讀書",
+          "日誌紀錄",
+          "事件日誌",
+          "系統日誌",
+          "錯誤日誌"
+        ]
+      }
     },
     "日誌_log": {
       "taiwan": "記錄",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "旅行",
+          "讀書",
+          "日誌紀錄",
+          "事件日誌",
+          "系統日誌",
+          "錯誤日誌"
+        ]
+      }
     },
     "事件日志": {
       "taiwan": "事件記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "資安稽核",
+          "備份政策"
+        ]
+      }
     },
     "事件日志_event_log": {
       "taiwan": "事件記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "資安稽核",
+          "備份政策"
+        ]
+      }
     },
     "事件日誌": {
       "taiwan": "事件記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "資安稽核",
+          "備份政策"
+        ]
+      }
     },
     "事件日誌_event_log": {
       "taiwan": "事件記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "資安稽核",
+          "備份政策"
+        ]
+      }
     },
     "系统日志": {
       "taiwan": "系統記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "Linux",
+          "syslog",
+          "journalctl"
+        ]
+      }
     },
     "系统日志_system_log": {
       "taiwan": "系統記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "Linux",
+          "syslog",
+          "journalctl"
+        ]
+      }
     },
     "系統日誌": {
       "taiwan": "系統記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "Linux",
+          "syslog",
+          "journalctl"
+        ]
+      }
     },
     "系統日誌_system_log": {
       "taiwan": "系統記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "Linux",
+          "syslog",
+          "journalctl"
+        ]
+      }
     },
     "错误日志": {
       "taiwan": "錯誤記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "syslog",
+          "journalctl",
+          "維運手冊"
+        ]
+      }
     },
     "错误日志_error_log": {
       "taiwan": "錯誤記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "syslog",
+          "journalctl",
+          "維運手冊"
+        ]
+      }
     },
     "錯誤日誌": {
       "taiwan": "錯誤記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "syslog",
+          "journalctl",
+          "維運手冊"
+        ]
+      }
     },
     "錯誤日誌_error_log": {
       "taiwan": "錯誤記錄",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "事件檢視器",
+          "Event Viewer"
+        ],
+        "exclude": [
+          "syslog",
+          "journalctl",
+          "維運手冊"
+        ]
+      }
     },
     "崩溃": {
       "taiwan": "當機",
@@ -2294,36 +2922,92 @@
       }
     },
     "挂起": {
-      "taiwan": "停止回應",
+      "taiwan": "暫停",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "工作排程",
+          "執行緒",
+          "線程",
+          "程序",
+          "工作可"
+        ],
+        "exclude": [
+          "無回應",
+          "停止回應",
+          "當機"
+        ]
+      }
     },
     "挂起_hang": {
-      "taiwan": "停止回應",
+      "taiwan": "暫停",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "工作排程",
+          "執行緒",
+          "線程",
+          "程序",
+          "工作可"
+        ],
+        "exclude": [
+          "無回應",
+          "停止回應",
+          "當機"
+        ]
+      }
     },
     "掛起": {
-      "taiwan": "停止回應",
+      "taiwan": "暫停",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "工作排程",
+          "執行緒",
+          "線程",
+          "程序",
+          "工作可"
+        ],
+        "exclude": [
+          "無回應",
+          "停止回應",
+          "當機"
+        ]
+      }
     },
     "掛起_hang": {
-      "taiwan": "停止回應",
+      "taiwan": "暫停",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統錯誤類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "工作排程",
+          "執行緒",
+          "線程",
+          "程序",
+          "工作可"
+        ],
+        "exclude": [
+          "無回應",
+          "停止回應",
+          "當機"
+        ]
+      }
     },
     "冻结": {
       "taiwan": "凍結",
@@ -2826,48 +3510,128 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪贴板_clipboard_os": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪貼板": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "剪貼板_clipboard_os": {
       "taiwan": "剪貼簿",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統功能術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "Win+V"
+        ],
+        "exclude": [
+          "Apple",
+          "Mac",
+          "iPhone",
+          "iPad",
+          "通用剪貼板"
+        ]
+      }
     },
     "回收站": {
       "taiwan": "資源回收筒",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣檔案管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "桌面圖示"
+        ],
+        "exclude": [
+          "玻璃",
+          "寶特瓶",
+          "紙箱",
+          "資源回收站",
+          "垃圾分類"
+        ]
+      }
     },
     "回收站_recycle_bin": {
       "taiwan": "資源回收筒",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣檔案管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Windows",
+          "檔案總管",
+          "桌面圖示"
+        ],
+        "exclude": [
+          "玻璃",
+          "寶特瓶",
+          "紙箱",
+          "資源回收站",
+          "垃圾分類"
+        ]
+      }
     },
     "还原点": {
       "taiwan": "還原點",

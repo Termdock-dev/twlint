@@ -2,7 +2,7 @@
   "metadata": {
     "name": "software-development",
     "version": "1.5.2",
-    "entries": 162
+    "entries": 164
   },
   "lookup": {
     "算法": {
@@ -10,16 +10,66 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣學術標準用語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "算法_algorithm": {
       "taiwan": "演算法",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣學術標準用語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "应用程序": {
       "taiwan": "應用程式",
@@ -158,40 +208,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
           "登入",
+          "登錄",
+          "登陸",
           "密碼",
           "OAuth",
-          "token",
-          "JWT"
+          "JWT",
+          "身分驗證",
+          "身份驗證",
+          "多因素",
+          "雙因素"
         ],
         "exclude": [
+          "產品認證",
+          "認證機構",
           "能力認證",
-          "認證考試"
+          "認證考試",
+          "安全認證"
         ]
       }
     },
@@ -204,40 +237,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
           "登入",
+          "登錄",
+          "登陸",
           "密碼",
           "OAuth",
-          "token",
-          "JWT"
+          "JWT",
+          "身分驗證",
+          "身份驗證",
+          "多因素",
+          "雙因素"
         ],
         "exclude": [
+          "產品認證",
+          "認證機構",
           "能力認證",
-          "認證考試"
+          "認證考試",
+          "安全認證"
         ]
       }
     },
@@ -250,40 +266,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
           "登入",
+          "登錄",
+          "登陸",
           "密碼",
           "OAuth",
-          "token",
-          "JWT"
+          "JWT",
+          "身分驗證",
+          "身份驗證",
+          "多因素",
+          "雙因素"
         ],
         "exclude": [
+          "產品認證",
+          "認證機構",
           "能力認證",
-          "認證考試"
+          "認證考試",
+          "安全認證"
         ]
       }
     },
@@ -296,40 +295,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
           "登入",
+          "登錄",
+          "登陸",
           "密碼",
           "OAuth",
-          "token",
-          "JWT"
+          "JWT",
+          "身分驗證",
+          "身份驗證",
+          "多因素",
+          "雙因素"
         ],
         "exclude": [
+          "產品認證",
+          "認證機構",
           "能力認證",
-          "認證考試"
+          "認證考試",
+          "安全認證"
         ]
       }
     },
@@ -366,7 +348,7 @@
       "autofix_safe": true
     },
     "二进制": {
-      "taiwan": "二元",
+      "taiwan": "二進位",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣計算機科學標準",
@@ -374,7 +356,7 @@
       "autofix_safe": true
     },
     "二进制_binary": {
-      "taiwan": "二元",
+      "taiwan": "二進位",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣計算機科學標準",
@@ -382,7 +364,7 @@
       "autofix_safe": true
     },
     "二進制": {
-      "taiwan": "二元",
+      "taiwan": "二進位",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣計算機科學標準",
@@ -390,7 +372,7 @@
       "autofix_safe": true
     },
     "二進制_binary": {
-      "taiwan": "二元",
+      "taiwan": "二進位",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣計算機科學標準",
@@ -495,35 +477,103 @@
     },
     "调用": {
       "taiwan": "呼叫",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "调用_call": {
       "taiwan": "呼叫",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "調用": {
       "taiwan": "呼叫",
-      "confidence": 0.85,
+      "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "調用_call": {
       "taiwan": "呼叫",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "回调": {
       "taiwan": "回呼",
@@ -582,40 +632,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
           "原始碼",
-          "寫",
-          "撰寫",
+          "源碼",
           "編寫",
-          "提交"
+          "撰寫",
+          "提交",
+          "審查",
+          "JavaScript",
+          "TypeScript",
+          "Python"
         ],
         "exclude": [
           "國家代碼",
           "航空公司代碼",
-          "郵遞區號"
+          "郵遞區號",
+          "錯誤代碼",
+          "狀態代碼",
+          "商品代碼"
         ]
       }
     },
@@ -628,40 +661,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
           "原始碼",
-          "寫",
-          "撰寫",
+          "源碼",
           "編寫",
-          "提交"
+          "撰寫",
+          "提交",
+          "審查",
+          "JavaScript",
+          "TypeScript",
+          "Python"
         ],
         "exclude": [
           "國家代碼",
           "航空公司代碼",
-          "郵遞區號"
+          "郵遞區號",
+          "錯誤代碼",
+          "狀態代碼",
+          "商品代碼"
         ]
       }
     },
@@ -674,40 +690,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
           "原始碼",
-          "寫",
-          "撰寫",
+          "源碼",
           "編寫",
-          "提交"
+          "撰寫",
+          "提交",
+          "審查",
+          "JavaScript",
+          "TypeScript",
+          "Python"
         ],
         "exclude": [
           "國家代碼",
           "航空公司代碼",
-          "郵遞區號"
+          "郵遞區號",
+          "錯誤代碼",
+          "狀態代碼",
+          "商品代碼"
         ]
       }
     },
@@ -720,40 +719,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
           "原始碼",
-          "寫",
-          "撰寫",
+          "源碼",
           "編寫",
-          "提交"
+          "撰寫",
+          "提交",
+          "審查",
+          "JavaScript",
+          "TypeScript",
+          "Python"
         ],
         "exclude": [
           "國家代碼",
           "航空公司代碼",
-          "郵遞區號"
+          "郵遞區號",
+          "錯誤代碼",
+          "狀態代碼",
+          "商品代碼"
         ]
       }
     },
@@ -922,32 +904,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統設定標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "設定",
+          "參數",
+          "初始值",
+          "偏好設定",
+          "組態",
+          "配置文件"
+        ],
+        "exclude": [
+          "默認這項安排",
+          "默認了這項安排",
+          "默認事實",
+          "默認了事實"
+        ]
+      }
     },
     "默认_default": {
       "taiwan": "預設",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統設定標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "設定",
+          "參數",
+          "初始值",
+          "偏好設定",
+          "組態",
+          "配置文件"
+        ],
+        "exclude": [
+          "默認這項安排",
+          "默認了這項安排",
+          "默認事實",
+          "默認了事實"
+        ]
+      }
     },
     "默認": {
       "taiwan": "預設",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統設定標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "設定",
+          "參數",
+          "初始值",
+          "偏好設定",
+          "組態",
+          "配置文件"
+        ],
+        "exclude": [
+          "默認這項安排",
+          "默認了這項安排",
+          "默認事實",
+          "默認了事實"
+        ]
+      }
     },
     "默認_default": {
       "taiwan": "預設",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣系統設定標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "設定",
+          "參數",
+          "初始值",
+          "偏好設定",
+          "組態",
+          "配置文件"
+        ],
+        "exclude": [
+          "默認這項安排",
+          "默認了這項安排",
+          "默認事實",
+          "默認了事實"
+        ]
+      }
     },
     "定义": {
       "taiwan": "定義",
@@ -1022,25 +1068,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1053,25 +1095,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1084,25 +1122,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1115,25 +1149,21 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "錯誤",
-          "拋出",
           "try",
           "catch",
           "throw",
-          "例外",
-          "處理",
-          "系統",
-          "日誌"
+          "捕捉",
+          "拋出"
         ],
         "exclude": [
+          "異常流量",
+          "異常登入",
           "出血",
           "反應",
           "症狀",
           "細胞",
           "檢查",
-          "體溫",
-          "醫學"
+          "體溫"
         ]
       }
     },
@@ -1158,48 +1188,160 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "宣告",
+          "呼叫",
+          "參數列",
+          "傳入參數",
+          "JavaScript",
+          "Python",
+          "TypeScript"
+        ],
+        "exclude": [
+          "數學",
+          "極限",
+          "導數",
+          "雜湊函數",
+          "函數式程式設計",
+          "三角函數",
+          "連續函數"
+        ]
+      }
     },
     "函数_function": {
       "taiwan": "函式",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "宣告",
+          "呼叫",
+          "參數列",
+          "傳入參數",
+          "JavaScript",
+          "Python",
+          "TypeScript"
+        ],
+        "exclude": [
+          "數學",
+          "極限",
+          "導數",
+          "雜湊函數",
+          "函數式程式設計",
+          "三角函數",
+          "連續函數"
+        ]
+      }
     },
     "函數": {
       "taiwan": "函式",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "宣告",
+          "呼叫",
+          "參數列",
+          "傳入參數",
+          "JavaScript",
+          "Python",
+          "TypeScript"
+        ],
+        "exclude": [
+          "數學",
+          "極限",
+          "導數",
+          "雜湊函數",
+          "函數式程式設計",
+          "三角函數",
+          "連續函數"
+        ]
+      }
     },
     "函數_function": {
       "taiwan": "函式",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "宣告",
+          "呼叫",
+          "參數列",
+          "傳入參數",
+          "JavaScript",
+          "Python",
+          "TypeScript"
+        ],
+        "exclude": [
+          "數學",
+          "極限",
+          "導數",
+          "雜湊函數",
+          "函數式程式設計",
+          "三角函數",
+          "連續函數"
+        ]
+      }
     },
     "全局": {
       "taiwan": "全域",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "變數",
+          "變量",
+          "作用域",
+          "命名空間",
+          "常數",
+          "常量"
+        ],
+        "exclude": [
+          "掌握全局",
+          "大局",
+          "局勢",
+          "戰略"
+        ]
+      }
     },
     "全局_global": {
       "taiwan": "全域",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "變數",
+          "變量",
+          "作用域",
+          "命名空間",
+          "常數",
+          "常量"
+        ],
+        "exclude": [
+          "掌握全局",
+          "大局",
+          "局勢",
+          "戰略"
+        ]
+      }
     },
     "处理器": {
       "taiwan": "處理器",
@@ -1396,24 +1538,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -1426,24 +1566,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -1456,24 +1594,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -1486,24 +1622,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "模組",
-          "套件",
-          "資料",
-          "檔案",
-          "函式",
           "CSV",
           "JSON",
-          "匯入",
-          "Excel"
+          "Excel",
+          "Python 模組",
+          "JavaScript 模組",
+          "匯入精靈"
         ],
         "exclude": [
-          "精華",
           "離子",
           "皮膚",
-          "導入儀",
           "美容",
-          "保養"
+          "導入新系統",
+          "導入資料庫",
+          "導入軟體",
+          "導入軟件",
+          "產品導入"
         ]
       }
     },
@@ -1664,48 +1798,136 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "SDK",
+          "程式",
+          "回呼",
+          "公開方法"
+        ],
+        "exclude": [
+          "水管",
+          "管線",
+          "螺紋",
+          "管道",
+          "接頭",
+          "焊接"
+        ]
+      }
     },
     "接口_interface": {
       "taiwan": "介面",
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "SDK",
+          "程式",
+          "回呼",
+          "公開方法"
+        ],
+        "exclude": [
+          "水管",
+          "管線",
+          "螺紋",
+          "管道",
+          "接頭",
+          "焊接"
+        ]
+      }
     },
     "调用_invoke": {
       "taiwan": "呼叫",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "調用_invoke": {
       "taiwan": "呼叫",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "API",
+          "函式",
+          "方法",
+          "系統呼叫",
+          "堆疊",
+          "堆棧"
+        ],
+        "exclude": [
+          "人力",
+          "物資",
+          "車輛",
+          "資金",
+          "預算"
+        ]
+      }
     },
     "迭代": {
       "taiwan": "疊代",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "迭代法",
+          "牛頓迭代"
+        ]
+      }
     },
     "迭代_iterate": {
       "taiwan": "疊代",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "迭代法",
+          "牛頓迭代"
+        ]
+      }
     },
     "程序库": {
       "taiwan": "程式庫",
@@ -2012,16 +2234,50 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式錯誤處理",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "整數",
+          "緩衝區",
+          "緩存區",
+          "暫存器",
+          "數值",
+          "浮點數"
+        ],
+        "exclude": [
+          "水位",
+          "液體",
+          "容器",
+          "水槽",
+          "溢出杯口"
+        ]
+      }
     },
     "溢出_overflow": {
       "taiwan": "溢位",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式錯誤處理",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "整數",
+          "緩衝區",
+          "緩存區",
+          "暫存器",
+          "數值",
+          "浮點數"
+        ],
+        "exclude": [
+          "水位",
+          "液體",
+          "容器",
+          "水槽",
+          "溢出杯口"
+        ]
+      }
     },
     "参数": {
       "taiwan": "參數",
@@ -2060,32 +2316,104 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指针_pointer": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指針": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "指針_pointer": {
       "taiwan": "指標",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "記憶體",
+          "內存",
+          "位址",
+          "地址",
+          "C++",
+          "解參照",
+          "解引用"
+        ],
+        "exclude": [
+          "鐘錶",
+          "時鐘",
+          "儀表",
+          "十二點",
+          "空速"
+        ]
+      }
     },
     "多态": {
       "taiwan": "多型",
@@ -2124,32 +2452,112 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣作業系統標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "PID",
+          "執行緒",
+          "線程",
+          "排程",
+          "作業系統",
+          "程序佇列",
+          "核心"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "民主",
+          "Windows",
+          "處理程序"
+        ]
+      }
     },
     "进程_process": {
       "taiwan": "行程",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣作業系統標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "PID",
+          "執行緒",
+          "線程",
+          "排程",
+          "作業系統",
+          "程序佇列",
+          "核心"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "民主",
+          "Windows",
+          "處理程序"
+        ]
+      }
     },
     "進程": {
       "taiwan": "行程",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣作業系統標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "PID",
+          "執行緒",
+          "線程",
+          "排程",
+          "作業系統",
+          "程序佇列",
+          "核心"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "民主",
+          "Windows",
+          "處理程序"
+        ]
+      }
     },
     "進程_process": {
       "taiwan": "行程",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣作業系統標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "PID",
+          "執行緒",
+          "線程",
+          "排程",
+          "作業系統",
+          "程序佇列",
+          "核心"
+        ],
+        "exclude": [
+          "歷史",
+          "談判",
+          "維和",
+          "和平",
+          "民主",
+          "Windows",
+          "處理程序"
+        ]
+      }
     },
     "程序": {
       "taiwan": "程式",
@@ -2394,32 +2802,104 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式執行標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "JavaScript",
+          "Node.js",
+          ".NET",
+          "JVM",
+          "語言引擎",
+          "直譯器",
+          "虛擬機"
+        ],
+        "exclude": [
+          "列車",
+          "電梯",
+          "機械",
+          "引擎運行時",
+          "車輛"
+        ]
+      }
     },
     "运行时_runtime": {
       "taiwan": "執行時期",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式執行標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "JavaScript",
+          "Node.js",
+          ".NET",
+          "JVM",
+          "語言引擎",
+          "直譯器",
+          "虛擬機"
+        ],
+        "exclude": [
+          "列車",
+          "電梯",
+          "機械",
+          "引擎運行時",
+          "車輛"
+        ]
+      }
     },
     "運行時": {
       "taiwan": "執行時期",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式執行標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "JavaScript",
+          "Node.js",
+          ".NET",
+          "JVM",
+          "語言引擎",
+          "直譯器",
+          "虛擬機"
+        ],
+        "exclude": [
+          "列車",
+          "電梯",
+          "機械",
+          "引擎運行時",
+          "車輛"
+        ]
+      }
     },
     "運行時_runtime": {
       "taiwan": "執行時期",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣程式執行標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "JavaScript",
+          "Node.js",
+          ".NET",
+          "JVM",
+          "語言引擎",
+          "直譯器",
+          "虛擬機"
+        ],
+        "exclude": [
+          "列車",
+          "電梯",
+          "機械",
+          "引擎運行時",
+          "車輛"
+        ]
+      }
     },
     "字符串": {
       "taiwan": "字串",
@@ -2475,21 +2955,26 @@
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
+          "型別宣告",
           "函式",
-          "参数",
-          "參數",
-          "變數",
-          "字面量",
           "泛型",
-          "MIME",
           "enum",
           "列舉",
-          "回傳",
-          "返回",
-          "型別"
+          "強制轉型",
+          "型別檢查",
+          "類型推斷",
+          "類型系統"
+        ],
+        "exclude": [
+          "報表類型",
+          "內容類型",
+          "MIME",
+          "文件類型",
+          "檔案類型",
+          "商品類型"
         ]
       }
     },
@@ -2499,21 +2984,26 @@
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
+          "型別宣告",
           "函式",
-          "参数",
-          "參數",
-          "變數",
-          "字面量",
           "泛型",
-          "MIME",
           "enum",
           "列舉",
-          "回傳",
-          "返回",
-          "型別"
+          "強制轉型",
+          "型別檢查",
+          "類型推斷",
+          "類型系統"
+        ],
+        "exclude": [
+          "報表類型",
+          "內容類型",
+          "MIME",
+          "文件類型",
+          "檔案類型",
+          "商品類型"
         ]
       }
     },
@@ -2523,21 +3013,26 @@
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
+          "型別宣告",
           "函式",
-          "参数",
-          "參數",
-          "變數",
-          "字面量",
           "泛型",
-          "MIME",
           "enum",
           "列舉",
-          "回傳",
-          "返回",
-          "型別"
+          "強制轉型",
+          "型別檢查",
+          "類型推斷",
+          "類型系統"
+        ],
+        "exclude": [
+          "報表類型",
+          "內容類型",
+          "MIME",
+          "文件類型",
+          "檔案類型",
+          "商品類型"
         ]
       }
     },
@@ -2547,21 +3042,26 @@
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
+          "型別宣告",
           "函式",
-          "参数",
-          "參數",
-          "變數",
-          "字面量",
           "泛型",
-          "MIME",
           "enum",
           "列舉",
-          "回傳",
-          "返回",
-          "型別"
+          "強制轉型",
+          "型別檢查",
+          "類型推斷",
+          "類型系統"
+        ],
+        "exclude": [
+          "報表類型",
+          "內容類型",
+          "MIME",
+          "文件類型",
+          "檔案類型",
+          "商品類型"
         ]
       }
     },
@@ -2666,32 +3166,100 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Git",
+          "clone",
+          "git clone",
+          "原始碼",
+          "源代碼",
+          "版本控制"
+        ],
+        "exclude": [
+          "庫存",
+          "物流",
+          "出貨",
+          "入庫",
+          "理貨"
+        ]
+      }
     },
     "仓库_repository": {
       "taiwan": "版本庫",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Git",
+          "clone",
+          "git clone",
+          "原始碼",
+          "源代碼",
+          "版本控制"
+        ],
+        "exclude": [
+          "庫存",
+          "物流",
+          "出貨",
+          "入庫",
+          "理貨"
+        ]
+      }
     },
     "倉庫": {
       "taiwan": "版本庫",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Git",
+          "clone",
+          "git clone",
+          "原始碼",
+          "源代碼",
+          "版本控制"
+        ],
+        "exclude": [
+          "庫存",
+          "物流",
+          "出貨",
+          "入庫",
+          "理貨"
+        ]
+      }
     },
     "倉庫_repository": {
       "taiwan": "版本庫",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Git",
+          "clone",
+          "git clone",
+          "原始碼",
+          "源代碼",
+          "版本控制"
+        ],
+        "exclude": [
+          "庫存",
+          "物流",
+          "出貨",
+          "入庫",
+          "理貨"
+        ]
+      }
     },
     "合并": {
       "taiwan": "合併",
@@ -2790,36 +3358,92 @@
       "autofix_safe": true
     },
     "回滚": {
-      "taiwan": "回溯",
+      "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "SQL",
+          "資料庫交易",
+          "交易失敗",
+          "交易中止",
+          "ROLLBACK"
+        ],
+        "exclude": [
+          "版本發佈",
+          "版本發布",
+          "部署"
+        ]
+      }
     },
     "回滚_rollback": {
-      "taiwan": "回溯",
+      "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "SQL",
+          "資料庫交易",
+          "交易失敗",
+          "交易中止",
+          "ROLLBACK"
+        ],
+        "exclude": [
+          "版本發佈",
+          "版本發布",
+          "部署"
+        ]
+      }
     },
     "回滾": {
-      "taiwan": "回溯",
+      "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "SQL",
+          "資料庫交易",
+          "交易失敗",
+          "交易中止",
+          "ROLLBACK"
+        ],
+        "exclude": [
+          "版本發佈",
+          "版本發布",
+          "部署"
+        ]
+      }
     },
     "回滾_rollback": {
-      "taiwan": "回溯",
+      "taiwan": "復原",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "SQL",
+          "資料庫交易",
+          "交易失敗",
+          "交易中止",
+          "ROLLBACK"
+        ],
+        "exclude": [
+          "版本發佈",
+          "版本發布",
+          "部署"
+        ]
+      }
     },
     "单元测试": {
       "taiwan": "單元測試",
@@ -2889,33 +3513,73 @@
       "taiwan": "迴歸測試",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣測試標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "引用原文",
+          "測試名稱"
+        ]
+      }
     },
     "回归测试_regression_test": {
       "taiwan": "迴歸測試",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣測試標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "引用原文",
+          "測試名稱"
+        ]
+      }
     },
     "回歸測試": {
       "taiwan": "迴歸測試",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣測試標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "引用原文",
+          "測試名稱"
+        ]
+      }
     },
     "回歸測試_regression_test": {
       "taiwan": "迴歸測試",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣測試標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "引用原文",
+          "測試名稱"
+        ]
+      }
     },
     "模拟": {
       "taiwan": "模擬",
@@ -3817,17 +4481,39 @@
       "taiwan": "產生器",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣程式語言特性",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生成器函式",
+          "生成器函數",
+          "JavaScript 生成器"
+        ]
+      }
     },
     "生成器_generator": {
       "taiwan": "產生器",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣程式語言特性",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "生成器函式",
+          "生成器函數",
+          "JavaScript 生成器"
+        ]
+      }
     },
     "正则表达式": {
       "taiwan": "正規表示式",
@@ -4382,31 +5068,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -4419,31 +5092,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -4456,31 +5116,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -4493,31 +5140,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -4554,7 +5188,7 @@
       "autofix_safe": true
     },
     "断言": {
-      "taiwan": "宣告",
+      "taiwan": "斷言",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
@@ -4562,20 +5196,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "測試",
-          "assert",
           "單元測試",
-          "函式",
-          "函數",
-          "程式",
-          "程序",
-          "例外",
-          "異常"
+          "斷言失敗",
+          "assert",
+          "測試框架",
+          "回傳值",
+          "返回值"
+        ],
+        "exclude": [
+          "不能斷言",
+          "不敢斷言",
+          "斷言因果"
         ]
       }
     },
     "断言_assert": {
-      "taiwan": "宣告",
+      "taiwan": "斷言",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
@@ -4583,20 +5219,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "測試",
-          "assert",
           "單元測試",
-          "函式",
-          "函數",
-          "程式",
-          "程序",
-          "例外",
-          "異常"
+          "斷言失敗",
+          "assert",
+          "測試框架",
+          "回傳值",
+          "返回值"
+        ],
+        "exclude": [
+          "不能斷言",
+          "不敢斷言",
+          "斷言因果"
         ]
       }
     },
     "斷言": {
-      "taiwan": "宣告",
+      "taiwan": "斷言",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
@@ -4604,20 +5242,22 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "測試",
-          "assert",
           "單元測試",
-          "函式",
-          "函數",
-          "程式",
-          "程序",
-          "例外",
-          "異常"
+          "斷言失敗",
+          "assert",
+          "測試框架",
+          "回傳值",
+          "返回值"
+        ],
+        "exclude": [
+          "不能斷言",
+          "不敢斷言",
+          "斷言因果"
         ]
       }
     },
     "斷言_assert": {
-      "taiwan": "宣告",
+      "taiwan": "斷言",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
@@ -4625,15 +5265,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "測試",
-          "assert",
           "單元測試",
-          "函式",
-          "函數",
-          "程式",
-          "程序",
-          "例外",
-          "異常"
+          "斷言失敗",
+          "assert",
+          "測試框架",
+          "回傳值",
+          "返回值"
+        ],
+        "exclude": [
+          "不能斷言",
+          "不敢斷言",
+          "斷言因果"
         ]
       }
     },
@@ -4826,32 +5468,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣除錯工具標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "除錯器",
+          "調試器",
+          "偵錯器",
+          "debugger",
+          "中止執行",
+          "程式碼"
+        ],
+        "exclude": [
+          "數學斷點",
+          "函數圖形",
+          "轉折",
+          "不連續"
+        ]
+      }
     },
     "断点_breakpoint": {
       "taiwan": "中斷點",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣除錯工具標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "除錯器",
+          "調試器",
+          "偵錯器",
+          "debugger",
+          "中止執行",
+          "程式碼"
+        ],
+        "exclude": [
+          "數學斷點",
+          "函數圖形",
+          "轉折",
+          "不連續"
+        ]
+      }
     },
     "斷點": {
       "taiwan": "中斷點",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣除錯工具標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "除錯器",
+          "調試器",
+          "偵錯器",
+          "debugger",
+          "中止執行",
+          "程式碼"
+        ],
+        "exclude": [
+          "數學斷點",
+          "函數圖形",
+          "轉折",
+          "不連續"
+        ]
+      }
     },
     "斷點_breakpoint": {
       "taiwan": "中斷點",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣除錯工具標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "除錯器",
+          "調試器",
+          "偵錯器",
+          "debugger",
+          "中止執行",
+          "程式碼"
+        ],
+        "exclude": [
+          "數學斷點",
+          "函數圖形",
+          "轉折",
+          "不連續"
+        ]
+      }
     },
     "内置": {
       "taiwan": "內建",
@@ -5074,16 +5780,100 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "C#",
+          "Action<T>",
+          "Func<T>",
+          "MulticastDelegate",
+          ".NET"
+        ],
+        "exclude": [
+          "委託書",
+          "委托書",
+          "委託代辦",
+          "委託人",
+          "委託同事",
+          "委托同事"
+        ]
+      }
     },
     "委托_delegate": {
       "taiwan": "委派",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "C#",
+          "Action<T>",
+          "Func<T>",
+          "MulticastDelegate",
+          ".NET"
+        ],
+        "exclude": [
+          "委託書",
+          "委托書",
+          "委託代辦",
+          "委託人",
+          "委託同事",
+          "委托同事"
+        ]
+      }
+    },
+    "委託": {
+      "taiwan": "委派",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣程式設計標準",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "C#",
+          "Action<T>",
+          "Func<T>",
+          "MulticastDelegate",
+          ".NET"
+        ],
+        "exclude": [
+          "委託書",
+          "委托書",
+          "委託代辦",
+          "委託人",
+          "委託同事",
+          "委托同事"
+        ]
+      }
+    },
+    "委託_delegate": {
+      "taiwan": "委派",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣程式設計標準",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "C#",
+          "Action<T>",
+          "Func<T>",
+          "MulticastDelegate",
+          ".NET"
+        ],
+        "exclude": [
+          "委託書",
+          "委托書",
+          "委託代辦",
+          "委託人",
+          "委託同事",
+          "委托同事"
+        ]
+      }
     },
     "依赖": {
       "taiwan": "相依性",
@@ -5202,7 +5992,7 @@
       "autofix_safe": true
     },
     "析构函数": {
-      "taiwan": "解構式",
+      "taiwan": "解構函式",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
@@ -5210,7 +6000,7 @@
       "autofix_safe": true
     },
     "析构函数_destructor": {
-      "taiwan": "解構式",
+      "taiwan": "解構函式",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
@@ -5218,7 +6008,7 @@
       "autofix_safe": true
     },
     "析構函數": {
-      "taiwan": "解構式",
+      "taiwan": "解構函式",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
@@ -5226,7 +6016,7 @@
       "autofix_safe": true
     },
     "析構函數_destructor": {
-      "taiwan": "解構式",
+      "taiwan": "解構函式",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
@@ -5734,32 +6524,88 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "運算子",
+          "操作符",
+          "指令格式",
+          "二元運算"
+        ],
+        "exclude": [
+          "耗時",
+          "操作數統計",
+          "動作次數",
+          "操作次數"
+        ]
+      }
     },
     "操作数_operand": {
       "taiwan": "運算元",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "運算子",
+          "操作符",
+          "指令格式",
+          "二元運算"
+        ],
+        "exclude": [
+          "耗時",
+          "操作數統計",
+          "動作次數",
+          "操作次數"
+        ]
+      }
     },
     "操作數": {
       "taiwan": "運算元",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "運算子",
+          "操作符",
+          "指令格式",
+          "二元運算"
+        ],
+        "exclude": [
+          "耗時",
+          "操作數統計",
+          "動作次數",
+          "操作次數"
+        ]
+      }
     },
     "操作數_operand": {
       "taiwan": "運算元",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣程式語言標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "運算子",
+          "操作符",
+          "指令格式",
+          "二元運算"
+        ],
+        "exclude": [
+          "耗時",
+          "操作數統計",
+          "動作次數",
+          "操作次數"
+        ]
+      }
     },
     "运算符": {
       "taiwan": "運算子",
@@ -5798,32 +6644,116 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "方法",
+          "函式",
+          "C++",
+          "Java",
+          "參數列表",
+          "運算子",
+          "操作符"
+        ],
+        "exclude": [
+          "重載車輛",
+          "重載列車",
+          "重載運輸",
+          "重載測試",
+          "車輛",
+          "物資",
+          "重新載入",
+          "伺服器"
+        ]
+      }
     },
     "重载_overload": {
       "taiwan": "多載",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "方法",
+          "函式",
+          "C++",
+          "Java",
+          "參數列表",
+          "運算子",
+          "操作符"
+        ],
+        "exclude": [
+          "重載車輛",
+          "重載列車",
+          "重載運輸",
+          "重載測試",
+          "車輛",
+          "物資",
+          "重新載入",
+          "伺服器"
+        ]
+      }
     },
     "重載": {
       "taiwan": "多載",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "方法",
+          "函式",
+          "C++",
+          "Java",
+          "參數列表",
+          "運算子",
+          "操作符"
+        ],
+        "exclude": [
+          "重載車輛",
+          "重載列車",
+          "重載運輸",
+          "重載測試",
+          "車輛",
+          "物資",
+          "重新載入",
+          "伺服器"
+        ]
+      }
     },
     "重載_overload": {
       "taiwan": "多載",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "方法",
+          "函式",
+          "C++",
+          "Java",
+          "參數列表",
+          "運算子",
+          "操作符"
+        ],
+        "exclude": [
+          "重載車輛",
+          "重載列車",
+          "重載運輸",
+          "重載測試",
+          "車輛",
+          "物資",
+          "重新載入",
+          "伺服器"
+        ]
+      }
     },
     "覆盖": {
       "taiwan": "覆寫",
@@ -6174,32 +7104,96 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "繼承",
+          "覆寫",
+          "基底類別",
+          "父類別",
+          "父類",
+          "建構函式"
+        ],
+        "exclude": [
+          "生物分類",
+          "動物分類",
+          "植物分類",
+          "統計分類"
+        ]
+      }
     },
     "子类_subclass": {
       "taiwan": "子類別",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "繼承",
+          "覆寫",
+          "基底類別",
+          "父類別",
+          "父類",
+          "建構函式"
+        ],
+        "exclude": [
+          "生物分類",
+          "動物分類",
+          "植物分類",
+          "統計分類"
+        ]
+      }
     },
     "子類": {
       "taiwan": "子類別",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "繼承",
+          "覆寫",
+          "基底類別",
+          "父類別",
+          "父類",
+          "建構函式"
+        ],
+        "exclude": [
+          "生物分類",
+          "動物分類",
+          "植物分類",
+          "統計分類"
+        ]
+      }
     },
     "子類_subclass": {
       "taiwan": "子類別",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣物件導向標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "after": [
+          "繼承",
+          "覆寫",
+          "基底類別",
+          "父類別",
+          "父類",
+          "建構函式"
+        ],
+        "exclude": [
+          "生物分類",
+          "動物分類",
+          "植物分類",
+          "統計分類"
+        ]
+      }
     },
     "子例程": {
       "taiwan": "副程式",
@@ -6250,20 +7244,54 @@
       "autofix_safe": true
     },
     "令牌": {
-      "taiwan": "代號",
+      "taiwan": "權杖",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資安標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "OAuth",
+          "JWT",
+          "登入",
+          "驗證",
+          "存取",
+          "授權"
+        ],
+        "exclude": [
+          "古代",
+          "衙役",
+          "將軍",
+          "皇帝",
+          "門派"
+        ]
+      }
     },
     "令牌_token_auth": {
-      "taiwan": "代號",
+      "taiwan": "權杖",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣資安標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "OAuth",
+          "JWT",
+          "登入",
+          "驗證",
+          "存取",
+          "授權"
+        ],
+        "exclude": [
+          "古代",
+          "衙役",
+          "將軍",
+          "皇帝",
+          "門派"
+        ]
+      }
     },
     "通配符": {
       "taiwan": "萬用字元",
@@ -6417,7 +7445,7 @@
         ]
       }
     },
-    "命令_command_line": {
+    "命令_command": {
       "taiwan": "指令",
       "confidence": 0.85,
       "category": "mainland-term",
@@ -6970,6 +7998,54 @@
           "文本分析"
         ]
       }
+    },
+    "二进制_binary_normalized": {
+      "taiwan": "二進位",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣計算機科學標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "二進製": {
+      "taiwan": "二進位",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣計算機科學標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "二進製_binary_normalized": {
+      "taiwan": "二進位",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣計算機科學標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "汇编语言_assembly_language_normalized": {
+      "taiwan": "組合語言",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣程式語言標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "彙編語言": {
+      "taiwan": "組合語言",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣程式語言標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "彙編語言_assembly_language_normalized": {
+      "taiwan": "組合語言",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣程式語言標準",
+      "match_type": "exact",
+      "autofix_safe": true
     }
   }
 }

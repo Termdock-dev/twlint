@@ -2,7 +2,7 @@
   "metadata": {
     "name": "network-cloud",
     "version": "1.5.2",
-    "entries": 109
+    "entries": 110
   },
   "lookup": {
     "网络": {
@@ -326,36 +326,104 @@
       "autofix_safe": true
     },
     "可扩展性": {
-      "taiwan": "擴充性",
+      "taiwan": "可擴縮性",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "叢集",
+          "集群",
+          "負載",
+          "水平擴展",
+          "節點",
+          "流量",
+          "吞吐量"
+        ],
+        "exclude": [
+          "外掛",
+          "功能擴充",
+          "擴充功能",
+          "插入模組"
+        ]
+      }
     },
     "可扩展性_scalability": {
-      "taiwan": "擴充性",
+      "taiwan": "可擴縮性",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "叢集",
+          "集群",
+          "負載",
+          "水平擴展",
+          "節點",
+          "流量",
+          "吞吐量"
+        ],
+        "exclude": [
+          "外掛",
+          "功能擴充",
+          "擴充功能",
+          "插入模組"
+        ]
+      }
     },
     "可擴展性": {
-      "taiwan": "擴充性",
+      "taiwan": "可擴縮性",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "叢集",
+          "集群",
+          "負載",
+          "水平擴展",
+          "節點",
+          "流量",
+          "吞吐量"
+        ],
+        "exclude": [
+          "外掛",
+          "功能擴充",
+          "擴充功能",
+          "插入模組"
+        ]
+      }
     },
     "可擴展性_scalability": {
-      "taiwan": "擴充性",
+      "taiwan": "可擴縮性",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣系統設計標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "叢集",
+          "集群",
+          "負載",
+          "水平擴展",
+          "節點",
+          "流量",
+          "吞吐量"
+        ],
+        "exclude": [
+          "外掛",
+          "功能擴充",
+          "擴充功能",
+          "插入模組"
+        ]
+      }
     },
     "高可用性": {
       "taiwan": "高可用性",
@@ -686,38 +754,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
-          "資料庫",
-          "節點",
-          "主從",
-          "備援"
+          "主從節點",
+          "複本集",
+          "主從式資料庫",
+          "複寫延遲",
+          "replica set"
         ],
         "exclude": [
-          "複製品"
+          "複製檔案",
+          "剪貼簿",
+          "備份檔案",
+          "複製文字"
         ]
       }
     },
@@ -730,38 +777,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
-          "資料庫",
-          "節點",
-          "主從",
-          "備援"
+          "主從節點",
+          "複本集",
+          "主從式資料庫",
+          "複寫延遲",
+          "replica set"
         ],
         "exclude": [
-          "複製品"
+          "複製檔案",
+          "剪貼簿",
+          "備份檔案",
+          "複製文字"
         ]
       }
     },
@@ -774,38 +800,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
-          "資料庫",
-          "節點",
-          "主從",
-          "備援"
+          "主從節點",
+          "複本集",
+          "主從式資料庫",
+          "複寫延遲",
+          "replica set"
         ],
         "exclude": [
-          "複製品"
+          "複製檔案",
+          "剪貼簿",
+          "備份檔案",
+          "複製文字"
         ]
       }
     },
@@ -818,38 +823,17 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼",
-          "資料庫",
-          "節點",
-          "主從",
-          "備援"
+          "主從節點",
+          "複本集",
+          "主從式資料庫",
+          "複寫延遲",
+          "replica set"
         ],
         "exclude": [
-          "複製品"
+          "複製檔案",
+          "剪貼簿",
+          "備份檔案",
+          "複製文字"
         ]
       }
     },
@@ -1078,42 +1062,94 @@
       "autofix_safe": true
     },
     "网络钩子": {
-      "taiwan": "網路鉤子",
+      "taiwan": "Webhook",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣事件通知標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HTTP",
+          "Web API",
+          "GitHub",
+          "回呼網址",
+          "回調網址"
+        ],
+        "exclude": [
+          "釣魚",
+          "捕魚"
+        ]
+      }
     },
     "网络钩子_webhook": {
-      "taiwan": "網路鉤子",
+      "taiwan": "Webhook",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣事件通知標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HTTP",
+          "Web API",
+          "GitHub",
+          "回呼網址",
+          "回調網址"
+        ],
+        "exclude": [
+          "釣魚",
+          "捕魚"
+        ]
+      }
     },
     "網絡鉤子": {
-      "taiwan": "網路鉤子",
+      "taiwan": "Webhook",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣事件通知標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HTTP",
+          "Web API",
+          "GitHub",
+          "回呼網址",
+          "回調網址"
+        ],
+        "exclude": [
+          "釣魚",
+          "捕魚"
+        ]
+      }
     },
     "網絡鉤子_webhook": {
-      "taiwan": "網路鉤子",
+      "taiwan": "Webhook",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣事件通知標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "HTTP",
+          "Web API",
+          "GitHub",
+          "回呼網址",
+          "回調網址"
+        ],
+        "exclude": [
+          "釣魚",
+          "捕魚"
+        ]
+      }
     },
     "网络套接字": {
       "taiwan": "網路通訊端",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣即時通訊標準",
+      "reason": "一般網路通訊端，不限 WebSocket",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -1121,7 +1157,7 @@
       "taiwan": "網路通訊端",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣即時通訊標準",
+      "reason": "一般網路通訊端，不限 WebSocket",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -1129,7 +1165,7 @@
       "taiwan": "網路通訊端",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣即時通訊標準",
+      "reason": "一般網路通訊端，不限 WebSocket",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -1137,7 +1173,7 @@
       "taiwan": "網路通訊端",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣即時通訊標準",
+      "reason": "一般網路通訊端，不限 WebSocket",
       "match_type": "exact",
       "autofix_safe": true
     },
@@ -1510,36 +1546,84 @@
       "autofix_safe": true
     },
     "密钥": {
-      "taiwan": "密鑰",
+      "taiwan": "Secret",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣機密管理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Kubernetes",
+          "kubectl",
+          "K8s"
+        ],
+        "exclude": [
+          "加密密鑰",
+          "對稱密鑰",
+          "非對稱密鑰"
+        ]
+      }
     },
     "密钥_secret": {
-      "taiwan": "密鑰",
+      "taiwan": "Secret",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣機密管理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Kubernetes",
+          "kubectl",
+          "K8s"
+        ],
+        "exclude": [
+          "加密密鑰",
+          "對稱密鑰",
+          "非對稱密鑰"
+        ]
+      }
     },
     "密鑰": {
-      "taiwan": "密鑰",
+      "taiwan": "Secret",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣機密管理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Kubernetes",
+          "kubectl",
+          "K8s"
+        ],
+        "exclude": [
+          "加密密鑰",
+          "對稱密鑰",
+          "非對稱密鑰"
+        ]
+      }
     },
     "密鑰_secret": {
-      "taiwan": "密鑰",
+      "taiwan": "Secret",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣機密管理標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "Kubernetes",
+          "kubectl",
+          "K8s"
+        ],
+        "exclude": [
+          "加密密鑰",
+          "對稱密鑰",
+          "非對稱密鑰"
+        ]
+      }
     },
     "配置映射": {
       "taiwan": "設定對映",
@@ -1753,33 +1837,73 @@
       "taiwan": "日誌紀錄",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式表單",
+          "引文"
+        ]
+      }
     },
     "日志记录_logging": {
       "taiwan": "日誌紀錄",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式表單",
+          "引文"
+        ]
+      }
     },
     "日誌記錄": {
       "taiwan": "日誌紀錄",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式表單",
+          "引文"
+        ]
+      }
     },
     "日誌記錄_logging": {
       "taiwan": "日誌紀錄",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣系統監控標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式表單",
+          "引文"
+        ]
+      }
     },
     "追踪": {
       "taiwan": "追蹤",
@@ -2194,21 +2318,18 @@
           "HTTPS",
           "TCP",
           "UDP",
-          "IP",
-          "file://",
-          "javascript:",
-          "URL",
-          "URI",
-          "MCP",
-          "DevTools",
-          "Chrome",
           "通訊",
-          "網路",
-          "傳輸",
-          "主機",
-          "設定"
+          "通信",
+          "傳輸層",
+          "網路封包"
         ],
         "exclude": [
+          "授權",
+          "使用者協議",
+          "用戶協議",
+          "隱私",
+          "簽署",
+          "服務條款",
           "條款"
         ]
       }
@@ -2226,21 +2347,18 @@
           "HTTPS",
           "TCP",
           "UDP",
-          "IP",
-          "file://",
-          "javascript:",
-          "URL",
-          "URI",
-          "MCP",
-          "DevTools",
-          "Chrome",
           "通訊",
-          "網路",
-          "傳輸",
-          "主機",
-          "設定"
+          "通信",
+          "傳輸層",
+          "網路封包"
         ],
         "exclude": [
+          "授權",
+          "使用者協議",
+          "用戶協議",
+          "隱私",
+          "簽署",
+          "服務條款",
           "條款"
         ]
       }
@@ -2258,21 +2376,18 @@
           "HTTPS",
           "TCP",
           "UDP",
-          "IP",
-          "file://",
-          "javascript:",
-          "URL",
-          "URI",
-          "MCP",
-          "DevTools",
-          "Chrome",
           "通訊",
-          "網路",
-          "傳輸",
-          "主機",
-          "設定"
+          "通信",
+          "傳輸層",
+          "網路封包"
         ],
         "exclude": [
+          "授權",
+          "使用者協議",
+          "用戶協議",
+          "隱私",
+          "簽署",
+          "服務條款",
           "條款"
         ]
       }
@@ -2290,21 +2405,18 @@
           "HTTPS",
           "TCP",
           "UDP",
-          "IP",
-          "file://",
-          "javascript:",
-          "URL",
-          "URI",
-          "MCP",
-          "DevTools",
-          "Chrome",
           "通訊",
-          "網路",
-          "傳輸",
-          "主機",
-          "設定"
+          "通信",
+          "傳輸層",
+          "網路封包"
         ],
         "exclude": [
+          "授權",
+          "使用者協議",
+          "用戶協議",
+          "隱私",
+          "簽署",
+          "服務條款",
           "條款"
         ]
       }
@@ -2457,33 +2569,73 @@
       "taiwan": "封包遺失",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路問題類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "丟包率",
+          "報告原文"
+        ]
+      }
     },
     "丢包_packet_loss": {
       "taiwan": "封包遺失",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路問題類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "丟包率",
+          "報告原文"
+        ]
+      }
     },
     "丟包": {
       "taiwan": "封包遺失",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路問題類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "丟包率",
+          "報告原文"
+        ]
+      }
     },
     "丟包_packet_loss": {
       "taiwan": "封包遺失",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣網路問題類型",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "丟包率",
+          "報告原文"
+        ]
+      }
     },
     "Ping": {
       "taiwan": "Ping",
@@ -3418,32 +3570,108 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路連線標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "登入",
+          "登錄",
+          "登陸",
+          "Cookie",
+          "連線",
+          "連接",
+          "session ID",
+          "驗證工作階段"
+        ],
+        "exclude": [
+          "日語",
+          "英語",
+          "會話課",
+          "會話練習",
+          "交談"
+        ]
+      }
     },
     "会话_session": {
       "taiwan": "工作階段",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路連線標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "登入",
+          "登錄",
+          "登陸",
+          "Cookie",
+          "連線",
+          "連接",
+          "session ID",
+          "驗證工作階段"
+        ],
+        "exclude": [
+          "日語",
+          "英語",
+          "會話課",
+          "會話練習",
+          "交談"
+        ]
+      }
     },
     "會話": {
       "taiwan": "工作階段",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路連線標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "登入",
+          "登錄",
+          "登陸",
+          "Cookie",
+          "連線",
+          "連接",
+          "session ID",
+          "驗證工作階段"
+        ],
+        "exclude": [
+          "日語",
+          "英語",
+          "會話課",
+          "會話練習",
+          "交談"
+        ]
+      }
     },
     "會話_session": {
       "taiwan": "工作階段",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路連線標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "登入",
+          "登錄",
+          "登陸",
+          "Cookie",
+          "連線",
+          "連接",
+          "session ID",
+          "驗證工作階段"
+        ],
+        "exclude": [
+          "日語",
+          "英語",
+          "會話課",
+          "會話練習",
+          "交談"
+        ]
+      }
     },
     "云计算": {
       "taiwan": "雲端運算",
@@ -3506,6 +3734,30 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣網路技術標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "分布式_distributed_normalized": {
+      "taiwan": "分散式",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣系統架構標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "分佈式": {
+      "taiwan": "分散式",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣系統架構標準",
+      "match_type": "exact",
+      "autofix_safe": true
+    },
+    "分佈式_distributed_normalized": {
+      "taiwan": "分散式",
+      "confidence": 0.9,
+      "category": "mainland-term",
+      "reason": "台灣系統架構標準",
       "match_type": "exact",
       "autofix_safe": true
     }

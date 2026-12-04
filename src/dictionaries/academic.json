@@ -10,16 +10,66 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣學術標準用語",
-      "match_type": "exact",
-      "autofix_safe": false
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "算法_algo_analysis": {
       "taiwan": "演算法",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣學術標準用語",
-      "match_type": "exact",
-      "autofix_safe": false
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "排序",
+          "搜尋",
+          "搜索",
+          "時間複雜度",
+          "空間複雜度",
+          "模型訓練",
+          "推薦",
+          "雜湊",
+          "哈希",
+          "軟體",
+          "軟件",
+          "程式",
+          "程序"
+        ],
+        "exclude": [
+          "計價",
+          "折扣",
+          "薪資",
+          "算術",
+          "這道題",
+          "這題"
+        ]
+      }
     },
     "数据结构": {
       "taiwan": "資料結構",

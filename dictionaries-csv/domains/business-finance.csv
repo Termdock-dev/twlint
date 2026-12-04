@@ -1,11 +1,11 @@
 id,taiwan,china_simplified,china_traditional,english,confidence,category,reason,domain,match_type,context_before,context_after,context_exclude,autofix_safe
 project-manager,專案經理,项目经理,項目經理,project manager,0.90,mainland-term,台灣職位名稱標準,business,exact,,,,true
 project-management,專案管理,项目管理,項目管理,project management,0.90,mainland-term,台灣商業管理術語,business,exact,,,,true
-project,專案,项目,項目,project,0.95,mainland-term,台灣商業術語標準,business,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼",,,false
-deliverable,交付項目,可交付成果,可交付成果,deliverable,0.85,mainland-term,台灣專案管理術語,business,exact,,,,true
+project,專案,项目,項目,project,0.95,mainland-term,台灣商業術語標準,business,context_sensitive,"立項,項目經理,項目團隊,專案管理,個別專案",,"測試項目,檢查項目,檢驗項目,清單項目,費用項目",false
+deliverable,交付成果,可交付成果,可交付成果,deliverable,0.85,mainland-term,台灣專案管理術語,business,exact,,,,true
 stakeholder,利害關係人,利益相关者,利益相關者,stakeholder,0.90,mainland-term,台灣商業管理術語,business,exact,,,,true
 budget,預算,预算,預算,budget,0.85,mainland-term,台灣財務管理術語,business,exact,,,,true
-revenue,營收,收入,收入,revenue,0.85,mainland-term,台灣財務術語標準,business,context_sensitive,"財報,營業,季度,年度,EPS,毛利",,,false
+revenue,營收,收入,收入,revenue,0.85,mainland-term,台灣財務術語標準,business,context_sensitive,"營業,主營業務,銷售商品,服務銷售",,"租金收入,家庭收入,所得,利息收入,業外收入,其他收入",false
 profit,利潤,利润,利潤,profit,0.85,mainland-term,台灣財務術語標準,business,exact,,,,true
 loss,虧損,亏损,虧損,loss,0.90,mainland-term,台灣財務術語標準,business,exact,,,,true
 investment,投資,投资,投資,investment,0.85,mainland-term,台灣金融術語標準,business,exact,,,,true
@@ -13,31 +13,31 @@ return,報酬,回报,回報,return,0.85,mainland-term,台灣投資術語標準,b
 dividend,股利,股息,股息,dividend,0.90,mainland-term,台灣股市術語標準,business,exact,,,,true
 bond,債券,债券,債券,bond,0.85,mainland-term,台灣金融商品術語,business,exact,,,,true
 futures,期貨,期货,期貨,futures,0.85,mainland-term,台灣衍生性商品,business,exact,,,,true
-option-finance,選擇權,期权,期權,option,0.90,mainland-term,台灣衍生性商品,business,exact,,,,true
+option-finance,選擇權,期权,期權,option,0.90,mainland-term,台灣衍生性商品,business,context_sensitive,"買權,賣權,權利金,履約價,歐式,美式",,"期權業務,期權部門,期權市場,期貨與選擇權,期貨與期權",false
 portfolio,投資組合,投资组合,投資組合,portfolio,0.85,mainland-term,台灣投資管理術語,business,exact,,,,true
 asset,資產,资产,資產,asset,0.85,mainland-term,台灣會計術語標準,business,exact,,,,true
 liability,負債,负债,負債,liability,0.85,mainland-term,台灣會計術語標準,business,exact,,,,true
 equity,權益,权益,權益,equity,0.85,mainland-term,台灣會計術語標準,business,exact,,,,true
 balance-sheet,資產負債表,资产负债表,資產負債表,balance sheet,0.90,mainland-term,台灣財務報表術語,business,exact,,,,true
 income-statement,損益表,损益表,損益表,income statement,0.90,mainland-term,台灣財務報表術語,business,exact,,,,true
-cash-flow,現金流量,现金流,現金流,cash flow,0.90,mainland-term,台灣財務管理術語,business,exact,,,,true
-audit,稽核,审计,審計,audit,0.90,mainland-term,台灣會計稽核術語,business,exact,,,,true
+cash-flow,現金流量,现金流,現金流,cash flow,0.90,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,介面詞彙表",,"現金流不足,現金流壓力,自由現金流",false
+audit,稽核,审计,審計,audit,0.90,mainland-term,台灣會計稽核術語,business,context_sensitive,"內部控制系統,內控系統,內稽模組",,"審計部,財務審計,審計準則,審計法",false
 compliance,法規遵循,合规,合規,compliance,0.90,mainland-term,台灣企業治理術語,business,context_sensitive,"金融,銀行,法遵,監管,稽核,審計,證券,洗錢,KYC",,符合規,false
-governance,公司治理,治理,治理,governance,0.85,mainland-term,台灣企業管理術語,business,context_sensitive,"企業,董事會,股東,ESG,上市",,"公司治理,政治理",false
+governance,公司治理,治理,治理,governance,0.85,mainland-term,台灣企業管理術語,business,context_sensitive,"董事會,股東會,上市公司,公司永續委員會",,"公司治理,資料治理,數據治理,地方治理,政治理",false
 strategy,策略,战略,戰略,strategy,0.90,mainland-term,台灣企業規劃術語,business,context_sensitive,"企業,公司,商業,市場,行銷,品牌",,,false
 tactics,戰術,战术,戰術,tactics,0.85,mainland-term,台灣企業執行術語,business,exact,,,,true
 kpi,關鍵績效指標,关键绩效指标,關鍵績效指標,KPI,0.90,mainland-term,台灣績效管理術語,business,exact,,,,true
 roi,投資報酬率,投资回报率,投資回報率,ROI,0.90,mainland-term,台灣財務指標術語,business,exact,,,,true
 breakeven,損益兩平,盈亏平衡,盈虧平衡,breakeven,0.90,mainland-term,台灣財務分析術語,business,exact,,,,true
-margin,利潤率,利润率,利潤率,margin,0.85,mainland-term,台灣財務指標術語,business,exact,,,,true
-markup,加成,加价,加價,markup,0.85,mainland-term,台灣定價策略術語,business,exact,,,,true
+margin,利潤率,利润率,利潤率,profit margin,0.85,mainland-term,台灣財務指標術語,business,exact,,,,true
+markup,加成,加价,加價,markup,0.85,mainland-term,台灣定價策略術語,business,context_sensitive,"成本價,成本定價,成本基礎定價",,"連假,運費,加價購,房價,加價升等",false
 promotion,促銷,促销,促銷,promotion,0.85,mainland-term,台灣行銷活動術語,business,exact,,,,true
 marketing,行銷,营销,營銷,marketing,0.90,mainland-term,台灣商業功能術語,business,exact,,,,true
 advertising,廣告,广告,廣告,advertising,0.85,mainland-term,台灣行銷傳播術語,business,exact,,,,true
 customer,客戶,客户,客戶,customer,0.85,mainland-term,台灣顧客關係術語,business,exact,,,,true
 client-business,客戶,客户,客戶,client,0.85,mainland-term,台灣商業關係術語,business,exact,,,,true
 vendor,供應商,供应商,供應商,vendor,0.85,mainland-term,台灣供應鏈術語,business,exact,,,,true
-supplier,供應商,供货商,供貨商,supplier,0.85,mainland-term,台灣供應鏈術語,business,exact,,,,true
+supplier,供應商,供货商,供貨商,supplier,0.85,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,介面詞彙表",,"正式公司名,引用原文",false
 procurement,採購,采购,采購,procurement,0.90,mainland-term,台灣供應鏈術語,business,exact,,,,true
 inventory,庫存,库存,庫存,inventory,0.85,mainland-term,台灣物料管理術語,business,exact,,,,true
 warehouse,倉庫,仓库,倉庫,warehouse,0.85,mainland-term,台灣物流設施術語,business,exact,,,,true
@@ -46,9 +46,9 @@ wholesale,批發,批发,批發,wholesale,0.85,mainland-term,台灣商業模式�
 e-commerce,電子商務,电子商务,電子商務,e-commerce,0.85,mainland-term,台灣數位商業術語,business,exact,,,,true
 b2b,企業對企業,B2B,B2B,B2B,0.85,mainland-term,台灣商業模式術語,business,context_sensitive,"翻譯,中文名稱",,,false
 b2c,企業對消費者,B2C,B2C,B2C,0.85,mainland-term,台灣商業模式術語,business,context_sensitive,"翻譯,中文名稱",,,false
-c2c,消費者對消費者,C2C,C2C,C2C,0.85,mainland-term,台灣商業模式術語,business,exact,,,,true
-franchise,加盟,特许经营,特許經營,franchise,0.90,mainland-term,台灣商業模式術語,business,exact,,,,true
-merger,併購,并购,併購,merger,0.85,mainland-term,台灣企業發展術語,business,exact,,,,true
+c2c,消費者對消費者,C2C,C2C,C2C,0.85,mainland-term,台灣商業模式術語,business,context_sensitive,"中文全稱,展開縮寫,中文全名",,"保留縮寫,國際慣例",false
+franchise,加盟,特许经营,特許經營,franchise,0.90,mainland-term,台灣商業模式術語,business,context_sensitive,"加盟主,連鎖餐廳,連鎖品牌,加盟合約",,"政府,公用事業,碼頭,特許經營權,公共建設",false
+merger,併購,并购,併購,M&A,0.85,mainland-term,台灣企業發展術語,business,exact,,,,true
 acquisition,收購,收购,收購,acquisition,0.85,mainland-term,台灣企業發展術語,business,exact,,,,true
 ipo,首次公開發行,首次公开募股,首次公開募股,IPO,0.90,mainland-term,台灣資本市場術語,business,exact,,,,true
 delisting,下市,退市,退市,delisting,0.90,mainland-term,台灣證券市場術語,business,exact,,,,true
@@ -59,20 +59,20 @@ cfo,財務長,首席财务官,首席財務官,CFO,0.90,mainland-term,台灣企�
 cto,技術長,首席技术官,首席技術官,CTO,0.90,mainland-term,台灣企業職位術語,business,exact,,,,true
 coo,營運長,首席运营官,首席運營官,COO,0.90,mainland-term,台灣企業職位術語,business,exact,,,,true
 hr,人力資源,人力资源,人力資源,HR,0.85,mainland-term,台灣企業部門術語,business,exact,,,,true
-recruitment,招募,招聘,招聘,recruitment,0.90,mainland-term,台灣人資管理術語,business,exact,,,,true
-training,訓練,培训,培訓,training,0.90,mainland-term,台灣人資發展術語,business,context_sensitive,"員工,公司,企業,課程,講師",,,false
-performance-review,績效考核,绩效评估,績效評估,performance review,0.90,mainland-term,台灣人資管理術語,business,exact,,,,true
+recruitment,招募,招聘,招聘,recruitment,0.90,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,人資介面詞彙表",,"教師,招聘需求,招聘公告,正式職稱",false
+training,訓練,培训,培訓,training,0.90,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,人資介面詞彙表",,"員工培訓,培訓計畫,課程名稱",false
+performance-review,績效考核,绩效评估,績效評估,performance review,0.90,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,人資介面詞彙表",,"績效評估報告,制度名稱",false
 bonus,獎金,奖金,獎金,bonus,0.85,mainland-term,台灣薪資福利術語,business,exact,,,,true
 incentive,激勵,激励,激勵,incentive,0.85,mainland-term,台灣人資管理術語,business,exact,,,,true
 leave,請假,请假,請假,leave,0.85,mainland-term,台灣勞動條件術語,business,exact,,,,true
-resignation,離職,辞职,辭職,resignation,0.90,mainland-term,台灣人事異動術語,business,context_sensitive,"員工,公司,企業,主管,人資",,,false
-termination,解僱,解雇,解雇,termination,0.85,mainland-term,台灣人事異動術語,business,exact,,,,true
+resignation,離職,辞职,辭職,resignation,0.90,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"人事系統的正式欄位,介面詞彙表",,"辭職信,請辭,辭職後,主動辭職",false
+termination,解僱,解雇,解雇,dismissal,0.85,mainland-term,台灣人事異動術語,business,exact,,,,true
 pension,退休金,养老金,養老金,pension,0.90,mainland-term,台灣勞工福利術語,business,exact,,,,true
 insurance,保險,保险,保險,insurance,0.85,mainland-term,台灣金融商品術語,business,exact,,,,true
 premium,保費,保费,保費,premium,0.85,mainland-term,台灣保險術語標準,business,exact,,,,true
 claim,理賠,理赔,理賠,claim,0.85,mainland-term,台灣保險術語標準,business,exact,,,,true
 deductible,自負額,免赔额,免賠額,deductible,0.90,mainland-term,台灣保險術語標準,business,exact,,,,true
-coverage,保障範圍,保险范围,保險範圍,coverage,0.85,mainland-term,台灣保險術語標準,business,exact,,,,true
+coverage,保障範圍,保险范围,保險範圍,coverage,0.85,mainland-term,僅按文件或介面明定的用語提示,business,context_sensitive,"文件指定用語,介面詞彙表",,"契約,契約條款,保單,保險範圍說明",false
 policy-insurance,保單,保单,保單,policy,0.85,mainland-term,台灣保險文件術語,business,exact,,,,true
 beneficiary,受益人,受益人,受益人,beneficiary,0.80,mainland-term,台灣保險關係術語,business,exact,,,,true
 interest-rate,利率,利率,利率,interest rate,0.80,mainland-term,台灣金融市場術語,business,exact,,,,true
@@ -87,7 +87,7 @@ fintech,金融科技,金融科技,金融科技,fintech,0.85,mainland-term,台灣
 digital-payment,數位支付,数字支付,數字支付,digital payment,0.90,mainland-term,台灣支付科技術語,business,exact,,,,true
 mobile-payment,行動支付,移动支付,移動支付,mobile payment,0.90,mainland-term,台灣支付科技術語,business,exact,,,,true
 e-wallet,電子錢包,电子钱包,電子錢包,e-wallet,0.90,mainland-term,台灣數位金融術語,business,exact,,,,true
-transaction,交易,事务,事務,transaction,0.85,mainland-term,台灣資料庫標準,business,context_sensitive,"資料庫,SQL,commit,rollback,回滾,鎖定,ACID,隔離等級",,"事務所,外交事務,日常事務,公共事務",false
+transaction,交易,事务,事務,transaction,0.85,mainland-term,台灣資料庫標準,business,context_sensitive,"commit,rollback,ACID,隔離等級,BEGIN TRANSACTION,資料庫交易",,"事務所,外交事務,日常事務,公共事務,行政事務,維運事務",false
 invoice,發票,发票,發票,invoice,0.85,mainland-term,台灣財務文件術語,business,exact,,,,true
 receipt,收據,收据,收據,receipt,0.85,mainland-term,台灣財務憑證術語,business,exact,,,,true
 refund,退款,退款,退款,refund,0.80,mainland-term,台灣交易處理術語,business,exact,,,,true
@@ -97,8 +97,8 @@ wishlist,願望清單,愿望单,願望單,wishlist,0.85,mainland-term,台灣電�
 review-product,評價,评价,評價,review,0.85,mainland-term,台灣產品回饋術語,business,exact,,,,true
 rating,評分,评分,評分,rating,0.85,mainland-term,台灣品質評估術語,business,exact,,,,true
 feedback,回饋,反馈,反饋,feedback,0.90,mainland-term,台灣意見收集術語,business,exact,,,,true
-survey,問卷,调查,調查,survey,0.85,mainland-term,台灣市場研究術語,business,context_sensitive,"線上,填寫,表單,Google",,"問卷調查,調查局,調查人口",false
-presentation,簡報,演示,演示,presentation,0.90,mainland-term,台灣商務溝通術語,business,exact,,,,true
+survey,問卷,调查,調查,questionnaire,0.85,mainland-term,台灣市場研究術語,business,context_sensitive,"填寫,填答,作答,填表",,"問卷調查,調查局,調查人口,調查報告,訪談,民意調查",false
+presentation,簡報,演示,演示,presentation,0.90,mainland-term,台灣商務溝通術語,business,context_sensitive,"投影片,幻燈片,PowerPoint",,"教學演示,操作演示,實驗演示,示範",false
 report,報告,报告,報告,report,0.85,mainland-term,台灣商業文件術語,business,exact,,,,true
 contract,合約,合同,合同,contract,0.90,mainland-term,台灣法律文件術語,business,exact,,,,true
 agreement,協議,协议,協議,agreement,0.85,mainland-term,台灣法律文件術語,business,exact,,,,true

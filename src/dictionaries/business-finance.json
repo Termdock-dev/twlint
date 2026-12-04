@@ -78,31 +78,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -115,31 +102,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -152,31 +126,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
@@ -189,36 +150,23 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "程式",
-          "程式碼",
-          "軟體",
-          "系統",
-          "伺服器",
-          "資料庫",
-          "API",
-          "電腦",
-          "應用程式",
-          "App",
-          "檔案",
-          "函式",
-          "變數",
-          "類別",
-          "物件",
-          "開發",
-          "編譯",
-          "部署",
-          "雲端",
-          "Git",
-          "npm",
-          "Linux",
-          "Windows",
-          "macOS",
-          "原始碼"
+          "立項",
+          "項目經理",
+          "項目團隊",
+          "專案管理",
+          "個別專案"
+        ],
+        "exclude": [
+          "測試項目",
+          "檢查項目",
+          "檢驗項目",
+          "清單項目",
+          "費用項目"
         ]
       }
     },
     "可交付成果": {
-      "taiwan": "交付項目",
+      "taiwan": "交付成果",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣專案管理術語",
@@ -226,7 +174,7 @@
       "autofix_safe": true
     },
     "可交付成果_deliverable": {
-      "taiwan": "交付項目",
+      "taiwan": "交付成果",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣專案管理術語",
@@ -306,12 +254,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "財報",
           "營業",
-          "季度",
-          "年度",
-          "EPS",
-          "毛利"
+          "主營業務",
+          "銷售商品",
+          "服務銷售"
+        ],
+        "exclude": [
+          "租金收入",
+          "家庭收入",
+          "所得",
+          "利息收入",
+          "業外收入",
+          "其他收入"
         ]
       }
     },
@@ -324,12 +278,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "財報",
           "營業",
-          "季度",
-          "年度",
-          "EPS",
-          "毛利"
+          "主營業務",
+          "銷售商品",
+          "服務銷售"
+        ],
+        "exclude": [
+          "租金收入",
+          "家庭收入",
+          "所得",
+          "利息收入",
+          "業外收入",
+          "其他收入"
         ]
       }
     },
@@ -618,32 +578,100 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣衍生性商品",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "買權",
+          "賣權",
+          "權利金",
+          "履約價",
+          "歐式",
+          "美式"
+        ],
+        "exclude": [
+          "期權業務",
+          "期權部門",
+          "期權市場",
+          "期貨與選擇權",
+          "期貨與期權"
+        ]
+      }
     },
     "期权_option_finance": {
       "taiwan": "選擇權",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣衍生性商品",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "買權",
+          "賣權",
+          "權利金",
+          "履約價",
+          "歐式",
+          "美式"
+        ],
+        "exclude": [
+          "期權業務",
+          "期權部門",
+          "期權市場",
+          "期貨與選擇權",
+          "期貨與期權"
+        ]
+      }
     },
     "期權": {
       "taiwan": "選擇權",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣衍生性商品",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "買權",
+          "賣權",
+          "權利金",
+          "履約價",
+          "歐式",
+          "美式"
+        ],
+        "exclude": [
+          "期權業務",
+          "期權部門",
+          "期權市場",
+          "期貨與選擇權",
+          "期貨與期權"
+        ]
+      }
     },
     "期權_option_finance": {
       "taiwan": "選擇權",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣衍生性商品",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "買權",
+          "賣權",
+          "權利金",
+          "履約價",
+          "歐式",
+          "美式"
+        ],
+        "exclude": [
+          "期權業務",
+          "期權部門",
+          "期權市場",
+          "期貨與選擇權",
+          "期貨與期權"
+        ]
+      }
     },
     "投资组合": {
       "taiwan": "投資組合",
@@ -841,65 +869,161 @@
       "taiwan": "現金流量",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣財務管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "現金流不足",
+          "現金流壓力",
+          "自由現金流"
+        ]
+      }
     },
     "现金流_cash_flow": {
       "taiwan": "現金流量",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣財務管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "現金流不足",
+          "現金流壓力",
+          "自由現金流"
+        ]
+      }
     },
     "現金流": {
       "taiwan": "現金流量",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣財務管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "現金流不足",
+          "現金流壓力",
+          "自由現金流"
+        ]
+      }
     },
     "現金流_cash_flow": {
       "taiwan": "現金流量",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣財務管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "現金流不足",
+          "現金流壓力",
+          "自由現金流"
+        ]
+      }
     },
     "审计": {
       "taiwan": "稽核",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣會計稽核術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "內部控制系統",
+          "內控系統",
+          "內稽模組"
+        ],
+        "exclude": [
+          "審計部",
+          "財務審計",
+          "審計準則",
+          "審計法"
+        ]
+      }
     },
     "审计_audit": {
       "taiwan": "稽核",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣會計稽核術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "內部控制系統",
+          "內控系統",
+          "內稽模組"
+        ],
+        "exclude": [
+          "審計部",
+          "財務審計",
+          "審計準則",
+          "審計法"
+        ]
+      }
     },
     "審計": {
       "taiwan": "稽核",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣會計稽核術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "內部控制系統",
+          "內控系統",
+          "內稽模組"
+        ],
+        "exclude": [
+          "審計部",
+          "財務審計",
+          "審計準則",
+          "審計法"
+        ]
+      }
     },
     "審計_audit": {
       "taiwan": "稽核",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣會計稽核術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "內部控制系統",
+          "內控系統",
+          "內稽模組"
+        ],
+        "exclude": [
+          "審計部",
+          "財務審計",
+          "審計準則",
+          "審計法"
+        ]
+      }
     },
     "合规": {
       "taiwan": "法規遵循",
@@ -1006,14 +1130,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "企業",
           "董事會",
-          "股東",
-          "ESG",
-          "上市"
+          "股東會",
+          "上市公司",
+          "公司永續委員會"
         ],
         "exclude": [
           "公司治理",
+          "資料治理",
+          "數據治理",
+          "地方治理",
           "政治理"
         ]
       }
@@ -1027,14 +1153,16 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "企業",
           "董事會",
-          "股東",
-          "ESG",
-          "上市"
+          "股東會",
+          "上市公司",
+          "公司永續委員會"
         ],
         "exclude": [
           "公司治理",
+          "資料治理",
+          "數據治理",
+          "地方治理",
           "政治理"
         ]
       }
@@ -1276,32 +1404,88 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣定價策略術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "成本價",
+          "成本定價",
+          "成本基礎定價"
+        ],
+        "exclude": [
+          "連假",
+          "運費",
+          "加價購",
+          "房價",
+          "加價升等"
+        ]
+      }
     },
     "加价_markup": {
       "taiwan": "加成",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣定價策略術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "成本價",
+          "成本定價",
+          "成本基礎定價"
+        ],
+        "exclude": [
+          "連假",
+          "運費",
+          "加價購",
+          "房價",
+          "加價升等"
+        ]
+      }
     },
     "加價": {
       "taiwan": "加成",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣定價策略術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "成本價",
+          "成本定價",
+          "成本基礎定價"
+        ],
+        "exclude": [
+          "連假",
+          "運費",
+          "加價購",
+          "房價",
+          "加價升等"
+        ]
+      }
     },
     "加價_markup": {
       "taiwan": "加成",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣定價策略術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "成本價",
+          "成本定價",
+          "成本基礎定價"
+        ],
+        "exclude": [
+          "連假",
+          "運費",
+          "加價購",
+          "房價",
+          "加價升等"
+        ]
+      }
     },
     "促销": {
       "taiwan": "促銷",
@@ -1483,33 +1667,73 @@
       "taiwan": "供應商",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣供應鏈術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式公司名",
+          "引用原文"
+        ]
+      }
     },
     "供货商_supplier": {
       "taiwan": "供應商",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣供應鏈術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式公司名",
+          "引用原文"
+        ]
+      }
     },
     "供貨商": {
       "taiwan": "供應商",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣供應鏈術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式公司名",
+          "引用原文"
+        ]
+      }
     },
     "供貨商_supplier": {
       "taiwan": "供應商",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣供應鏈術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "正式公司名",
+          "引用原文"
+        ]
+      }
     },
     "采购": {
       "taiwan": "採購",
@@ -1764,48 +1988,130 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "中文全稱",
+          "展開縮寫",
+          "中文全名"
+        ],
+        "exclude": [
+          "保留縮寫",
+          "國際慣例"
+        ]
+      }
     },
     "C2C_c2c": {
       "taiwan": "消費者對消費者",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "中文全稱",
+          "展開縮寫",
+          "中文全名"
+        ],
+        "exclude": [
+          "保留縮寫",
+          "國際慣例"
+        ]
+      }
     },
     "特许经营": {
       "taiwan": "加盟",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "加盟主",
+          "連鎖餐廳",
+          "連鎖品牌",
+          "加盟合約"
+        ],
+        "exclude": [
+          "政府",
+          "公用事業",
+          "碼頭",
+          "特許經營權",
+          "公共建設"
+        ]
+      }
     },
     "特许经营_franchise": {
       "taiwan": "加盟",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "加盟主",
+          "連鎖餐廳",
+          "連鎖品牌",
+          "加盟合約"
+        ],
+        "exclude": [
+          "政府",
+          "公用事業",
+          "碼頭",
+          "特許經營權",
+          "公共建設"
+        ]
+      }
     },
     "特許經營": {
       "taiwan": "加盟",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "加盟主",
+          "連鎖餐廳",
+          "連鎖品牌",
+          "加盟合約"
+        ],
+        "exclude": [
+          "政府",
+          "公用事業",
+          "碼頭",
+          "特許經營權",
+          "公共建設"
+        ]
+      }
     },
     "特許經營_franchise": {
       "taiwan": "加盟",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商業模式術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "加盟主",
+          "連鎖餐廳",
+          "連鎖品牌",
+          "加盟合約"
+        ],
+        "exclude": [
+          "政府",
+          "公用事業",
+          "碼頭",
+          "特許經營權",
+          "公共建設"
+        ]
+      }
     },
     "并购": {
       "taiwan": "併購",
@@ -2147,32 +2453,58 @@
       "taiwan": "招募",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "教師",
+          "招聘需求",
+          "招聘公告",
+          "正式職稱"
+        ]
+      }
     },
     "招聘_recruitment": {
       "taiwan": "招募",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "教師",
+          "招聘需求",
+          "招聘公告",
+          "正式職稱"
+        ]
+      }
     },
     "培训": {
       "taiwan": "訓練",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資發展術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "課程",
-          "講師"
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "員工培訓",
+          "培訓計畫",
+          "課程名稱"
         ]
       }
     },
@@ -2180,16 +2512,18 @@
       "taiwan": "訓練",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資發展術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "課程",
-          "講師"
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "員工培訓",
+          "培訓計畫",
+          "課程名稱"
         ]
       }
     },
@@ -2197,16 +2531,18 @@
       "taiwan": "訓練",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資發展術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "課程",
-          "講師"
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "員工培訓",
+          "培訓計畫",
+          "課程名稱"
         ]
       }
     },
@@ -2214,16 +2550,18 @@
       "taiwan": "訓練",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資發展術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "課程",
-          "講師"
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "員工培訓",
+          "培訓計畫",
+          "課程名稱"
         ]
       }
     },
@@ -2231,33 +2569,73 @@
       "taiwan": "績效考核",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "績效評估報告",
+          "制度名稱"
+        ]
+      }
     },
     "绩效评估_performance_review": {
       "taiwan": "績效考核",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "績效評估報告",
+          "制度名稱"
+        ]
+      }
     },
     "績效評估": {
       "taiwan": "績效考核",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "績效評估報告",
+          "制度名稱"
+        ]
+      }
     },
     "績效評估_performance_review": {
       "taiwan": "績效考核",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人資管理術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "人資介面詞彙表"
+        ],
+        "exclude": [
+          "績效評估報告",
+          "制度名稱"
+        ]
+      }
     },
     "奖金": {
       "taiwan": "獎金",
@@ -2359,16 +2737,19 @@
       "taiwan": "離職",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人事異動術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "主管",
-          "人資"
+          "人事系統的正式欄位",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "辭職信",
+          "請辭",
+          "辭職後",
+          "主動辭職"
         ]
       }
     },
@@ -2376,16 +2757,19 @@
       "taiwan": "離職",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人事異動術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "主管",
-          "人資"
+          "人事系統的正式欄位",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "辭職信",
+          "請辭",
+          "辭職後",
+          "主動辭職"
         ]
       }
     },
@@ -2393,16 +2777,19 @@
       "taiwan": "離職",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人事異動術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "主管",
-          "人資"
+          "人事系統的正式欄位",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "辭職信",
+          "請辭",
+          "辭職後",
+          "主動辭職"
         ]
       }
     },
@@ -2410,16 +2797,19 @@
       "taiwan": "離職",
       "confidence": 0.9,
       "category": "mainland-term",
-      "reason": "台灣人事異動術語",
+      "reason": "僅按文件或介面明定的用語提示",
       "match_type": "context_sensitive",
       "autofix_safe": false,
       "context": {
         "before": [
-          "員工",
-          "公司",
-          "企業",
-          "主管",
-          "人資"
+          "人事系統的正式欄位",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "辭職信",
+          "請辭",
+          "辭職後",
+          "主動辭職"
         ]
       }
     },
@@ -2603,33 +2993,81 @@
       "taiwan": "保障範圍",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣保險術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "契約",
+          "契約條款",
+          "保單",
+          "保險範圍說明"
+        ]
+      }
     },
     "保险范围_coverage": {
       "taiwan": "保障範圍",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣保險術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "契約",
+          "契約條款",
+          "保單",
+          "保險範圍說明"
+        ]
+      }
     },
     "保險範圍": {
       "taiwan": "保障範圍",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣保險術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "契約",
+          "契約條款",
+          "保單",
+          "保險範圍說明"
+        ]
+      }
     },
     "保險範圍_coverage": {
       "taiwan": "保障範圍",
       "confidence": 0.85,
       "category": "mainland-term",
-      "reason": "台灣保險術語標準",
-      "match_type": "exact",
-      "autofix_safe": true
+      "reason": "僅按文件或介面明定的用語提示",
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "文件指定用語",
+          "介面詞彙表"
+        ],
+        "exclude": [
+          "契約",
+          "契約條款",
+          "保單",
+          "保險範圍說明"
+        ]
+      }
     },
     "保单": {
       "taiwan": "保單",
@@ -3040,20 +3478,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "資料庫",
-          "SQL",
           "commit",
           "rollback",
-          "回滾",
-          "鎖定",
           "ACID",
-          "隔離等級"
+          "隔離等級",
+          "BEGIN TRANSACTION",
+          "資料庫交易"
         ],
         "exclude": [
           "事務所",
           "外交事務",
           "日常事務",
-          "公共事務"
+          "公共事務",
+          "行政事務",
+          "維運事務"
         ]
       }
     },
@@ -3066,20 +3504,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "資料庫",
-          "SQL",
           "commit",
           "rollback",
-          "回滾",
-          "鎖定",
           "ACID",
-          "隔離等級"
+          "隔離等級",
+          "BEGIN TRANSACTION",
+          "資料庫交易"
         ],
         "exclude": [
           "事務所",
           "外交事務",
           "日常事務",
-          "公共事務"
+          "公共事務",
+          "行政事務",
+          "維運事務"
         ]
       }
     },
@@ -3092,20 +3530,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "資料庫",
-          "SQL",
           "commit",
           "rollback",
-          "回滾",
-          "鎖定",
           "ACID",
-          "隔離等級"
+          "隔離等級",
+          "BEGIN TRANSACTION",
+          "資料庫交易"
         ],
         "exclude": [
           "事務所",
           "外交事務",
           "日常事務",
-          "公共事務"
+          "公共事務",
+          "行政事務",
+          "維運事務"
         ]
       }
     },
@@ -3118,20 +3556,20 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "資料庫",
-          "SQL",
           "commit",
           "rollback",
-          "回滾",
-          "鎖定",
           "ACID",
-          "隔離等級"
+          "隔離等級",
+          "BEGIN TRANSACTION",
+          "資料庫交易"
         ],
         "exclude": [
           "事務所",
           "外交事務",
           "日常事務",
-          "公共事務"
+          "公共事務",
+          "行政事務",
+          "維運事務"
         ]
       }
     },
@@ -3416,15 +3854,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "線上",
           "填寫",
-          "表單",
-          "Google"
+          "填答",
+          "作答",
+          "填表"
         ],
         "exclude": [
           "問卷調查",
           "調查局",
-          "調查人口"
+          "調查人口",
+          "調查報告",
+          "訪談",
+          "民意調查"
         ]
       }
     },
@@ -3437,15 +3878,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "線上",
           "填寫",
-          "表單",
-          "Google"
+          "填答",
+          "作答",
+          "填表"
         ],
         "exclude": [
           "問卷調查",
           "調查局",
-          "調查人口"
+          "調查人口",
+          "調查報告",
+          "訪談",
+          "民意調查"
         ]
       }
     },
@@ -3458,15 +3902,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "線上",
           "填寫",
-          "表單",
-          "Google"
+          "填答",
+          "作答",
+          "填表"
         ],
         "exclude": [
           "問卷調查",
           "調查局",
-          "調查人口"
+          "調查人口",
+          "調查報告",
+          "訪談",
+          "民意調查"
         ]
       }
     },
@@ -3479,15 +3926,18 @@
       "autofix_safe": false,
       "context": {
         "before": [
-          "線上",
           "填寫",
-          "表單",
-          "Google"
+          "填答",
+          "作答",
+          "填表"
         ],
         "exclude": [
           "問卷調查",
           "調查局",
-          "調查人口"
+          "調查人口",
+          "調查報告",
+          "訪談",
+          "民意調查"
         ]
       }
     },
@@ -3496,16 +3946,42 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商務溝通術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "投影片",
+          "幻燈片",
+          "PowerPoint"
+        ],
+        "exclude": [
+          "教學演示",
+          "操作演示",
+          "實驗演示",
+          "示範"
+        ]
+      }
     },
     "演示_presentation": {
       "taiwan": "簡報",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣商務溝通術語",
-      "match_type": "exact",
-      "autofix_safe": true
+      "match_type": "context_sensitive",
+      "autofix_safe": false,
+      "context": {
+        "before": [
+          "投影片",
+          "幻燈片",
+          "PowerPoint"
+        ],
+        "exclude": [
+          "教學演示",
+          "操作演示",
+          "實驗演示",
+          "示範"
+        ]
+      }
     },
     "报告": {
       "taiwan": "報告",

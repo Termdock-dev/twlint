@@ -10,14 +10,14 @@ container-orchestration,容器編排,容器编排,容器編排,container orchest
 middleware,中介軟體,中间件,中間件,middleware,0.90,mainland-term,台灣系統架構標準,tech,exact,,,,true
 proxy,代理伺服器,代理服务器,代理服務器,proxy,0.90,mainland-term,台灣網路架構標準,tech,exact,,,,true
 load-balancer,負載平衡器,负载均衡器,負載均衡器,load balancer,0.90,mainland-term,台灣網路架構標準,tech,exact,,,,true
-scalability,擴充性,可扩展性,可擴展性,scalability,0.85,mainland-term,台灣系統設計標準,tech,exact,,,,true
+scalability,可擴縮性,可扩展性,可擴展性,scalability,0.85,mainland-term,台灣系統設計標準,tech,context_sensitive,"叢集,集群,負載,水平擴展,節點,流量,吞吐量",,"外掛,功能擴充,擴充功能,插入模組",false
 high-availability,高可用性,高可用性,高可用性,high availability,0.85,mainland-term,台灣系統架構標準,tech,exact,,,,true
 failover,故障轉移,故障转移,故障轉移,failover,0.90,mainland-term,台灣容錯技術標準,tech,exact,,,,true
 backup,備份,备份,備份,backup,0.85,mainland-term,台灣資料保護標準,tech,exact,,,,true
 restore,復原,恢复,恢復,restore,0.85,mainland-term,台灣資料救援標準,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,備份,快照,磁碟",,,false
 migration,遷移,迁移,遷移,migration,0.85,mainland-term,台灣系統升級標準,tech,exact,,,,true
 clustering,叢集,集群,集群,clustering,0.90,mainland-term,台灣分散式系統,tech,context_sensitive,"伺服器,服務器,節點,Kubernetes,K8s,容器,部署,雲端,運算,資料庫,數據庫,Redis",,,false
-replication,複寫,复制,複製,replication,0.85,mainland-term,台灣資料同步標準,tech,context_sensitive,"程式,程式碼,軟體,系統,伺服器,資料庫,API,電腦,應用程式,App,檔案,函式,變數,類別,物件,開發,編譯,部署,雲端,Git,npm,Linux,Windows,macOS,原始碼,資料庫,節點,主從,備援",,複製品,false
+replication,複寫,复制,複製,replication,0.85,mainland-term,台灣資料同步標準,tech,context_sensitive,"主從節點,複本集,主從式資料庫,複寫延遲,replica set",,"複製檔案,剪貼簿,備份檔案,複製文字",false
 sharding,分片,分片,分片,sharding,0.85,mainland-term,台灣資料庫擴展,tech,exact,,,,true
 caching,快取機制,缓存机制,緩存機制,caching,0.90,mainland-term,台灣效能優化標準,tech,exact,,,,true
 cdn,內容傳遞網路,内容分发网络,內容分發網絡,CDN,0.90,mainland-term,台灣網路服務標準,tech,exact,,,,true
@@ -26,8 +26,8 @@ service-mesh,服務網格,服务网格,服務網格,service mesh,0.90,mainland-t
 circuit-breaker,斷路器,断路器,斷路器,circuit breaker,0.90,mainland-term,台灣容錯模式標準,tech,exact,,,,true
 rate-limiting,速率限制,速率限制,速率限制,rate limiting,0.85,mainland-term,台灣流量控制標準,tech,exact,,,,true
 throttling,節流,节流,節流,throttling,0.85,mainland-term,台灣流量控制標準,tech,exact,,,,true
-webhook,網路鉤子,网络钩子,網絡鉤子,webhook,0.85,mainland-term,台灣事件通知標準,tech,exact,,,,true
-websocket,網路通訊端,网络套接字,網絡套接字,WebSocket,0.90,mainland-term,台灣即時通訊標準,tech,exact,,,,true
+webhook,Webhook,网络钩子,網絡鉤子,webhook,0.85,mainland-term,台灣事件通知標準,tech,context_sensitive,"HTTP,Web API,GitHub,回呼網址,回調網址",,"釣魚,捕魚",false
+websocket,網路通訊端,网络套接字,網絡套接字,network socket,0.90,mainland-term,一般網路通訊端，不限 WebSocket,tech,exact,,,,true
 rest-api,REST API,REST API,REST API,REST API,0.80,mainland-term,台灣API設計標準,tech,exact,,,,true
 graphql,GraphQL,GraphQL,GraphQL,GraphQL,0.80,mainland-term,台灣API查詢標準,tech,exact,,,,true
 grpc,gRPC,gRPC,gRPC,gRPC,0.80,mainland-term,台灣RPC框架標準,tech,exact,,,,true
@@ -40,10 +40,10 @@ infrastructure-as-code,基礎設施即程式碼,基础设施即代码,基礎設�
 terraform,Terraform,Terraform,Terraform,Terraform,0.80,mainland-term,台灣基礎設施工具,tech,exact,,,,true
 ansible,Ansible,Ansible,Ansible,Ansible,0.80,mainland-term,台灣自動化工具,tech,exact,,,,true
 helm,Helm,Helm,Helm,Helm,0.80,mainland-term,台灣K8s套件管理,tech,exact,,,,true
-ingress,入口控制器,入口控制器,入口控制器,ingress,0.85,mainland-term,台灣K8s網路標準,tech,exact,,,,true
+ingress,入口控制器,入口控制器,入口控制器,Ingress controller,0.85,mainland-term,台灣K8s網路標準,tech,exact,,,,true
 pod,容器組,容器组,容器組,pod,0.85,mainland-term,台灣K8s基本單位,tech,exact,,,,true
 namespace,命名空間,命名空间,命名空間,namespace,0.85,mainland-term,台灣資源隔離標準,tech,exact,,,,true
-secret,密鑰,密钥,密鑰,secret,0.85,mainland-term,台灣機密管理標準,tech,exact,,,,true
+secret,Secret,密钥,密鑰,secret,0.85,mainland-term,台灣機密管理標準,tech,context_sensitive,"Kubernetes,kubectl,K8s",,"加密密鑰,對稱密鑰,非對稱密鑰",false
 configmap,設定對映,配置映射,配置映射,ConfigMap,0.85,mainland-term,台灣K8s配置管理,tech,exact,,,,true
 statefulset,有狀態集,有状态集,有狀態集,StatefulSet,0.85,mainland-term,台灣K8s工作負載,tech,exact,,,,true
 daemonset,守護程式集,守护进程集,守護進程集,DaemonSet,0.85,mainland-term,台灣K8s工作負載,tech,exact,,,,true
@@ -51,7 +51,7 @@ cronjob,定時任務,定时任务,定時任務,CronJob,0.85,mainland-term,台灣
 service-discovery,服務發現,服务发现,服務發現,service discovery,0.90,mainland-term,台灣微服務標準,tech,exact,,,,true
 health-check,健康檢查,健康检查,健康檢查,health check,0.85,mainland-term,台灣監控標準,tech,exact,,,,true
 monitoring,監控,监控,監控,monitoring,0.85,mainland-term,台灣系統維運標準,tech,exact,,,,true
-logging,日誌紀錄,日志记录,日誌記錄,logging,0.85,mainland-term,台灣系統監控標準,tech,exact,,,,true
+logging,日誌紀錄,日志记录,日誌記錄,logging,0.85,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"正式表單,引文",false
 tracing,追蹤,追踪,追蹤,tracing,0.85,mainland-term,台灣分散式追蹤,tech,exact,,,,true
 metrics,指標,指标,指標,metrics,0.85,mainland-term,台灣監控度量標準,tech,exact,,,,true
 dashboard,儀表板,仪表盘,儀表盤,dashboard,0.85,mainland-term,台灣資料視覺化,tech,exact,,,,true
@@ -74,13 +74,13 @@ vault,Vault,Vault,Vault,Vault,0.80,mainland-term,台灣機密管理工具,tech,e
 istio,Istio,Istio,Istio,Istio,0.80,mainland-term,台灣服務網格平台,tech,exact,,,,true
 linkerd,Linkerd,Linkerd,Linkerd,Linkerd,0.80,mainland-term,台灣服務網格工具,tech,exact,,,,true
 envoy,Envoy,Envoy,Envoy,Envoy,0.80,mainland-term,台灣邊緣代理,tech,exact,,,,true
-protocol,協定,协议,協議,protocol,0.90,mainland-term,台灣網路通訊標準,tech,context_sensitive,"HTTP,HTTPS,TCP,UDP,IP,file://,javascript:,URL,URI,MCP,DevTools,Chrome,通訊,網路,傳輸,主機,設定",,條款,false
+protocol,協定,协议,協議,protocol,0.90,mainland-term,台灣網路通訊標準,tech,context_sensitive,"HTTP,HTTPS,TCP,UDP,通訊,通信,傳輸層,網路封包",,"授權,使用者協議,用戶協議,隱私,簽署,服務條款,條款",false
 packet,封包,数据包,數據包,packet,0.90,mainland-term,台灣網路傳輸單位,tech,exact,,,,true
 latency,延遲,延迟,延遲,latency,0.85,mainland-term,台灣網路效能指標,tech,exact,,,,true
 throughput,吞吐量,吞吐量,吞吐量,throughput,0.85,mainland-term,台灣效能指標標準,tech,exact,,,,true
 bottleneck,瓶頸,瓶颈,瓶頸,bottleneck,0.85,mainland-term,台灣效能分析標準,tech,exact,,,,true
 jitter,抖動,抖动,抖動,jitter,0.85,mainland-term,台灣網路品質指標,tech,exact,,,,true
-packet-loss,封包遺失,丢包,丟包,packet loss,0.90,mainland-term,台灣網路問題類型,tech,exact,,,,true
+packet-loss,封包遺失,丢包,丟包,packet loss,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"丟包率,報告原文",false
 ping,Ping,Ping,Ping,ping,0.80,mainland-term,台灣網路診斷工具,tech,exact,,,,true
 traceroute,路由追蹤,路由跟踪,路由跟蹤,traceroute,0.90,mainland-term,台灣網路診斷工具,tech,exact,,,,true
 dns,網域名稱系統,域名系统,域名系統,DNS,0.90,mainland-term,台灣網路服務系統,tech,exact,,,,true
@@ -104,7 +104,8 @@ online,線上,在线,在線,online,0.85,mainland-term,台灣網路服務標準,t
 offline,離線,离线,離線,offline,0.85,mainland-term,台灣網路狀態標準,tech,exact,,,,true
 remote,遠端,远程,遠程,remote,0.90,mainland-term,台灣網路連線標準,tech,exact,,,,true
 integrate,整合,集成,集成,integrate,0.85,mainland-term,台灣系統整合標準,tech,exact,,,,true
-session,工作階段,会话,會話,session,0.90,mainland-term,台灣網路連線標準,tech,exact,,,,true
+session,工作階段,会话,會話,session,0.90,mainland-term,台灣網路連線標準,tech,context_sensitive,"登入,登錄,登陸,Cookie,連線,連接,session ID,驗證工作階段",,"日語,英語,會話課,會話練習,交談",false
 cloud-computing,雲端運算,云计算,雲計算,cloud computing,0.90,mainland-term,台灣雲端技術標準,tech,exact,,,,true
 distributed,分散式,分布式,分布式,distributed,0.90,mainland-term,台灣系統架構標準,tech,exact,,,,true
 redirect,重新導向,重定向,重定向,redirect,0.90,mainland-term,台灣網路技術標準,tech,exact,,,,true
+distributed-normalized,分散式,分布式,分佈式,distributed,0.90,mainland-term,台灣系統架構標準,tech,exact,,,,true

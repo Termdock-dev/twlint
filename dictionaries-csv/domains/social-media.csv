@@ -2,19 +2,19 @@ id,taiwan,china_simplified,china_traditional,english,confidence,category,reason,
 social-media,社群媒體,社交媒体,社交媒體,social media,0.90,mainland-term,台灣網路平台術語,tech,exact,,,,true
 social-network,社群網路,社交网络,社交網絡,social network,0.90,mainland-term,台灣網路平台術語,tech,exact,,,,true
 post,貼文,帖子,帖子,post,0.90,mainland-term,台灣社群內容術語,tech,exact,,,,true
-status,動態,状态,狀態,status,0.85,mainland-term,台灣社群內容術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,,false
-story,限時動態,故事,故事,story,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,,false
+status,動態,状态,狀態,status,0.85,mainland-term,台灣社群內容術語,tech,context_sensitive,"發佈面板,發布面板,發文欄,發佈一則,發布一則",,"帳號狀態,訂單狀態,付款狀態,線上狀態",false
+story,限時動態,故事,故事,story,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,"限時發佈,限時發布,限時功能,24 小時後消失",,"人生故事,睡前故事,我的故事,家族故事",false
 feed,動態消息,信息流,信息流,feed,0.85,mainland-term,台灣社群內容術語,tech,exact,,,,true
 timeline,時間軸,时间线,時間線,timeline,0.90,mainland-term,台灣社群顯示術語,tech,context_sensitive,"貼文,帖子,動態,狀態,Facebook,臉書,Twitter,推特,社群,社區",,,false
-profile,個人檔案,个人资料,個人資料,profile,0.85,mainland-term,台灣社群帳號術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,"個人資料保護,個資",false
-follower,追蹤者,粉丝,粉絲,follower,0.90,mainland-term,台灣社群媒體術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,粉絲見面會,false
-following,追蹤中,关注,關注,following,0.90,mainland-term,台灣社群媒體術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,,false
+profile,個人檔案,个人资料,個人資料,profile,0.85,mainland-term,台灣社群帳號術語,tech,context_sensitive,"編輯公開頁面,公開頁面編輯,個人頁面編輯,個人主頁編輯",,"個人資料保護,個資,隱私,蒐集,上傳個人資料",false
+follower,追蹤者,粉丝,粉絲,follower,0.90,mainland-term,台灣社群媒體術語,tech,context_sensitive,"追蹤清單,追蹤列表,關注列表",,"粉絲見面會,粉絲到場,應援,粉絲團,粉絲會",false
+following,追蹤中,关注,關注,following,0.90,mainland-term,台灣社群媒體術語,tech,context_sensitive,"追蹤清單,追蹤列表,個人首頁","分頁,頁籤","關注議題,關注公共政策",false
 like,按讚,点赞,點讚,like,0.90,mainland-term,台灣社群互動術語,tech,exact,,,,true
-comment,留言,评论,評論,comment,0.90,mainland-term,台灣社群互動術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態",,"評論家,評論界",false
-reply,回覆,回复,回復,reply,0.85,mainland-term,台灣社群互動術語,tech,context_sensitive,"留言,評論,訊息,郵件,貼文,帖子,私訊,私信",,回復原狀,false
+comment,留言,评论,評論,comment,0.90,mainland-term,台灣社群互動術語,tech,context_sensitive,"貼文下方,帖子下方,留言區,留言欄,留言串",,"評論家,評論界,電影評論,書評,專欄評論",false
+reply,回覆,回复,回復,reply,0.85,mainland-term,台灣社群互動術語,tech,context_sensitive,"聊天,留言,評論,訊息,郵件,貼文,帖子,私訊,私信",,"回復原狀,回復健康,回復秩序,回復正常,回覆健康,回覆原狀,回覆秩序",false
 repost,轉發,转发,轉發,repost,0.85,mainland-term,台灣社群互動術語,tech,exact,,,,true
 retweet,轉推,转推,轉推,retweet,0.85,mainland-term,台灣Twitter術語,tech,exact,,,,true
-hashtag,標籤,话题标签,話題標籤,hashtag,0.85,mainland-term,台灣社群分類術語,tech,exact,,,,true
+hashtag,標籤,话题标签,話題標籤,hashtag,0.85,mainland-term,台灣社群分類術語,tech,context_sensitive,"#,貼文編輯器,社群發文欄",,"書中,文章分類,館藏",false
 tag,標記,标记,標記,tag,0.85,mainland-term,台灣社群功能術語,tech,exact,,,,true
 dm,私訊,私信,私信,DM,0.90,mainland-term,台灣社群通訊術語,tech,exact,,,,true
 group-chat,群組聊天,群聊,群聊,group chat,0.90,mainland-term,台灣社群通訊術語,tech,exact,,,,true
@@ -23,11 +23,11 @@ streaming,串流,流媒体,流媒體,streaming,0.90,mainland-term,台灣數位�
 video-call,視訊通話,视频通话,視頻通話,video call,0.90,mainland-term,台灣通訊功能術語,tech,exact,,,,true
 voice-call,語音通話,语音通话,語音通話,voice call,0.85,mainland-term,台灣通訊功能術語,tech,exact,,,,true
 emoji,表情符號,表情符号,表情符號,emoji,0.85,mainland-term,台灣數位表達術語,tech,exact,,,,true
-emoticon,表情符號,表情,表情,emoticon,0.85,mainland-term,台灣數位表達術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態,訊息,聊天,LINE,輸入",,,false
-sticker,貼圖,贴纸,貼紙,sticker,0.90,mainland-term,台灣數位表達術語,tech,exact,,,,true
-gif,動圖,动图,動圖,GIF,0.85,mainland-term,台灣數位媒體術語,tech,exact,,,,true
-meme,迷因,表情包,表情包,meme,0.85,mainland-term,台灣網路文化術語,tech,exact,,,,true
-viral,爆紅,病毒式传播,病毒式傳播,viral,0.85,mainland-term,台灣網路傳播術語,tech,exact,,,,true
+emoticon,表情符號,表情,表情,emoticon,0.85,mainland-term,台灣數位表達術語,tech,context_sensitive,"聊天輸入框,聊天工具列,表情選擇器,emoji 選單",,"照片裡,人物表情,臉部表情,面部表情",false
+sticker,貼圖,贴纸,貼紙,sticker,0.90,mainland-term,台灣數位表達術語,tech,context_sensitive,"聊天室,聊天介面,聊天界面,聊天視窗,LINE 訊息",,"實體,紙本,一包,撕下,包裝",false
+gif,動圖,动图,動圖,animated image,0.85,mainland-term,台灣數位媒體術語,tech,exact,,,,true
+meme,貼圖包,表情包,表情包,sticker pack,0.85,mainland-term,聊天用貼圖組，不是迷因,tech,context_sensitive,"聊天視窗,聊天界面,聊天介面,聊天,貼圖商店,表情商店,表情商城",,"迷因圖,網路迷因,網絡迷因",false
+viral,病毒式傳播,病毒式传播,病毒式傳播,viral spread,0.85,mainland-term,傳播方式，不表示已爆紅,tech,context_sensitive,"社群,社交媒體,短影音,內容行銷",,"疾病,疫情,傳染",false
 trending,熱門,热门,熱門,trending,0.85,mainland-term,台灣社群趨勢術語,tech,exact,,,,true
 trend,趨勢,趋势,趨勢,trend,0.85,mainland-term,台灣社群分析術語,tech,exact,,,,true
 influencer,網紅,网红,網紅,influencer,0.85,mainland-term,台灣社群行銷術語,tech,exact,,,,true
@@ -40,43 +40,43 @@ podcast,播客,播客,播客,podcast,0.85,mainland-term,台灣數位媒體術語
 channel,頻道,频道,頻道,channel,0.85,mainland-term,台灣媒體平台術語,tech,exact,,,,true
 subscribe,訂閱,订阅,訂閱,subscribe,0.85,mainland-term,台灣媒體功能術語,tech,exact,,,,true
 subscriber,訂閱者,订阅者,訂閱者,subscriber,0.85,mainland-term,台灣媒體用戶術語,tech,exact,,,,true
-unsubscribe,取消訂閱,退订,退訂,unsubscribe,0.90,mainland-term,台灣媒體功能術語,tech,exact,,,,true
+unsubscribe,取消訂閱,退订,退訂,unsubscribe,0.90,mainland-term,台灣媒體功能術語,tech,context_sensitive,"電子報,訂閱頻道,訂閱清單,頻道會員",,"住房,房間,飯店,機票,車票,旅館",false
 bell-notification,小鈴鐺,小铃铛,小鈴鐺,bell notification,0.85,mainland-term,台灣通知功能術語,tech,exact,,,,true
-algorithm,演算法,算法,算法,algorithm,0.95,mainland-term,台灣技術術語標準,tech,exact,,,,true
-engagement,互動率,互动率,互動率,engagement,0.85,mainland-term,台灣社群分析術語,tech,exact,,,,true
-reach,觸及率,覆盖率,覆蓋率,reach,0.85,mainland-term,台灣社群分析術語,tech,context_sensitive,"貼文,帖子,觸及,曝光,印象,粉專,廣告,社群,社區",,"測試覆蓋率,程式碼覆蓋率",false
-impression,曝光,印象,印象,impression,0.85,mainland-term,台灣廣告術語標準,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態,廣告,觸及,點擊",,"刻板印象,印象派,印象深刻",false
+algorithm,演算法,算法,算法,algorithm,0.95,mainland-term,台灣技術術語標準,tech,context_sensitive,"排序,搜尋,搜索,時間複雜度,空間複雜度,模型訓練,推薦,雜湊,哈希,軟體,軟件,程式,程序",,"計價,折扣,薪資,算術,這道題,這題",false
+engagement,互動率,互动率,互動率,engagement rate,0.85,mainland-term,台灣社群分析術語,tech,exact,,,,true
+reach,觸及率,覆盖率,覆蓋率,reach rate,0.85,mainland-term,台灣社群分析術語,tech,context_sensitive,"廣告後台,受眾分析,廣告成效,貼文洞察,社群成效",,"測試覆蓋率,程式碼覆蓋率,基地台,人口,網路覆蓋率,地圖,地區",false
+impression,曝光,印象,印象,impression,0.85,mainland-term,台灣廣告術語標準,tech,context_sensitive,"廣告投放,廣告成效,廣告後台,曝光次數","次數,總次數","刻板印象,印象派,印象深刻,我的印象",false
 insights,洞察報告,洞察,洞察,insights,0.85,mainland-term,台灣數據分析術語,tech,context_sensitive,"報告,數據分析,粉專,後台,觸及,曝光,印象",,洞察力,false
 metric,指標,指标,指標,metric,0.85,mainland-term,台灣數據分析術語,tech,exact,,,,true
 dashboard,儀表板,仪表盘,儀表盤,dashboard,0.85,mainland-term,台灣數據視覺化,tech,exact,,,,true
 content-creator,內容創作者,内容创作者,內容創作者,content creator,0.90,mainland-term,台灣社群職業術語,tech,exact,,,,true
 creator-economy,創作者經濟,创作者经济,創作者經濟,creator economy,0.90,mainland-term,台灣數位經濟術語,tech,exact,,,,true
-monetization,營利,变现,變現,monetization,0.90,mainland-term,台灣商業模式術語,tech,exact,,,,true
+monetization,營利,变现,變現,monetization,0.90,mainland-term,台灣商業模式術語,tech,context_sensitive,"創作者,廣告收益,頻道收益,廣告分潤,內容創作",,"資產,房產,現金,抵押品,庫存",false
 sponsorship,贊助,赞助,贊助,sponsorship,0.85,mainland-term,台灣商業合作術語,tech,exact,,,,true
 brand-partnership,品牌合作,品牌合作,品牌合作,brand partnership,0.85,mainland-term,台灣商業合作術語,tech,exact,,,,true
 affiliate-marketing,聯盟行銷,联盟营销,聯盟營銷,affiliate marketing,0.90,mainland-term,台灣數位行銷術語,tech,exact,,,,true
-sponsored-post,業配文,软文,軟文,sponsored post,0.90,mainland-term,台灣廣告內容術語,tech,exact,,,,true
+sponsored-post,業配文,软文,軟文,sponsored post,0.90,mainland-term,台灣廣告內容術語,tech,context_sensitive,"付費合作,贊助合作,商業合作,品牌贊助",,"沒有收取贊助,無酬,未收費,沒有付費",false
 advertisement,廣告,广告,廣告,advertisement,0.85,mainland-term,台灣商業推廣術語,tech,exact,,,,true
 ad-campaign,廣告活動,广告活动,廣告活動,ad campaign,0.85,mainland-term,台灣廣告行銷術語,tech,exact,,,,true
 target-audience,目標受眾,目标受众,目標受眾,target audience,0.90,mainland-term,台灣行銷策略術語,tech,exact,,,,true
 demographic,人口統計,人口统计,人口統計,demographic,0.85,mainland-term,台灣市場分析術語,tech,exact,,,,true
-community,社群,社区,社區,community,0.90,mainland-term,台灣網路群體術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態,開源,GitHub,Discord,論壇,開發者",,"社區大學,社區營造",false
+community,社群,社区,社區,community,0.90,mainland-term,台灣網路群體術語,tech,context_sensitive,"邀請連結,線上論壇,線上社群平台,Discord 伺服器,開源專案",,"社區大學,社區營造,社區居民,社區的居民,里長,管委會",false
 group,群組,群组,群組,group,0.85,mainland-term,台灣社群組織術語,tech,exact,,,,true
-page,粉絲專頁,主页,主頁,page,0.90,mainland-term,台灣Facebook術語,tech,exact,,,,true
+page,粉絲專頁,主页,主頁,page,0.90,mainland-term,台灣Facebook術語,tech,context_sensitive,"Facebook,臉書,粉專,Meta 商務套件",,"網站主頁,個人主頁,個人網站,首頁",false
 event,活動,活动,活動,event,0.85,mainland-term,台灣社群活動術語,tech,exact,,,,true
 quiz,測驗,测验,測驗,quiz,0.85,mainland-term,台灣互動功能術語,tech,exact,,,,true
 filter,濾鏡,滤镜,濾鏡,filter,0.85,mainland-term,台灣影像處理術語,tech,exact,,,,true
 ar-filter,AR濾鏡,AR滤镜,AR濾鏡,AR filter,0.90,mainland-term,台灣擴增實境術語,tech,exact,,,,true
 lens,鏡頭,镜头,鏡頭,lens,0.85,mainland-term,台灣相機功能術語,tech,exact,,,,true
-boomerang,迴力鏢,回旋镖,迴旋鏢,boomerang,0.85,mainland-term,台灣Instagram功能,tech,exact,,,,true
-reel,連續短片,短视频,短視頻,reel,0.90,mainland-term,台灣Instagram功能,tech,exact,,,,true
-shorts,短影音,短视频,短視頻,shorts,0.90,mainland-term,台灣YouTube功能,tech,exact,,,,true
-highlight,精選,高光,高光,highlight,0.85,mainland-term,台灣社群功能術語,tech,exact,,,,true
-archive,封存,归档,歸檔,archive,0.90,mainland-term,台灣社群功能術語,tech,exact,,,,true
-saved,已儲存,收藏,收藏,saved,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,"貼文,帳號,社群,Facebook,臉書,Instagram,IG,YouTube,Twitter,推特,Threads,TikTok,抖音,微博,按讚,追蹤,分享,直播,網紅,動態,書籤,瀏覽器",,"收藏家,收藏品,典藏",false
+boomerang,迴力鏢,回旋镖,迴旋鏢,boomerang,0.85,mainland-term,僅提示指定術語表的道具名稱,tech,context_sensitive,"術語表,道具清單",,"Instagram,IG,Boomerang,飛回來",false
+reel,Reels 分頁,短视频分页,短視頻分頁,Reels tab,0.90,mainland-term,台灣Instagram功能,tech,context_sensitive,"Instagram,IG",,"YouTube,一般短視頻",false
+shorts,Shorts 分頁,短视频分页,短視頻分頁,Shorts tab,0.90,mainland-term,台灣YouTube功能,tech,context_sensitive,YouTube,,"Instagram,一般短視頻",false
+highlight,精選,高光,高光,highlight,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,"Instagram,限時動態",,"光照,攝影,亮部,曝光,陰影,反射",false
+archive,封存,归档,歸檔,archive,0.90,mainland-term,台灣社群功能術語,tech,context_sensitive,"Instagram 貼文,把貼文,把限時動態,將貼文,將限時動態",,"病歷,文書,公文,檔案管理",false
+saved,已儲存,收藏,收藏,saved,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,"貼文選單,書籤選單,已儲存分頁",,"收藏家,收藏品,典藏,我收藏的,收藏郵票",false
 bookmark-social,書籤,书签,書籤,bookmark,0.85,mainland-term,台灣社群功能術語,tech,exact,,,,true
-explore,探索,发现,發現,explore,0.85,mainland-term,台灣社群功能術語,tech,exact,,,,true
-discover,發現,发现,發現,discover,0.85,mainland-term,台灣社群功能術語,tech,exact,,,,true
+explore,探索,发现,發現,explore,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,Instagram,"分頁,頁籤,標籤,按鈕","發現新物種,發現問題,新證據",false
+discover,發現,发现,發現,discover,0.85,mainland-term,台灣社群功能術語,tech,context_sensitive,,"新物種,新證據,問題,線索","分頁,頁籤,標籤,按鈕",false
 recommendation,推薦,推荐,推薦,recommendation,0.85,mainland-term,台灣內容推送術語,tech,exact,,,,true
 suggested,建議,建议,建議,suggested,0.85,mainland-term,台灣內容推送術語,tech,exact,,,,true
 privacy,隱私,隐私,隱私,privacy,0.85,mainland-term,台灣資安設定術語,tech,exact,,,,true
@@ -85,7 +85,7 @@ block,封鎖,拉黑,拉黑,block,0.90,mainland-term,台灣社群管理術語,tec
 unblock,解除封鎖,解除拉黑,解除拉黑,unblock,0.90,mainland-term,台灣社群管理術語,tech,exact,,,,true
 mute,靜音,静音,靜音,mute,0.85,mainland-term,台灣社群管理術語,tech,exact,,,,true
 unmute,取消靜音,取消静音,取消靜音,unmute,0.85,mainland-term,台灣社群管理術語,tech,exact,,,,true
-report,檢舉,举报,舉報,report,0.90,mainland-term,台灣社群管理術語,tech,exact,,,,true
+report,檢舉,举报,舉報,report,0.90,mainland-term,台灣社群管理術語,tech,context_sensitive,"貼文選單,留言選單,貼文右上角,社群平台檢舉",,"警察,警方,市警局,派出所,違法事證,內部舉報",false
 flag,標記,标记,標記,flag,0.85,mainland-term,台灣內容管理術語,tech,exact,,,,true
 spam,垃圾訊息,垃圾信息,垃圾信息,spam,0.90,mainland-term,台灣內容分類術語,tech,exact,,,,true
 fake-news,假新聞,假新闻,假新聞,fake news,0.90,mainland-term,台灣資訊判別術語,tech,exact,,,,true
@@ -94,3 +94,5 @@ verification,驗證,验证,驗證,verification,0.85,mainland-term,台灣帳號�
 verified-account,認證帳號,认证账号,認證賬號,verified account,0.90,mainland-term,台灣帳號類型術語,tech,exact,,,,true
 blue-tick,藍勾勾,蓝V,藍V,blue tick,0.85,mainland-term,台灣認證標記術語,tech,exact,,,,true
 badge,徽章,徽章,徽章,badge,0.80,mainland-term,台灣認證標記術語,tech,exact,,,,true
+like-normalized,按讚,点赞,點贊,like,0.90,mainland-term,台灣社群互動術語,tech,exact,,,,true
+short-video,短影音,短视频,短視頻,short video,0.90,mainland-term,未指明平台功能時使用一般短影音用語,tech,exact,,,,true
