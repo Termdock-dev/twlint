@@ -49,14 +49,14 @@ driver,驅動程式,驱动程序,驅動程序,driver,0.90,mainland-term,台灣�
 register,暫存器,寄存器,寄存器,register,0.90,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 bus,匯流排,总线,總線,bus,0.90,mainland-term,台灣電腦架構標準,tech,exact,,,,true
 bandwidth,頻寬,带宽,帶寬,bandwidth,0.95,mainland-term,台灣網路技術標準,tech,exact,,,,true
-storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,context_sensitive,"配置,分配,分區,虛擬機",,"存儲設備,存儲資料,存儲檔案,設備容量",false
+storage,儲存體,存储,存儲,storage,0.90,mainland-term,台灣儲存技術標準,tech,exact,,,,false
 raid,磁碟陣列,磁盘阵列,磁盤陣列,RAID,0.90,mainland-term,台灣儲存技術標準,tech,context_sensitive,"RAID 0,RAID 1,RAID 5,RAID 6,RAID 10,RAID 級別",,"不採用 RAID,未採用 RAID,未使用 RAID",false
 nas,網路附接儲存,网络附加存储,網絡附加存儲,NAS,0.90,mainland-term,台灣儲存設備標準,tech,exact,,,,true
-laser,雷射,激光,激光,laser,0.95,mainland-term,台灣光學技術標準,tech,context_sensitive,"高功率,二氧化碳,光纖,半導體,切割機,測距",,"或稱,又稱,別名,引文,原文,激光雷達",false
+laser,雷射,激光,激光,laser,0.95,mainland-term,台灣光學技術標準,tech,exact,,,"或稱,又稱,別名,引文,原文,激光雷達",true
 sensor,感測器,传感器,傳感器,sensor,0.90,mainland-term,台灣感測裝置標準,tech,exact,,,,true
 actuator,致動器,执行器,執行器,actuator,0.85,mainland-term,台灣控制元件標準,tech,context_sensitive,"馬達,電機,閥門,汽缸,液壓,氣動",,"程式執行器,任務執行器,工作執行器,測試執行器",false
 mems,微機電系統,微机电系统,微機電系統,MEMS,0.90,mainland-term,台灣微型技術標準,tech,exact,,,,true
-lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,context_sensitive,"自駕,點雲,測距,光學感測,車用,車載,掃描,搭載",,"或稱,又稱,別名,引文,原文",false
+lidar,光達,激光雷达,激光雷達,LiDAR,0.85,mainland-term,台灣感測技術標準,tech,exact,,,"或稱,又稱,別名,引文,原文",true
 radar,雷達,雷达,雷達,radar,0.80,mainland-term,台灣感測技術標準,tech,exact,,,,true
 battery,電池,电池,電池,battery,0.85,mainland-term,台灣電源技術標準,tech,exact,,,,true
 lithium-battery,鋰電池,锂电池,鋰電池,lithium battery,0.85,mainland-term,台灣電池技術標準,tech,exact,,,,true

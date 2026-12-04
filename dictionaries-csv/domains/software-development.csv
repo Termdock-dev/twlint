@@ -32,7 +32,7 @@ implement,實作,实现,實現,implement,0.90,mainland-term,台灣軟體開發�
 import,匯入,导入,導入,import,0.90,mainland-term,台灣程式開發標準,tech,context_sensitive,"CSV,JSON,Excel,Python 模組,JavaScript 模組,匯入精靈",,"離子,皮膚,美容,導入新系統,導入資料庫,導入軟體,導入軟件,產品導入",false
 inheritance,繼承,继承,繼承,inheritance,0.85,mainland-term,台灣物件導向標準,tech,exact,,,,true
 instance,實體,实例,實例,instance,0.90,mainland-term,台灣物件導向標準,tech,context_sensitive,"類別,物件,class,建立,new,建構子,虛擬機,EC2,容器,伺服器,資料庫",,"舉例,例如,案例,實例化,用實例",false
-interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,context_sensitive,"API,SDK,程式,回呼,公開方法",,"水管,管線,螺紋,管道,接頭,焊接",false
+interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,exact,,,"水管,管線,螺紋,管道,接頭,焊接",false
 invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
 iterate,疊代,迭代,迭代,iterate,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"迭代法,牛頓迭代",false
 library,程式庫,程序库,程序庫,library,0.95,mainland-term,台灣軟體開發標準,tech,exact,,,,true
@@ -59,7 +59,7 @@ repository,版本庫,仓库,倉庫,repository,0.90,mainland-term,台灣版本控
 merge,合併,合并,合併,merge,0.85,mainland-term,台灣版本控制標準,tech,exact,,,,true
 pull-request,拉取請求,拉取请求,拉取請求,pull request,0.90,mainland-term,台灣協作開發標準,tech,exact,,,,true
 robustness,穩健性,鲁棒性,魯棒性,robustness,0.95,mainland-term,台灣標準意譯,tech,exact,,,,true
-rollback,復原,回滚,回滾,rollback,0.90,mainland-term,台灣版本控制標準,tech,context_sensitive,"SQL,資料庫交易,交易失敗,交易中止,ROLLBACK",,"版本發佈,版本發布,部署",false
+rollback,復原,回滚,回滾,rollback,0.90,mainland-term,台灣版本控制標準,tech,exact,,,,false
 unit-test,單元測試,单元测试,單元測試,unit test,0.90,mainland-term,台灣測試標準,tech,exact,,,,true
 integration-test,整合測試,集成测试,集成測試,integration test,0.90,mainland-term,台灣測試標準,tech,exact,,,,true
 regression-test,迴歸測試,回归测试,回歸測試,regression test,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"引用原文,測試名稱",false

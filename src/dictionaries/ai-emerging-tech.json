@@ -2550,19 +2550,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2577,19 +2567,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2604,19 +2584,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",
@@ -2631,19 +2601,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣感測技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
+      "match_type": "exact",
+      "autofix_safe": true,
       "context": {
-        "before": [
-          "自駕",
-          "點雲",
-          "測距",
-          "光學感測",
-          "車用",
-          "車載",
-          "掃描",
-          "搭載"
-        ],
         "exclude": [
           "或稱",
           "又稱",

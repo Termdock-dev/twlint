@@ -1390,48 +1390,16 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "聊天用貼圖組，不是迷因",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "聊天視窗",
-          "聊天界面",
-          "聊天介面",
-          "聊天",
-          "貼圖商店",
-          "表情商店",
-          "表情商城"
-        ],
-        "exclude": [
-          "迷因圖",
-          "網路迷因",
-          "網絡迷因"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "表情包_meme": {
       "taiwan": "貼圖包",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "聊天用貼圖組，不是迷因",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "聊天視窗",
-          "聊天界面",
-          "聊天介面",
-          "聊天",
-          "貼圖商店",
-          "表情商店",
-          "表情商城"
-        ],
-        "exclude": [
-          "迷因圖",
-          "網路迷因",
-          "網絡迷因"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "病毒式传播": {
       "taiwan": "病毒式傳播",
@@ -2584,88 +2552,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "付費合作",
-          "贊助合作",
-          "商業合作",
-          "品牌贊助"
-        ],
-        "exclude": [
-          "沒有收取贊助",
-          "無酬",
-          "未收費",
-          "沒有付費"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "软文_sponsored_post": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "付費合作",
-          "贊助合作",
-          "商業合作",
-          "品牌贊助"
-        ],
-        "exclude": [
-          "沒有收取贊助",
-          "無酬",
-          "未收費",
-          "沒有付費"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "軟文": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "付費合作",
-          "贊助合作",
-          "商業合作",
-          "品牌贊助"
-        ],
-        "exclude": [
-          "沒有收取贊助",
-          "無酬",
-          "未收費",
-          "沒有付費"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "軟文_sponsored_post": {
       "taiwan": "業配文",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣廣告內容術語",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "付費合作",
-          "贊助合作",
-          "商業合作",
-          "品牌贊助"
-        ],
-        "exclude": [
-          "沒有收取贊助",
-          "無酬",
-          "未收費",
-          "沒有付費"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "广告": {
       "taiwan": "廣告",

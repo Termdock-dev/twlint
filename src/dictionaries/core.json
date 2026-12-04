@@ -1322,46 +1322,16 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Git",
-          "git clone",
-          "原始碼",
-          "源代碼"
-        ],
-        "exclude": [
-          "克隆羊",
-          "動物克隆",
-          "生物克隆",
-          "細胞",
-          "胚胎"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "克隆_clone": {
       "taiwan": "複製",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣版本控制標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "Git",
-          "git clone",
-          "原始碼",
-          "源代碼"
-        ],
-        "exclude": [
-          "克隆羊",
-          "動物克隆",
-          "生物克隆",
-          "細胞",
-          "胚胎"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "代码": {
       "taiwan": "程式碼",
@@ -1612,16 +1582,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣平行處理標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "執行緒",
-          "線程",
-          "排程",
-          "交錯執行",
-          "非同步"
-        ],
         "exclude": [
           "併發症",
           "並行性",
@@ -1634,16 +1597,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣平行處理標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "執行緒",
-          "線程",
-          "排程",
-          "交錯執行",
-          "非同步"
-        ],
         "exclude": [
           "併發症",
           "並行性",
@@ -1656,16 +1612,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣平行處理標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "執行緒",
-          "線程",
-          "排程",
-          "交錯執行",
-          "非同步"
-        ],
         "exclude": [
           "併發症",
           "並行性",
@@ -1678,16 +1627,9 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣平行處理標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "執行緒",
-          "線程",
-          "排程",
-          "交錯執行",
-          "非同步"
-        ],
         "exclude": [
           "併發症",
           "並行性",
@@ -3850,52 +3792,16 @@
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣資訊處理標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "聯絡",
-          "聯系",
-          "帳戶基本",
-          "詳細",
-          "設定檔",
-          "聯繫"
-        ],
-        "exclude": [
-          "一則",
-          "傳來",
-          "留言",
-          "簡訊",
-          "回覆",
-          "收件匣"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "信息_info": {
       "taiwan": "資訊",
       "confidence": 0.85,
       "category": "mainland-term",
       "reason": "台灣資訊處理標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "聯絡",
-          "聯系",
-          "帳戶基本",
-          "詳細",
-          "設定檔",
-          "聯繫"
-        ],
-        "exclude": [
-          "一則",
-          "傳來",
-          "留言",
-          "簡訊",
-          "回覆",
-          "收件匣"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "继承": {
       "taiwan": "繼承",
@@ -4070,16 +3976,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "API",
-          "SDK",
-          "程式",
-          "回呼",
-          "公開方法"
-        ],
         "exclude": [
           "水管",
           "管線",
@@ -4095,16 +3994,9 @@
       "confidence": 0.95,
       "category": "mainland-term",
       "reason": "台灣軟體設計標準",
-      "match_type": "context_sensitive",
+      "match_type": "exact",
       "autofix_safe": false,
       "context": {
-        "before": [
-          "API",
-          "SDK",
-          "程式",
-          "回呼",
-          "公開方法"
-        ],
         "exclude": [
           "水管",
           "管線",
@@ -6514,88 +6406,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存储_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存儲": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "存儲_storage": {
       "taiwan": "儲存體",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣儲存技術標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "配置",
-          "分配",
-          "分區",
-          "虛擬機"
-        ],
-        "exclude": [
-          "存儲設備",
-          "存儲資料",
-          "存儲檔案",
-          "設備容量"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "字符串": {
       "taiwan": "字串",
@@ -7022,104 +6858,32 @@
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣多媒體標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "上傳",
-          "影片剪輯",
-          "影片播放",
-          "剪接",
-          "錄製",
-          "播放"
-        ],
-        "exclude": [
-          "通話",
-          "視訊",
-          "會議",
-          "視頻信號",
-          "視頻訊號",
-          "即時視頻"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "视频_video": {
       "taiwan": "影片",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣多媒體標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "上傳",
-          "影片剪輯",
-          "影片播放",
-          "剪接",
-          "錄製",
-          "播放"
-        ],
-        "exclude": [
-          "通話",
-          "視訊",
-          "會議",
-          "視頻信號",
-          "視頻訊號",
-          "即時視頻"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "視頻": {
       "taiwan": "影片",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣多媒體標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "上傳",
-          "影片剪輯",
-          "影片播放",
-          "剪接",
-          "錄製",
-          "播放"
-        ],
-        "exclude": [
-          "通話",
-          "視訊",
-          "會議",
-          "視頻信號",
-          "視頻訊號",
-          "即時視頻"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "視頻_video": {
       "taiwan": "影片",
       "confidence": 0.9,
       "category": "mainland-term",
       "reason": "台灣多媒體標準",
-      "match_type": "context_sensitive",
-      "autofix_safe": false,
-      "context": {
-        "before": [
-          "上傳",
-          "影片剪輯",
-          "影片播放",
-          "剪接",
-          "錄製",
-          "播放"
-        ],
-        "exclude": [
-          "通話",
-          "視訊",
-          "會議",
-          "視頻信號",
-          "視頻訊號",
-          "即時視頻"
-        ]
-      }
+      "match_type": "exact",
+      "autofix_safe": false
     },
     "视图": {
       "taiwan": "檢視",
