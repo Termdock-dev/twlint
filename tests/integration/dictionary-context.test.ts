@@ -88,6 +88,29 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await replacementsIn(text)).toContain(replacement)
   })
 
+  // 這些詞在台灣沒有正當用法，建議詞只適合其中一義時也要報（不自動改），不能靠領域語境才比對
+  it.each([
+    ['這段視頻很好看。', '影片'],
+    ['請把信息寄給我。', '資訊'],
+    ['這支激光筆很亮。', '雷射'],
+    ['他買了一台磁盤陣列。', '磁碟'],
+    ['把圖示拖到程序塢。', 'Dock'],
+    ['設定網絡鉤子。', '網路'],
+    ['部署失敗就回滾。', '復原'],
+    ['修改註冊表。', '登錄'],
+    ['先粘貼文字。', '貼上'],
+    ['加入收藏夾。', '書籤'],
+    ['存儲空間不足。', '儲存體'],
+    ['他傳了表情包。', '貼圖包'],
+    ['這篇是軟文。', '業配文'],
+    ['系統的併發性。', '並行性'],
+    ['這是克隆羊。', '複製'],
+    ['這個接口壞了。', '介面'],
+    ['車上的激光雷達。', '光達']
+  ])('flags mainland-only terms without a domain cue: %s', async (text, replacement) => {
+    expect(await replacementsIn(text)).toContain(replacement)
+  })
+
   it('does not report any built-in Taiwan suggestion as a mainland term', async () => {
     const taiwanTerms = new Set(
       [...built.values()].flatMap(dict => Object.values(dict.lookup).map(entry => entry.taiwan))
