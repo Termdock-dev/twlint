@@ -121,6 +121,13 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await replacementsIn(text)).toContain(replacement)
   })
 
+  // 排除線索同樣要認得大陸寫法：驅動程式／驅動程序
+  it.each([
+    ['光盤驅動器需要安裝驅動程序', '磁碟機']
+  ])('reads exclude cues in mainland spelling: %s', async (text, replacement) => {
+    expect(await replacementsIn(text)).not.toContain(replacement)
+  })
+
   // 建議詞只對其中一義，所以只提示、不自動改
   it.each([
     ['實驗室保存克隆羊的樣本', '複製'],
