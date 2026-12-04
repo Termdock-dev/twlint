@@ -134,18 +134,13 @@ describe('Conservative context for general-usage terms (all built-in dictionarie
     expect(await rule.fix(text)).toBe(text)
   })
 
-  it('does not report any built-in Taiwan suggestion as a mainland term', async () => {
-    const taiwanTerms = new Set(
-      [...built.values()].flatMap(dict => Object.values(dict.lookup).map(entry => entry.taiwan))
-    )
-    expect(taiwanTerms.size).toBeGreaterThan(0)
-    const flagged: string[] = []
-    for (const term of [...taiwanTerms].sort()) {
-      const suggestions = await replacementsIn(term)
-      if (suggestions.length > 0) flagged.push(`${term} → ${suggestions.join(', ')}`)
+  // 全部建議詞的檢查在 dict:build（tools/dict-self-check.ts）；這裡固定列出曾經被報的建議詞
+  it.each(['雜湊函數', '函數式程式設計', '倉庫', '裝置管理員', '工作管理員'])(
+    'does not report the built-in Taiwan suggestion %s as a mainland term',
+    async term => {
+      expect(await replacementsIn(term)).toEqual([])
     }
-    expect(flagged).toEqual([])
-  })
+  )
 
   it.each([
     ['API 回傳錯誤代碼', '程式碼'],

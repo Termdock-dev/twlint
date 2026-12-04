@@ -10,6 +10,7 @@ import {
   parseCSV, compileRows, buildDictionary, mainlandSpellings, withMainlandCues, type CSVRow
 } from '../src/core/dictionary-compiler.js'
 import { findInconsistentEntries, findAutofixedContextRows } from './dict-consistency.js'
+import { findFlaggedSuggestions } from './dict-self-check.js'
 
 // 詞庫版本跟著套件版本，發布時不用另外同步
 const PACKAGE_VERSION: string = JSON.parse(
@@ -53,6 +54,11 @@ class DictBuilder {
 
     // 建構索引文件
     await this.generateIndex()
+
+    const flagged = await findFlaggedSuggestions(this.outputDir, [...this.builtNames])
+    if (flagged.length > 0) {
+      throw new Error(`台灣建議詞本身被詞庫報成大陸用語:\n  ${flagged.join('\n  ')}`)
+    }
 
     console.log('✅ 詞庫建構完成！')
   }
