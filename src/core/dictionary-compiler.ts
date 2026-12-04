@@ -99,15 +99,19 @@ export function mainlandSpellings(rows: CSVRow[]): Map<string, string[]> {
 
 export function withMainlandCues(entry: DictEntry, spellings: Map<string, string[]>): DictEntry {
   if (!entry.context) return entry
+  // 含有詞條本身的寫法不補：排除「並行性」補成「併發性」會讓 併發性 這列排除自己
   const expand = (cues: string[]): string[] =>
-    [...new Set(cues.flatMap(cue => [cue, ...(spellings.get(cue) ?? [])]))]
-  const { before, after } = entry.context
+    [...new Set(cues.flatMap(cue => [
+      cue,
+      ...(spellings.get(cue) ?? []).filter(spelling => !spelling.includes(entry.china_traditional))
+    ]))]
+  const { before, after, exclude } = entry.context
   return {
     ...entry,
     context: {
-      ...entry.context,
       ...(before && { before: expand(before) }),
-      ...(after && { after: expand(after) })
+      ...(after && { after: expand(after) }),
+      ...(exclude && { exclude: expand(exclude) })
     }
   }
 }
