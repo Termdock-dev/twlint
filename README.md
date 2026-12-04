@@ -80,12 +80,12 @@ example.md
     3:17  ✖ error  簡體字 '进' 建議使用繁體字 '進'  simplified-chars
     2:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
     3:3   ⚠ warning  大陸用語 '軟件' 建議使用臺灣用語 '軟體'  mainland-terms
-    3:6   ⚠ warning  大陸用語 '質量' 建議使用臺灣用語 '品質'  mainland-terms
-    3:19  ⚠ warning  大陸用語 '算法' 建議使用臺灣用語 '演算法'  mainland-terms
+    3:6   ⚠ warning  可能的大陸用語 '質量' 建議使用臺灣用語 '品質' (請確認語境)  mainland-terms
+    3:19  ℹ info  可能的大陸用語 '算法' 建議使用臺灣用語 '演算法' (請確認語境)  mainland-terms
 
-✖ 14 problems (10 errors, 4 warnings)
+✖ 13 problems (10 errors, 3 warnings)
 
-  14 problems potentially fixable with the `--fix` option.
+  13 problems potentially fixable with the `--fix` option.
 ```
 
 `twlint check example.md --fix` 之後：
@@ -93,10 +93,10 @@ example.md
 ```markdown
 <!-- 以下為示範用簡體字內容 -->
 # 軟體開發項目
-這個軟體的品質很好，我們使用了先進的演算法。
+這個軟體的品質很好，我們使用了先進的算法。
 ```
 
-「項目」在台灣也有正當用法，預設詞庫不會自動改；需要時用語境規則或領域詞庫處理。「質量」在台灣只指物理的質量，不在物理語境時會改成「品質」。
+「項目」在台灣也有正當用法，預設詞庫不會自動改；需要時用語境規則或領域詞庫處理。「質量」在台灣指物理的質量，前後文出現產品、軟體、服務這類詞時才改成「品質」。「算法」也可以指一般的計算方式（這題有三種算法），所以只提示、不自動改。
 
 ### 程式碼檢查
 
