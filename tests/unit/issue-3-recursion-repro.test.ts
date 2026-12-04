@@ -15,7 +15,8 @@ describe('Issue #3: Partial Loop / Recursion Regression', () => {
     })
 
     it('should not flag "演算法" just because it contains "算法"', async () => {
-        const text = '我們使用演算法來解決問題。'
+        // 帶「排序」線索，算法的語境條件成立，才測得到「演算法」內部不被拆出
+        const text = '我們用排序演算法來解決問題。'
         const issues = await rule.check(text)
 
         // Since we don't have index/length in Issue interface easily available without casting,
