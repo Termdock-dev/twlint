@@ -9,7 +9,7 @@ import Papa from 'papaparse'
 import { Command } from 'commander'
 import chalk from 'chalk'
 import { findCSVProblems, parseCSV } from '../src/core/dictionary-compiler.js'
-import { findInconsistentEntries, type ConsistencyRow } from './dict-consistency.js'
+import { findInconsistentEntries, findAutofixedContextRows, type ConsistencyRow } from './dict-consistency.js'
 
 // 使用者提供的任意 CSV：欄名不固定，convert / merge 再自動對應到標準欄位
 type RawRow = Record<string, string>
@@ -298,6 +298,13 @@ async function main() {
       if (inconsistent.length > 0) {
         console.error(chalk.red('❌ 同一詞條在不同 CSV 的比對設定不一致:'))
         inconsistent.forEach(line => console.error(`  - ${line}`))
+        process.exitCode = 1
+      }
+
+      const autofixed = findAutofixedContextRows(rows)
+      if (autofixed.length > 0) {
+        console.error(chalk.red('❌ 語境敏感詞不能自動修正:'))
+        autofixed.forEach(line => console.error(`  - ${line}`))
         process.exitCode = 1
       }
     })

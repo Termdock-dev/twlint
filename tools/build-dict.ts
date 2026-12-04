@@ -9,7 +9,7 @@ import type { DictEntry, CompiledDict } from '../src/types.js'
 import {
   parseCSV, compileRows, buildDictionary, mainlandSpellings, withMainlandCues, type CSVRow
 } from '../src/core/dictionary-compiler.js'
-import { findInconsistentEntries } from './dict-consistency.js'
+import { findInconsistentEntries, findAutofixedContextRows } from './dict-consistency.js'
 
 // 詞庫版本跟著套件版本，發布時不用另外同步
 const PACKAGE_VERSION: string = JSON.parse(
@@ -75,6 +75,10 @@ class DictBuilder {
     const inconsistent = findInconsistentEntries(rows)
     if (inconsistent.length > 0) {
       throw new Error(`同一詞條在不同 CSV 的比對設定不一致:\n  ${inconsistent.join('\n  ')}`)
+    }
+    const autofixed = findAutofixedContextRows(rows)
+    if (autofixed.length > 0) {
+      throw new Error(`語境敏感詞不能自動修正:\n  ${autofixed.join('\n  ')}`)
     }
   }
 

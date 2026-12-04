@@ -33,3 +33,10 @@ export function findInconsistentEntries(rows: ConsistencyRow[]): string[] {
     .filter(([, group]) => new Set(group.map(matchSignature)).size > 1)
     .map(([key, group]) => `${key}: ${group.map(row => `${row.file}#${row.id}`).join(', ')}`)
 }
+
+// 語境敏感詞靠前後文猜詞義，猜錯時不能直接改掉原文，只能提示（CONTRIBUTING.md「提交前檢查」）
+export function findAutofixedContextRows(rows: (ConsistencyRow & { autofix_safe?: string })[]): string[] {
+  return rows
+    .filter(row => row.match_type === 'context_sensitive' && row.autofix_safe === 'true')
+    .map(row => `${row.file}#${row.id}: context_sensitive 的 autofix_safe 必須是 false`)
+}
