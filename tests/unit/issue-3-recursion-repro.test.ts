@@ -32,7 +32,7 @@ describe('Issue #3: Partial Loop / Recursion Regression', () => {
     })
 
     it('should correctly flag "算法" when it stands alone', async () => {
-        const text = '這個算法效率很高。'
+        const text = '這個排序的算法效率很高。'
         const issues = await rule.check(text)
 
         expect(issues).toHaveLength(1)
