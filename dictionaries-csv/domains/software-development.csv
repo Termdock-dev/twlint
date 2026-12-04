@@ -10,7 +10,7 @@ binary,二進位,二进制,二進制,binary numeral system,0.90,mainland-term,�
 boolean,布林,布尔,布爾,boolean,0.95,mainland-term,台灣程式語言標準,tech,exact,,,,true
 byte,位元組,字节,字節,byte,0.95,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 cache,快取,缓存,緩存,cache,0.90,mainland-term,台灣系統效能標準,tech,exact,,,,true
-call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
+call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧,函數",,"人力,物資,車輛,資金,預算",false
 callback,回呼,回调,回調,callback,0.85,mainland-term,台灣非同步程式設計,tech,exact,,,,true
 character,字元,字符,字符,character,0.90,mainland-term,台灣文字處理標準,tech,exact,,,,true
 code,程式碼,代码,代碼,code,0.95,mainland-term,台灣軟體開發標準,tech,context_sensitive,"原始碼,源碼,編寫,撰寫,提交,審查,JavaScript,TypeScript,Python",,"國家代碼,航空公司代碼,郵遞區號,錯誤代碼,狀態代碼,商品代碼",false
@@ -19,12 +19,12 @@ compiler,編譯器,编译器,編譯器,compiler,0.95,mainland-term,台灣程式�
 component,組件,组件,組件,component,0.85,mainland-term,台灣軟體架構標準,tech,exact,,,,true
 constructor,建構子,构造函数,構造函數,constructor,0.90,mainland-term,台灣物件導向標準,tech,exact,,,,true
 debug,除錯,调试,調試,debug,0.90,mainland-term,台灣程式開發標準,tech,exact,,,,true
-default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,context_sensitive,"設定,參數,初始值,偏好設定,組態,配置文件",,"默認這項安排,默認了這項安排,默認事實,默認了事實",false
+default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,context_sensitive,"設定,參數,初始值,偏好設定,組態,配置文件,設置",,"默認這項安排,默認了這項安排,默認事實,默認了事實",false
 definition,定義,定义,定義,definition,0.80,mainland-term,台灣程式語言標準,tech,exact,,,,true
 dependency-injection,依賴注入,依赖注入,依賴注入,dependency injection,0.90,mainland-term,台灣設計模式標準,tech,exact,,,,true
 exception,例外,异常,異常,exception,0.90,mainland-term,台灣錯誤處理標準,tech,context_sensitive,"try,catch,throw,捕捉,拋出",,"異常流量,異常登入,出血,反應,症狀,細胞,檢查,體溫",false
 field,欄位,字段,字段,field,0.90,mainland-term,台灣資料庫標準,tech,exact,,,,true
-function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,context_sensitive,"宣告,呼叫,參數列,傳入參數,JavaScript,Python,TypeScript",,"數學,極限,導數,雜湊函數,函數式程式設計,三角函數,連續函數",false
+function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,context_sensitive,"宣告,呼叫,參數列,傳入參數,JavaScript,Python,TypeScript,調用",,"數學,極限,導數,雜湊函數,函數式程式設計,三角函數,連續函數",false
 global,全域,全局,全局,global,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,,"變數,變量,作用域,命名空間,常數,常量","掌握全局,大局,局勢,戰略",false
 handler,處理器,处理器,處理器,handler,0.85,mainland-term,台灣程式設計標準,tech,exact,,,,true
 hash,雜湊,哈希,哈希,hash,0.90,mainland-term,台灣密碼學標準,tech,context_sensitive,"雜湊,MD5,SHA,演算法,函數,函式",,哈希姆,false
@@ -33,7 +33,7 @@ import,匯入,导入,導入,import,0.90,mainland-term,台灣程式開發標準,t
 inheritance,繼承,继承,繼承,inheritance,0.85,mainland-term,台灣物件導向標準,tech,exact,,,,true
 instance,實體,实例,實例,instance,0.90,mainland-term,台灣物件導向標準,tech,context_sensitive,"類別,物件,class,建立,new,建構子,虛擬機,EC2,容器,伺服器,資料庫",,"舉例,例如,案例,實例化,用實例",false
 interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,exact,,,"水管,管線,螺紋,管道,接頭,焊接",false
-invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
+invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧,函數",,"人力,物資,車輛,資金,預算",false
 iterate,疊代,迭代,迭代,iterate,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"迭代法,牛頓迭代",false
 library,程式庫,程序库,程序庫,library,0.95,mainland-term,台灣軟體開發標準,tech,exact,,,,true
 loop,迴圈,循环,循環,loop,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"for,while,break,函式,變數,陣列,遞迴,程式碼,迭代,條件",,"血液,經濟,生態,利用,往復",false

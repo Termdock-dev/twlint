@@ -6,7 +6,9 @@
 import { readFile, writeFile, readdir, mkdir, rm } from 'fs/promises'
 import { join, basename } from 'path'
 import type { DictEntry, CompiledDict } from '../src/types.js'
-import { parseCSV, compileRows, buildDictionary, type CSVRow } from '../src/core/dictionary-compiler.js'
+import {
+  parseCSV, compileRows, buildDictionary, mainlandSpellings, withMainlandCues, type CSVRow
+} from '../src/core/dictionary-compiler.js'
 import { findInconsistentEntries } from './dict-consistency.js'
 
 // 詞庫版本跟著套件版本，發布時不用另外同步
@@ -23,12 +25,14 @@ class DictBuilder {
   private readonly domainsDir = join(process.cwd(), 'dictionaries-csv', 'domains')
   private readonly outputDir = join(process.cwd(), 'src', 'dictionaries')
   private readonly builtNames = new Set<string>()
+  private cueSpellings = new Map<string, string[]>()
 
   async buildAll(): Promise<void> {
     console.log('🔨 開始建構 TWLint 詞庫...')
 
     const rows = await this.readAllRows()
     this.checkConsistency(rows)
+    this.cueSpellings = mainlandSpellings(rows)
 
     // 確保輸出目錄存在
     await mkdir(this.outputDir, { recursive: true })
@@ -257,7 +261,8 @@ class DictBuilder {
     for (const csvFile of csvFiles) {
       entries.push(...compileRows(await readCSVRows(csvFile), csvFile))
     }
-    return buildDictionary(entries, name, PACKAGE_VERSION)
+    const withCues = entries.map(entry => withMainlandCues(entry, this.cueSpellings))
+    return buildDictionary(withCues, name, PACKAGE_VERSION)
   }
 
   private async saveDict(dict: CompiledDict, name: string): Promise<void> {
