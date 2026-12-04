@@ -5,6 +5,21 @@ All notable changes to TWLint will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.5.3] - 2026-12-04
+
+### Fixed
+- 一般台灣中文不再被報成大陸用語或被 `--fix` 改壞：恆星的質量、法院核發搜索票、智能障礙、請計算函數的極限、大樓管理員、我默認了這項安排、光達或稱激光雷達等。116 個一般中文也用的詞條改成只在領域語境才提示、不自動修正。三段台灣一般文章的報告從 10 則降到 1 則（#30）
+- 修正錯誤對應：二進制建議「二進位」、assert 建議「斷言」、析構函數建議「解構函式」、調製解調器的繁體欄等；部分詞條的英文欄（#30）
+- 「質量」只在產品、軟體、服務這類語境才提示「品質」，物理用法不報；不再自動修正（#30）
+- 語境線索與排除線索認得大陸寫法：「調用這個函數」「操作系統調度進程」這類大陸技術文字可以對到寫成台灣用詞的線索（#30）
+
+### Changed
+- 「算法」改成只在排序、搜尋、程式這類語境提示，不自動修正，因為「這題有三種算法」在台灣是一般用法（#30）
+- `npm run dict:validate` 與 `npm run dict:build` 擋下開著自動修正的語境敏感詞；`dict:build` 另外檢查每個台灣建議詞本身都不會被詞庫報出（#30）
+
+### Known limitations
+- 語境敏感詞多半只看前文的線索，句首的詞（默認設置下）抓不到（#29）
+
 ## [1.5.2] - 2026-11-30
 
 ### Fixed
