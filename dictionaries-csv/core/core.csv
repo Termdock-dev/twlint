@@ -16,7 +16,7 @@ binary,二進位,二进制,二進制,binary numeral system,0.90,mainland-term,�
 boolean,布林,布尔,布爾,boolean,0.95,mainland-term,台灣程式語言標準,tech,exact,,,,true
 byte,位元組,字节,字節,byte,0.95,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 cache,快取,缓存,緩存,cache,0.90,mainland-term,台灣系統技術標準 (工程師也常用 cache),tech,exact,,,,true
-call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
+call,呼叫,调用,調用,call,0.90,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧,函數",,"人力,物資,車輛,資金,預算",false
 callback,回呼,回调,回調,callback,0.85,mainland-term,台灣非同步程式設計 (工程師也常用 callback),tech,exact,,,,true
 certificate,憑證,证书,證書,certificate,0.90,mainland-term,台灣資安認證標準,tech,context_sensitive,"網路,IP,TCP,UDP,HTTP,路由,封包,連線,伺服器,VPC,CIDR,遮罩,SSL,TLS,HTTPS,加密",,,false
 character,字元,字符,字符,character,0.90,mainland-term,台灣文字處理標準,tech,exact,,,,true
@@ -37,7 +37,7 @@ custom,自訂,自定义,自定義,custom,0.85,mainland-term,台灣客製化標�
 data,資料,数据,數據,data,0.95,mainland-term,台灣資訊處理標準,tech,context_sensitive,"程式,程序,程式碼,代碼,函式,函數,變數,變量,API,JSON,SQL,資料庫,數據庫,欄位,字段,讀取,寫入,檔案,伺服器,服務器,陣列,數組,物件,類別,執行,運行,編譯,軟件,用戶,傳輸,儲存,解析,匯入,導入,匯出,導出",,"研究數據,統計數據,實驗數據,數據顯示",false
 database,資料庫,数据库,數據庫,database,0.95,mainland-term,台灣資料管理標準,tech,exact,,,,true
 debug,除錯,调试,調試,debug,0.90,mainland-term,台灣程式開發標準 (工程師也常用 debug),tech,exact,,,,true
-default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,context_sensitive,"設定,參數,初始值,偏好設定,組態,配置文件",,"默認這項安排,默認了這項安排,默認事實,默認了事實",false
+default,預設,默认,默認,default,0.90,mainland-term,台灣系統設定標準,tech,context_sensitive,"設定,參數,初始值,偏好設定,組態,配置文件,設置",,"默認這項安排,默認了這項安排,默認事實,默認了事實",false
 definition,定義,定义,定義,definition,0.80,mainland-term,台灣程式語言標準,tech,exact,,,,true
 directory,目錄,目录,目錄,directory,0.85,mainland-term,台灣檔案系統標準,tech,exact,,,,true
 disk,磁碟,磁盘,磁盤,disk,0.90,mainland-term,台灣儲存裝置標準,tech,exact,,,,true
@@ -53,7 +53,7 @@ file,檔案,文件,文件,file,0.90,mainland-term,台灣檔案系統標準,tech,
 filter,過濾器,过滤器,過濾器,filter,0.85,mainland-term,台灣資料處理標準,tech,exact,,,,true
 firmware,韌體,固件,固件,firmware,0.95,mainland-term,台灣硬體技術標準,tech,exact,,,,true
 folder,資料夾,文件夹,文件夾,folder,0.90,mainland-term,台灣檔案管理標準,tech,exact,,,,true
-function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,context_sensitive,"宣告,呼叫,參數列,傳入參數,JavaScript,Python,TypeScript",,"數學,極限,導數,雜湊函數,函數式程式設計,三角函數,連續函數",false
+function,函式,函数,函數,function,0.95,mainland-term,台灣程式設計標準,tech,context_sensitive,"宣告,呼叫,參數列,傳入參數,JavaScript,Python,TypeScript,調用",,"數學,極限,導數,雜湊函數,函數式程式設計,三角函數,連續函數",false
 handler,處理器,处理器,處理器,handler,0.85,mainland-term,台灣程式設計標準,tech,exact,,,,true
 hardware,硬體,硬件,硬件,hardware,0.95,mainland-term,台灣計算機硬體標準,tech,exact,,,,true
 hash,雜湊,哈希,哈希,hash,0.90,mainland-term,台灣密碼學標準,tech,context_sensitive,"雜湊,MD5,SHA,演算法,函數,函式",,哈希姆,false
@@ -68,7 +68,7 @@ instance,實體,实例,實例,instance,0.90,mainland-term,台灣物件導向標�
 integrate,整合,集成,集成,integrate,0.85,mainland-term,台灣系統整合標準,tech,exact,,,,true
 interface,介面,接口,接口,interface,0.95,mainland-term,台灣軟體設計標準,tech,exact,,,"水管,管線,螺紋,管道,接頭,焊接",false
 internet,網際網路,互联网,互聯網,internet,0.90,mainland-term,台灣網路技術標準,tech,exact,,,,true
-invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧",,"人力,物資,車輛,資金,預算",false
+invoke,呼叫,调用,調用,invoke,0.85,mainland-term,台灣程式設計標準,tech,context_sensitive,"API,函式,方法,系統呼叫,堆疊,堆棧,函數",,"人力,物資,車輛,資金,預算",false
 iterate,疊代,迭代,迭代,iterate,0.90,mainland-term,僅按文件或介面明定的用語提示,tech,context_sensitive,"文件指定用語,介面詞彙表",,"迭代法,牛頓迭代",false
 library,程式庫,程序库,程序庫,library,0.95,mainland-term,台灣軟體開發標準,tech,exact,,,,true
 link,連結,链接,鏈接,link,0.85,mainland-term,台灣網路技術標準,tech,exact,,,,true

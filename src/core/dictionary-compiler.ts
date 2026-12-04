@@ -77,6 +77,41 @@ export function buildDictionary(entries: DictEntry[], name: string, version: str
   }
 }
 
+/**
+ * 台灣用詞 → 詞庫列出的大陸寫法（作業系統 → 操作系統）。語境線索在 CSV 寫台灣用詞，
+ * 比對的文字卻常是大陸寫法，建置時用這張表把線索補齊。
+ * 只收 exact 的寫法：context_sensitive 的詞（文件、保存、項目）在台灣也常用，當線索會誤判。
+ */
+export function mainlandSpellings(rows: CSVRow[]): Map<string, string[]> {
+  const complete = rows.filter(isCompleteRow)
+  const ambiguous = new Set(
+    complete.filter(row => row.match_type === 'context_sensitive').map(row => row.china_traditional)
+  )
+  const spellings = new Map<string, Set<string>>()
+  for (const row of complete) {
+    if (row.china_traditional === row.taiwan || ambiguous.has(row.china_traditional)) continue
+    const set = spellings.get(row.taiwan) ?? new Set<string>()
+    set.add(row.china_traditional)
+    spellings.set(row.taiwan, set)
+  }
+  return new Map([...spellings].map(([taiwan, set]) => [taiwan, [...set]]))
+}
+
+export function withMainlandCues(entry: DictEntry, spellings: Map<string, string[]>): DictEntry {
+  if (!entry.context) return entry
+  const expand = (cues: string[]): string[] =>
+    [...new Set(cues.flatMap(cue => [cue, ...(spellings.get(cue) ?? [])]))]
+  const { before, after } = entry.context
+  return {
+    ...entry,
+    context: {
+      ...entry.context,
+      ...(before && { before: expand(before) }),
+      ...(after && { after: expand(after) })
+    }
+  }
+}
+
 function isCompleteRow(row: CSVRow): boolean {
   return !!(
     row.id &&
