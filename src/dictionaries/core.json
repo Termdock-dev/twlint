@@ -219,7 +219,7 @@
       "category": "mainland-term",
       "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
           "產品",
@@ -261,7 +261,7 @@
       "category": "mainland-term",
       "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
           "產品",
@@ -303,7 +303,7 @@
       "category": "mainland-term",
       "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
           "產品",
@@ -345,7 +345,7 @@
       "category": "mainland-term",
       "reason": "台灣的質量只指物理的 mass，指 quality 時用品質",
       "match_type": "context_sensitive",
-      "autofix_safe": true,
+      "autofix_safe": false,
       "context": {
         "before": [
           "產品",
